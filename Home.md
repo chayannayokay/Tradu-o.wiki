@@ -6,3 +6,5 @@ Today you can open a web browser, jump over to your search engine of choice, and
 Within this book I’m going to show you how to build your own websites using the two most dominant computer languages—HTML and CSS.
 
 Before we begin our journey to learn how to build websites with HTML and CSS, it is important to understand the differences between the two languages, the syntax of each language, and some common terminology.
+
+Hoje podes abrir um browser, ir para o motor de busca escolhido, e procurar. 

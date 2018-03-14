@@ -17,6 +17,15 @@ Os dois idiomas - HTML e CSS - são independentes um do outro e devem permanecer
 
 Com esta compreensão da diferença entre HTML e CSS, vamos mergulhar em HTML com mais detalhes.
 
+# Compreendendo os termos comuns de HTML 
+
+Ao começar o HTML, provavelmente encontrará novos termos, e muitas vezes estranhos. Ao longo do tempo, vai-se tornando mais familiar com todos eles, mas os três termos HTML comuns pelos quais deve começar são elementos, tags e atributos.
+
+### Elementos
+Elementos são designadores que definem a estrutura e o conteúdo dos objetos dentro de uma página. Alguns dos elementos mais utilizados incluem múltiplos níveis de títulos (identificados como `<h1>` através de elementos `<h6>`) e parágrafos (identificados como o elemento `<p>`); A lista continua a incluir os elementos `<a>`, `<div>`, `<span>`, `<strong>` e `<em>`, e muito mais.
+
+Os elementos são identificados pelo uso de suportes de ângulos inferiores e maiores, <>, em torno do nome do elemento. Assim, um elemento se parecerá com o seguinte:
+
 
 
 

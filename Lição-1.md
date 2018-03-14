@@ -196,31 +196,31 @@ Os seletores geralmente segmentam um valor de atributo, como um valor id ou clas
 
 Dentro do CSS, os seletores são seguidos com suportes curly, {}, que abrangem os estilos a serem aplicados ao elemento selecionado. O seletor aqui está segmentando todos os elementos `<p>`.
 
-p { ... }
+`p { ... }`
 
 ### Propriedades
 
 Uma vez que um elemento é selecionado, uma propriedade determina os estilos que serão aplicados a esse elemento. Os nomes das propriedades caem após um seletor, dentro dos suportes curly, {}, e imediatamente antes a dois pontos,:. Existem inúmeras propriedades que podemos usar, como fundo, cor, tamanho da letra, altura e largura, e as novas propriedades são frequentemente adicionadas. No código a seguir, vamos definir as propriedades de cor e tamanho da letra a serem aplicadas a todos os elementos `<p>`.
 
-p {
+`p {`
 
-  color: ...;
+  `color: ...;`
 
-  font-size: ...;
+  `font-size: ...;`
 
-}
+`}`
 
 ### Valores
 
 Até agora, selecionámos um elemento com um seletor e determinámos o estilo que gostaríamos de aplicar com uma propriedade. Agora, podemos determinar o comportamento dessa propriedade com um valor. Os valores podem ser identificados como o texto entre os dois pontos, e o ponto-e-vírgula; Aqui vamos selecionar todos os elementos `<p>` e definir o valor da propriedade de cor como laranja e o valor da propriedade tamanho da letra para ser 16 pixels.
 
-p {
+`p {`
 
-  color: orange;
+  `color: orange;`
 
-  font-size: 16px;
+  `font-size: 16px;`
 
-}
+`}`
 
 Para rever, no CSS, o nosso conjunto de regras começa com o seletor, que é seguido imediatamente por suportes curly. Estes suportes curly são declarações que consistem em pares de propriedades e valores. Cada declaração começa com uma propriedade, que é seguida por dois pontos, o valor da propriedade e, finalmente, um ponto e vírgula.
 
@@ -238,7 +238,7 @@ Os seletores, como mencionado anteriormente, indicam quais os elementos HTML que
 
 ###  CSS
 
-div { ... }
+`div { ... }`
 
 ###  HTML
 
@@ -256,7 +256,7 @@ Dentro do CSS, as classes são indicadas por um período de liderança,., Seguid
 
 ###  CSS
 
-.awesome { ... }
+`.awesome { ... }`
 
 ###  HTML
 
@@ -274,7 +274,7 @@ Dentro do CSS, os seletores ID são indicados por um sinal de hash principal, #,
 
 ###  CSS
 
-#shayhowe { ... }
+`#shayhowe { ... }`
 
 ###  HTML
 
@@ -427,6 +427,31 @@ Voltando para onde ficámos pela última vez no nosso site da conferência, veja
 
 `}`
 
+4. Com o nosso arquivo main.css a começar a ganhar forma, vamos conectá-lo ao nosso arquivo index.html. Abrimos o arquivo index.html no nosso editor de texto, vamos adicionar o elemento `<link>` no nosso elemento `<head>`, logo após o elemento `<title>`. 
+
+5. Porque estamos a referenciar uma folha de estilo dentro do elemento `<link>`, vamos adicionar o atributo de relação, rel, com um valor de folha de estilo.
+
+6. Queremos também incluir uma referência de hiperlink, usando o atributo href, para o nosso arquivo main.css. Lembre-se, o nosso arquivo main.css é salvo na pasta "folhas de estilo", que está dentro da pasta "ativos". Portanto, o valor do atributo href, que é o caminho para o nosso arquivo main.css, tem que ser `assets / stylesheets / main.css.` 
+
+`<head>`
+
+  `<meta charset="utf-8">`
+
+  `<title>Styles Conference</title>`
+
+  `<link rel="stylesheet" href="assets/stylesheets/main.css">`
+
+`</head>`
+
+É hora de verificar o nosso trabalho e ver se o nosso HTML e CSS estão a correr bem. Agora, abrimos o nosso arquivo index.html (ou atualizar a página se já estiver aberta) dentro de um navegador da Web deve mostrar resultados ligeiramente diferentes do que antes.
+
+XXXIMAGEM
+
+# Demo & Source Code
+
+Abaixo, pode visualizar o site da Conferência Styles no seu estado atual, bem como baixar o código-fonte do site no seu estado atual.
+
+[https://learn.shayhowe.com/practice/building-your-first-web-page/index.html](www)
 
 
 

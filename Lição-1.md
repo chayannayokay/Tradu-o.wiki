@@ -10,5 +10,11 @@ Antes de começar a aprender a construir sites com HTML e CSS, é importante com
 
 ## Visão geral semântica
 
+Então, o que é exatamente a visão geral semântica? A semântica no HTML é a prática de dar conteúdo no significado e estrutura da página usando o elemento apropriado. O código semântico descreve o valor do conteúdo numa página, independentemente do estilo ou aparência desse conteúdo. Existem vários benefícios para o uso de elementos semânticos, incluindo a habilitação de computadores, leitores de tela, mecanismos de busca e outros dispositivos para ler e entender o conteúdo numa página da Web. Além disso, o HTML semântico é mais fácil de gerenciar e trabalhar, pois mostra claramente o que cada conteúdo é sobre.
+
+À medida que novos elementos são introduzidos, falaremos sobre o que realmente significam e o tipo de conteúdo que melhor representam. Antes de fazer isso, no entanto, vejamos dois elementos - <div>s e <span>s - que na verdade não possuem nenhum valor semântico. Eles existem apenas para fins de estilo.
+
+## Identificando divisões e espaços
+
 
 

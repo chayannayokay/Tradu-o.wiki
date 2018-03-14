@@ -54,11 +54,11 @@ Os atributos são definidos dentro da etiqueta de abertura, após o nome de um e
 
 1. `<a href="http://shayhowe.com/">Shay Howe</a>`
 
-...IMAGEM...
+XXXIMAGEM
 
 O código anterior exibirá o texto "Shay Howe" na página Web e vai conduzir os usuários a http://shayhowe.com/, depois de clicar no texto "Shay Howe". O elemento âncora é declarado com as tags de abertura `<a>` e fechando `</a>` abrangendo o texto, e o atributo e valor de referência de hiperlinks são declarados com href = "http://shayhowe.com" na tag de abertura.
 
-...IMAGEM...
+XXXIMAGEM
 
 Agora que tem conhecimento de quais são os elementos, tags e atributos HTML, vamos dar uma olhada na nossa primeira página web. Se alguma coisa parece nova aqui, sem preocupações - vamos decifrá-lo à medida que avançamos.
 
@@ -97,7 +97,7 @@ Todo o conteúdo visível dentro da página Web entrará no elemento `<body>`. U
 `</html>`
 
 
-...IMAGEM...
+XXXIMAGEM
 
 O código anterior mostra o documento que começa com a declaração do tipo de documento, `<! DOCTYPE html>`, seguido diretamente pelo elemento `<html>`. Dentro do elemento `<html>` vêm os elementos `<head>` e `<body>`. O elemento `<head>` inclui a codificação de caracteres da página através da tag `<meta charset = "utf-8">` e o título do documento através do elemento `<title>`. O elemento `<body>` inclui um título através do elemento `<h1>` e um parágrafo através do elemento `<p>`. Como o título e o parágrafo estão juntos no elemento `<body>`, eles estão visíveis na página da Web.
 
@@ -127,6 +127,35 @@ No exemplo anterior, o elemento `<meta>` tinha apenas uma tag e não incluiu uma
 * `<link>`
 
 * `<source>`
+
+A estrutura descrita aqui, fazendo uso dos tipos de documento `<! DOCTYPE html>` e `<html>`, `<head>` e `<body>`, é bastante comum. Nós queremos manter essa estrutura de documentos à mão, pois vai ser utilizada frequentemente enquanto criamos novos documentos HTML.
+
+### Validação de código
+
+Por mais cuidado que se tenha quando escrevemos o nosso código, inevitavelmente cometemos erros. Felizmente, ao escrever HTML e CSS, temos validadores para verificar o nosso trabalho. O W3C construiu validadores HTML e CSS que irão verificar o código de erros. A validação do nosso código não só ajuda a renderizar corretamente em todos os navegadores, mas também nos ensina as melhores práticas para escrever código.
+
+# Na prática
+
+Como web designers e desenvolvedores de front-end, temos o luxo de participar numa série de ótimas conferências dedicadas ao nosso ofício. Vamos fazer a nossa própria conferência, Conferência Styles, e criar um site para isso ao longo das seguintes lições. Aqui vamos nós!
+
+1. Vamos abrir o nosso editor de texto, crie um novo arquivo chamado index.html e guarde-o num local onde não se esqueça. Eu vou criar uma pasta no Ambiente de trabalho chamada "conferência de estilos" e guardar esse arquivo lá; Sinta-se livre para fazer o mesmo.
+
+2. Dentro do arquivo index.html, vamos adicionar a estrutura do documento, incluindo o tipo de documento `<! DOCTYPE html>` e os elementos `<html>`, `<head>` e `<body>`. 
+
+`<!DOCTYPE html>`
+
+`<html lang="en">`
+
+  `<head>`
+
+  `</head>`
+
+  `<body>`
+
+  `</body>`
+
+`</html>`
+
 
     
     

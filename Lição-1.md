@@ -66,6 +66,27 @@ Agora que tem conhecimento de quais são os elementos, tags e atributos HTML, va
 
 Os documentos HTML são documentos de texto simples guardados com uma extensão de arquivo .html em vez de uma extensão de arquivo .txt. Para começar a escrever HTML, precisa primeiro de um editor de texto simples que esteja com vontade de usar. Infelizmente, isso não inclui o Microsoft Word ou Páginas, pois esses são editores de texto rico. Dois dos editores de texto simples mais populares para escrever HTML e CSS são Dreamweaver e Sublime Text. Alternativas gratuitas também incluem Notepad ++ para Windows e TextWrangler para Mac.
 
+Todos os documentos HTML possuem uma estrutura necessária que inclui a seguinte declaração e elementos: `<! DOCTYPE html>`, `<html>`, `<head>` e `<body>`.
+
+A declaração do tipo de documento, ou `<! DOCTYPE html>`, informa os navegadores da web que a versão do HTML está sendo usada e é colocada no início do documento HTML. Como usaremos a versão mais recente do HTML, a nossa declaração de tipo de documento é simplesmente `<! DOCTYPE html>`. Após a declaração do tipo de documento, o elemento `<html>` significa o início do documento.
+
+Dentro do elemento `<html>`, o elemento `<head>` identifica a parte superior do documento, incluindo quaisquer metadados (informações que acompanham a página). O conteúdo dentro do elemento `<head>` não é exibido na própria página da web. Em vez disso, pode incluir o título do documento (que é exibido na barra de título na janela do navegador), links para qualquer arquivo externo ou qualquer outro metadado benéfico.
+
+Todo o conteúdo visível dentro da página Web entrará no elemento `<body>`. Uma quebra de uma estrutura de documento HTML típica será parecida a isto:
+
+1  `<!DOCTYPE html>`
+2  `<html lang="en">`
+3    `<head>`
+4      `<meta charset="utf-8">`
+5      `<title>Hello World</title>`
+6    `</head>`
+7    `<body>`
+8      `<h1>Hello World</h1>`
+9      `<p>This is a web page.</p>`
+10   `</body>`
+11   `</html>`
+
+
 
 
 

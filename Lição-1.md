@@ -8,5 +8,7 @@ Dentro deste livro, vou mostrar-lhe como construir os seus próprios sites usand
 
 Antes de começar a aprender a construir sites com HTML e CSS, é importante compreender as diferenças entre os dois idiomas, a sintaxe de cada idioma e algumas terminologias comuns.
 
+## Visão geral semântica
+
 
 

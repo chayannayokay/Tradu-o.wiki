@@ -103,4 +103,8 @@ O código anterior mostra o documento que começa com a declaração do tipo de 
 
 Quando um elemento é colocado dentro de outro elemento, também conhecido como nested, é uma boa ideia ignorar esse elemento para manter a estrutura do documento bem organizada e legível. No código anterior, ambos os elementos `<head>` e `<body>` foram juntos e recuados - dentro do elemento `<html>`. O padrão de recuo para elementos continua à medida que novos elementos são adicionados dentro dos elementos `<head>` e `<body>`.
 
+### Elementos de fecho automático
+
+No exemplo anterior, o elemento `<meta>` tinha apenas uma tag e não incluiu uma tag de fecho. Não tenha medo, foi intencional. Nem todos os elementos consistem em abrir e fechar tags. Alguns elementos simplesmente recebem o seu conteúdo ou comportamento de atributos dentro de uma única tag. O elemento `<meta>` é um desses elementos. O conteúdo do elemento `<meta>` anterior é atribuído com o uso do atributo e valor do charset. Outros elementos comuns autoclosing (fecho automático) incluem
+
 

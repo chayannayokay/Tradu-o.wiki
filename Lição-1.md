@@ -451,7 +451,47 @@ XXXIMAGEM
 
 Abaixo, pode visualizar o site da Conferência Styles no seu estado atual, bem como baixar o código-fonte do site no seu estado atual.
 
-[https://learn.shayhowe.com/practice/building-your-first-web-page/index.html](www)
+_LINK_
+
+# Resumo
+
+Por enquanto, tudo bem! Demos alguns passos importantes nesta lição.
+
+Basta pensar, agora conhece os conceitos básicos de HTML e CSS. À medida que continuamos e passa mais tempo escrevendo HTML e CSS, você ficará muito mais confortável com os dois idiomas.
+
+Para recapitular, até agora falámos do seguinte:
+
+* The difference between HTML and CSS
+
+* Getting acquainted with HTML elements, tags, and attributes
+
+* Setting up the structure of your first web page
+
+* Getting acquainted with CSS selectors, properties, and values
+
+* Working with CSS selectors
+
+* Referencing CSS in your HTML
+
+* The value of CSS resets
+
+Agora vamos dar uma olhada no HTML e aprender um pouco sobre a semântica.
+
+## Recursos e Links
+
+
+* Common HTML terms via Scripting Master
+  
+* CSS Terms & Definitions via Impressive Webs
+    
+* CSS Tools: Reset CSS via Eric Meyer
+    
+* Normalize.css via Nicolas Gallagher 
+   
+* An Intro to HTML & CSS via Shay Howe
+
+
+
 
 
 

@@ -16,7 +16,23 @@ Avançando, à medida que novos elementos são introduzidos, falaremos sobre o q
 Divisões, ou` <div>`s, e `<span>`s são elementos HTML que atuam como conteúdo exclusivamente para fins de estilo. Como conteúdos genéricos, eles não possuem nenhum significado abrangente ou valor semântico. Os parágrafos são semânticos em que o conteúdo dentro de um elemento `<p>`é conhecido e entendido como um parágrafo. `<div>`s e `<span>`s não possuem tal significado e são simplesmente conteúdo.
 
 
+### Bloco vs elementos em linha
 
+A maioria dos elementos são elementos de nível em bloco ou em linha. Qual é a diferença?
+
+Os elementos de nível do bloco começam numa nova linha, empilhando um em cima do outro e ocupando qualquer largura disponível. Os elementos de nível do bloco podem ser juntos um ao outro e podem envolver elementos de nível interno. Veremos, com maior frequência, elementos de nível do bloco usados para partes maiores de conteúdo, como parágrafos.
+
+Os elementos de nível interno não começam numa nova linha. Eles caem no fluxo normal de um documento, alinhando-se um após o outro e apenas mantêm a largura do seu conteúdo. Os elementos de nível interno podem ser juntos um ao outro, no entanto, eles não podem conter elementos de nível do bloco. Nós geralmente vemos elementos de nível interno com partes menores de conteúdo, como algumas palavras.
+
+
+
+Ambos `<div>`s e `<span>`s, são extremamente valiosos ao construir um site na medida em que eles nos dão a capacidade de aplicar estilos direcionados a um conjunto de conteúdo contido.
+
+Um `<div>` é um elemento de nível de bloco que é comumente usado para identificar grandes agrupamentos de conteúdo e que ajuda a criar o layout e o design de uma página web. A `<span>`, por outro lado, é um elemento de nível interno comumente usado para identificar agrupamentos menores de texto dentro de um elemento de nível de bloco.
+
+Normalmente, vemos `<div>`s e `<span>`s com atributos de classe ou id para fins de estilo. Escolher um valor de atributo de classe ou id, ou nome, requer um pouco de cuidado. Queremos escolher um valor que se refira ao conteúdo de um elemento, não necessariamente a aparência de um elemento.
+
+Por exemplo, se tivermos um `<div>` com um fundo laranja que contenha links de social media, o nosso primeiro pensamento pode ser dar ao `<div>` um valor de classe laranja. O que acontece se esse fundo laranja for mais tarde mudado para azul? Ter um valor de classe laranja já não faz sentido. Uma escolha mais sensata para um valor de classe seria social, pois pertence ao conteúdo do `<div>`, e não ao estilo.
 
 
 

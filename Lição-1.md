@@ -64,6 +64,8 @@ Agora que tem conhecimento de quais são os elementos, tags e atributos HTML, va
 
 # Configurando a Estrutura do Documento HTML
 
+Os documentos HTML são documentos de texto simples guardados com uma extensão de arquivo .html em vez de uma extensão de arquivo .txt. Para começar a escrever HTML, precisa primeiro de um editor de texto simples que esteja com vontade de usar. Infelizmente, isso não inclui o Microsoft Word ou Páginas, pois esses são editores de texto rico. Dois dos editores de texto simples mais populares para escrever HTML e CSS são Dreamweaver e Sublime Text. Alternativas gratuitas também incluem Notepad ++ para Windows e TextWrangler para Mac.
+
 
 
 

@@ -234,13 +234,13 @@ Conhecer alguns termos comuns e a sintaxe geral do CSS é um excelente começo, 
 
 Os seletores, como mencionado anteriormente, indicam quais os elementos HTML que estão a ser desenhados. É importante entender completamente como usar os seletores e como eles podem ser alavancados. O primeiro passo é familiarizar-se com os diferentes tipos de seletores. Começaremos com os seletores mais comuns: tipo, classe e seletores de ID.
 
-### Selectores de tipo
+## Selectores de tipo
 
-## CSS
+###  CSS
 
 div { ... }
 
-## HTML
+###  HTML
 
 `<div>...</div> `
          

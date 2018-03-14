@@ -18,5 +18,13 @@ Então, o que é exatamente a visão geral semântica? A semântica no HTML é a
 
 Divisões, ou `<div>`s, e `<span>`s são elementos HTML que atuam exclusivamente para fins de estilo. Como recipientes genéricos, eles não possuem nenhum significado abrangente ou valor semântico. Os parágrafos são semânticos em que o conteúdo enrolado dentro de um elemento `<p>` é conhecido e entendido como um parágrafo. `<div>`s e `<span>`s não possuem tal significado e são simplesmente recipientes.
 
+### Bloco vs elementos em linha
+
+A maioria dos elementos são elementos de nível em bloco ou em linha. Qual é a diferença?
+
+Os elementos de nível de bloco começam numa nova linha, empilhando um em cima do outro e ocupando qualquer largura disponível. Os elementos de nível de bloco podem ser aninhados um ao outro e podem envolver elementos de nível interno. Veremos, com maior frequência, elementos de nível de bloco usados para partes maiores de conteúdo, como parágrafos.
+
+Os elementos de nível interno não começam numa nova linha. Eles caem no fluxo normal de um documento, alinhando-se um após o outro e apenas mantêm a largura de seu conteúdo. Os elementos de nível interno podem ser aninhados um ao outro, no entanto, eles não podem conter elementos de nível de bloco. Nós geralmente vemos elementos de nível interno com partes menores de conteúdo, como algumas palavras.
+
 
 

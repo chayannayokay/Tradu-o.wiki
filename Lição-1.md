@@ -142,6 +142,8 @@ Como web designers e desenvolvedores de front-end, temos o luxo de participar nu
 
 2. Dentro do arquivo index.html, vamos adicionar a estrutura do documento, incluindo o tipo de documento `<! DOCTYPE html>` e os elementos `<html>`, `<head>` e `<body>`. 
 
+
+
 `<!DOCTYPE html>`
 
 `<html lang="en">`
@@ -155,6 +157,28 @@ Como web designers e desenvolvedores de front-end, temos o luxo de participar nu
   `</body>`
 
 `</html>`
+
+3. Dentro do elemento `<head>`, vamos adicionar os elementos `<meta>` e `<title>`. O elemento `<meta>` deve incluir o atributo e o valor do charset apropriado, enquanto o elemento `<title>` deve conter o título da página - digamos "Styles Conference".
+
+`<head>`
+
+  `<meta charset="utf-8">`
+
+  `<title>Styles Conference</title>`
+
+`</head>` 
+
+4. Dentro do elemento `<body>`, vamos adicionar elementos `<h1>` e `<p>`. O elemento `<h1>` deve incluir o título que desejamos incluir: vamos usar "Conferência Styles" novamente - e o elemento `<p>` deve incluir um parágrafo simples para apresentar a nossa conferência.
+
+`<body>`
+
+  `<h1>Styles Conference</h1>`
+
+  `<p>Every year the brightest web designers and front-end developers descend on Chicago to discuss the latest technologies. Join us this August!</p>`
+
+`</body>`
+
+5. Agora é hora de ver como ficou! Vamos encontrar o nosso arquivo index.html (dentro da pasta "conferência de estilos" no Ambiente de trabalho). Ao clicar duas vezes neste arquivo ou arrastá-lo para um navegador da Web, ele vai abrir para que o possamos analisar. 
 
 
     

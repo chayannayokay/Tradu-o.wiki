@@ -338,94 +338,94 @@ Voltando para onde ficámos pela última vez no nosso site da conferência, veja
 
 3. Se olhar-mos para o nosso arquivo index.html num navegador da Web, podemos ver que os elementos `<h1>` e `<p>` cada um têm estilos CSS padrão. Especificamente, eles têm um tamanho de letra e espaçamento únicos em torno deles. Usando a reinicialização de Eric Meyer, podemos diminuir esses estilos, permitindo que cada um deles seja desenhado a partir da mesma base. Para fazer isso, vamos ao site do Eric, copiem a reinicialização e colem-na no topo do nosso arquivo main.css. 
 
-/* http://meyerweb.com/eric/tools/css/reset/ 2. v2.0 | 20110126
+`/* http://meyerweb.com/eric/tools/css/reset/ 2. v2.0 | 20110126`
 
-  License: none (public domain)
+  `License: none (public domain)`
 
-*/
+`*/`
 
-html, body, div, span, applet, object, iframe,
+`html, body, div, span, applet, object, iframe,`
 
-h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+`h1, h2, h3, h4, h5, h6, p, blockquote, pre,`
 
-a, abbr, acronym, address, big, cite, code,
+`a, abbr, acronym, address, big, cite, code,`
 
-del, dfn, em, img, ins, kbd, q, s, samp,
+`del, dfn, em, img, ins, kbd, q, s, samp,`
 
-small, strike, strong, sub, sup, tt, var,
+`small, strike, strong, sub, sup, tt, var,`
 
-b, u, i, center,
+`b, u, i, center,`
 
-dl, dt, dd, ol, ul, li,
+`dl, dt, dd, ol, ul, li,`
 
-fieldset, form, label, legend,
+`fieldset, form, label, legend,`
 
-table, caption, tbody, tfoot, thead, tr, th, td,
+`table, caption, tbody, tfoot, thead, tr, th, td,`
 
-article, aside, canvas, details, embed,
+`article, aside, canvas, details, embed,`
 
-figure, figcaption, footer, header, hgroup,
+`figure, figcaption, footer, header, hgroup,`
 
-menu, nav, output, ruby, section, summary,
+`menu, nav, output, ruby, section, summary,`
 
-time, mark, audio, video {
+`time, mark, audio, video {`
 
-  margin: 0;
+  `margin: 0;`
 
-  padding: 0;
+  `padding: 0;`
 
-  border: 0;
+  `border: 0;`
 
-  font-size: 100%;
+  `font-size: 100%;`
 
-  font: inherit;
+  `font: inherit;`
 
-  vertical-align: baseline;
+  `vertical-align: baseline;`
 
-}
+`}`
 
-/* HTML5 display-role reset for older browsers */
+`/* HTML5 display-role reset for older browsers */`
 
-article, aside, details, figcaption, figure,
+`article, aside, details, figcaption, figure,`
 
-footer, header, hgroup, menu, nav, section {
+`footer, header, hgroup, menu, nav, section {`
 
-  display: block;
+  `display: block;`
 
-}
+`}`
 
-body {
+`body {`
 
-  line-height: 1;
+  `line-height: 1;`
 
-}
-ol, ul {
-  list-style: none;
-}
+`}`
+`ol, ul {`
+  `list-style: none;`
+`}`
 
-blockquote, q {
+`blockquote, q {`
 
-  quotes: none;
+  `quotes: none;`
 
-}
+`}`
 
-blockquote:before, blockquote:after,
+`blockquote:before, blockquote:after,`
 
-q:before, q:after {
+`q:before, q:after {`
 
-  content: '';
+  `content: '';`
 
-  content: none;
+  `content: none;`
 
-}
+`}`
 
-table {
+`table {`
 
-  border-collapse: collapse;
+  `border-collapse: collapse;`
 
-  border-spacing: 0;
+  `border-spacing: 0;`
 
-}
+`}`
 
 
 

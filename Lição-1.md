@@ -16,5 +16,7 @@ Então, o que é exatamente a visão geral semântica? A semântica no HTML é a
 
 ## Identificando divisões e espaços
 
+Divisões, ou `<div>`s, e `<span>`s são elementos HTML que atuam exclusivamente para fins de estilo. Como recipientes genéricos, eles não possuem nenhum significado abrangente ou valor semântico. Os parágrafos são semânticos em que o conteúdo enrolado dentro de um elemento `<p>` é conhecido e entendido como um parágrafo. `<div>`s e `<span>`s não possuem tal significado e são simplesmente recipientes.
+
 
 

@@ -9,7 +9,6 @@ Dentro deste livro, vou mostrar-lhe como construir os seus próprios sites usand
 
 Antes de começar a aprender a construir sites com HTML e CSS, é importante compreender as diferenças entre os dois idiomas, a sintaxe de cada idioma e algumas terminologias comuns.
 
-1. `<a>`...`</a>`
 
 # O que é HTML & CSS?
 
@@ -44,6 +43,8 @@ Uma marca de fechamento marca o fim de um elemento. Consiste num sinal menor < s
 O conteúdo que cai entre as tags de abertura e de fechamento é o conteúdo desse elemento. Um link âncora, por exemplo, terá uma tag de abertura de `<a>` e uma tag de fechamento de `</a>`. O que cai entre essas duas tags será o conteúdo do link de âncora.
 
 Então, as tags de âncora ficam algo parecido a isto:
+
+1. `<a>`...`</a>`
 
 
 

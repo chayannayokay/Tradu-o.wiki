@@ -53,3 +53,15 @@ Os comentários em HTML começam com `<! - e terminam com ->`. Os comentários d
 Muitas formas diferentes de media e conteúdo existem online; no entanto, o texto é predominante. Consequentemente, há uma série de elementos diferentes para exibir texto numa página web. Por enquanto, vamos nos concentrar nos elementos mais populares, incluindo títulos, parágrafos, texto em negrito para mostrar importância e itálico para a ênfase. Mais tarde, dentro da Lição 6, "Trabalhando com Tipografia", analisaremos mais de perto o estilo de texto.
 
 
+### Cabeçalhos
+
+Os títulos são elementos de nível do bloco, e eles vêm em seis rankings diferentes,`<h1>` a `<h6>`. Os títulos ajudam a dividir rapidamente o conteúdo e estabelecer hierarquia e são identificadores de chave para utilizadores que lêem uma página. Eles também ajudam os motores de busca a indexar e determinar o conteúdo em uma página.
+
+Os títulos devem ser usados numa ordem que seja relevante para o conteúdo de uma página. O título principal de uma página ou secção deve ser marcado com um elemento `<h1>`, e os títulos subsequentes devem usar os elementos `<h2>`, `<h3>`,` <h4>`, `<h5>` e `<h6>` conforme necessário.
+
+Cada nível de título deve ser usado onde é semanticamente avaliado, e não deve ser usado para tornar o texto em negrito ou grande - existem outras formas melhores de fazer isso.
+
+Aqui está um exemplo de HTML para todos os diferentes níveis de cabeçalho e a exibição resultante em uma página Web.
+
+
+

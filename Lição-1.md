@@ -58,6 +58,9 @@ Os atributos são definidos dentro da etiqueta de abertura, após o nome de um e
 
 O código anterior exibirá o texto "Shay Howe" na página Web e vai conduzir os usuários a http://shayhowe.com/, depois de clicar no texto "Shay Howe". O elemento âncora é declarado com as tags de abertura `<a>` e fechando `</a>` abrangendo o texto, e o atributo e valor de referência de hiperlinks são declarados com href = "http://shayhowe.com" na tag de abertura.
 
+...IMAGEM...
+
+Agora que tem conhecimento de quais são os elementos, tags e atributos HTML, vamos dar uma olhada na nossa primeira página web. Se alguma coisa parece nova aqui, sem preocupações - vamos decifrá-lo à medida que avançamos.
 
 
 

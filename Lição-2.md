@@ -53,7 +53,7 @@ Os comentários em HTML começam com `<! - e terminam com ->`. Os comentários d
 Muitas formas diferentes de media e conteúdo existem online; no entanto, o texto é predominante. Consequentemente, há uma série de elementos diferentes para exibir texto numa página web. Por enquanto, vamos nos concentrar nos elementos mais populares, incluindo títulos, parágrafos, texto em negrito para mostrar importância e itálico para a ênfase. Mais tarde, dentro da Lição 6, "Trabalhando com Tipografia", analisaremos mais de perto o estilo de texto.
 
 
-### Cabeçalhos
+### Títulos
 
 Os títulos são elementos de nível do bloco, e eles vêm em seis rankings diferentes,`<h1>` a `<h6>`. Os títulos ajudam a dividir rapidamente o conteúdo e estabelecer hierarquia e são identificadores de chave para utilizadores que lêem uma página. Eles também ajudam os motores de busca a indexar e determinar o conteúdo em uma página.
 
@@ -66,7 +66,7 @@ Aqui está um exemplo de HTML para todos os diferentes níveis de cabeçalho e a
 
 XXXIMAGEM
 
-
+### Título Demo
 
 XXXIMAGEM
 
@@ -116,8 +116,39 @@ Esses elementos de nível de texto são bastante úteis para dar vida ao nosso c
 
 # Estrutura de construção
 
+Durante a maior parte do tempo, a estrutura de uma página web foi construída usando divisões. O problema era que as divisões não fornecem valor semântico, e foi bastante difícil determinar a intenção dessas divisões. Felizmente HTML5 introduziu novos elementos estruturalmente baseados, incluindo os elementos `<header>`, `<nav>`, `<article>`, `<section>`, `<aside>` e `<footer>`.
+
+Todos esses novos elementos visam dar sentido à organização das páginas e melhorar a semântica estrutural. Todos eles são elementos de nível do bloco e não têm nenhuma posição ou estilo implícito. Além disso, todos esses elementos podem ser usados várias vezes por página, desde que cada uso reflita o significado semântico apropriado.
+
+Vamos dar uma olhada.
+
+XXXIMAGEM
+
+### Cabeçalho
+
+O elemento `<header>`, é usado para identificar o topo de uma página, artigo, secção ou outro segmento de uma página. Em geral, o elemento `<cabeçalho>` pode incluir cabeçalho, texto introdutório e até navegação.
+
+XXXIMAGEM
+
+### `<header>` vs. `<head>` vs. `<h1>` através `<h6>` elementos
+
+É fácil confundir o elemento `<header>` com o elemento `<head>` ou os elementos do título, `<h1>` a `<h6>`. Todos eles têm diferentes significados semânticos e devem ser usados de acordo com seus significados.
+
+O elemento `<header>` é um elemento estrutural que descreve o cabeçalho de um segmento de uma página. É dentro do elemento `<body>`.
+
+O elemento `<head>` não é exibido numa página e é usado para descrever metadados, incluindo o título do documento e links para arquivos externos. Cai diretamente no elemento `<html>`.
+
+### Navegação
+
+O elemento `<nav>` identifica uma secção de principais links de navegação numa página. O elemento `<nav>` deve ser reservado somente para secções de navegação primárias, como a navegação global, um índice de conteúdo, links anteriores / próximos ou outros grupos de links de navegação dignos de nota.
+
+Mais comum, os links incluídos no elemento `<nav>` serão vinculados a outras páginas dentro do mesmo site ou a partes da mesma página da Web. Diversos links únicos não devem ser envolvidos dentro do elemento `<nav>`; eles devem usar o elemento âncora, `<a>`, e o elemento âncora sozinho.
 
 
+XXXIMAGEM
+
+
+### Artigo
 
 
 

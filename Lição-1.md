@@ -105,6 +105,19 @@ Quando um elemento é colocado dentro de outro elemento, também conhecido como 
 
 ### Elementos de fecho automático
 
-No exemplo anterior, o elemento `<meta>` tinha apenas uma tag e não incluiu uma tag de fecho. Não tenha medo, foi intencional. Nem todos os elementos consistem em abrir e fechar tags. Alguns elementos simplesmente recebem o seu conteúdo ou comportamento de atributos dentro de uma única tag. O elemento `<meta>` é um desses elementos. O conteúdo do elemento `<meta>` anterior é atribuído com o uso do atributo e valor do charset. Outros elementos comuns autoclosing (fecho automático) incluem
+No exemplo anterior, o elemento `<meta>` tinha apenas uma tag e não incluiu uma tag de fecho. Não tenha medo, foi intencional. Nem todos os elementos consistem em abrir e fechar tags. Alguns elementos simplesmente recebem o seu conteúdo ou comportamento de atributos dentro de uma única tag. O elemento `<meta>` é um desses elementos. O conteúdo do elemento `<meta>` anterior é atribuído com o uso do atributo e valor do charset. Outros elementos comuns autoclosing (fecho automático) incluem:
+
+
+    * `<br>`          * `<img>`         * `<meta>`        * `<wbr>`
+    * `<embed>`       * `<input>`        * `<param>`
+    * `<hr>`          * `<link>`         * `<source>`
+    
+    
+    
+    
+    
+    
+    
+
 
 

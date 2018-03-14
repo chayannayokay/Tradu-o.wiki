@@ -208,13 +208,13 @@ XXX IMAGEM
 
 XXXIMAGEM
 
-3.Após a introdução à conferência, vamos adicionar outro grupo de conteúdo que usaremos nalgumas das páginas que iremos adicionar, especificamente as páginas de speakers, agendamento e local. Cada uma das páginas que estamos a usar também deve residir dentro da sua própria secção e incluir texto de suporte.
+3. Após a introdução à conferência, vamos adicionar outro grupo de conteúdo que usaremos nalgumas das páginas que iremos adicionar, especificamente as páginas de speakers, agendamento e local. Cada uma das páginas que estamos a usar também deve residir dentro da sua própria secção e incluir texto de suporte.
 
 Vamos agrupar todos os teasers dentro de um elemento `<section>`, e cada provocador individual também será envolvido dentro de um elemento `<section>`. Ao todo, teremos três elementos `<secção>` dentro de outro elemento `<secção>`.
 
 XXXIMAGEM
 
-4.Por fim, vamos adicionar os direitos de autor dentro do elemento `<footer>` no final da nossa página. Para isso, vamos usar o elemento `<small>`, que semanticamente representa comentários laterais e impressões pequenas, perfeitas para os direitos de autor.
+4 .Por fim, vamos adicionar os direitos de autor dentro do elemento `<footer>` no final da nossa página. Para isso, vamos usar o elemento `<small>`, que semanticamente representa comentários laterais e impressões pequenas, perfeitas para os direitos de autor.
 
 Geralmente, o conteúdo dentro do elemento `<small>` será renderizado como, bem, pequeno, mas o reset CSS impedirá que isso aconteça.
 
@@ -320,26 +320,26 @@ Porque já estamos na página index.html, isso pode parecer um pouco estranho e,
 
 XXXIMAGEM
 
-2.Para navegar em todas as diferentes páginas, vamos adicionar um menu de navegação, usando o elemento `<nav>`, no nosso elemento `<header>`. Estaremos a criar páginas de speakers, agendamento, local e registro para entrar com nossa página inicial, então devemos criar links para todos.
+2. Para navegar em todas as diferentes páginas, vamos adicionar um menu de navegação, usando o elemento `<nav>`, no nosso elemento `<header>`. Estaremos a criar páginas de speakers, agendamento, local e registro para entrar com nossa página inicial, então devemos criar links para todos.
 
 XXXIMAGEM
 
-3.Vamos também adicionar o mesmo menu de navegação do nosso elemento `<header>` para nosso elemento `<footer>` por conveniência.
+3. Vamos também adicionar o mesmo menu de navegação do nosso elemento `<header>` para nosso elemento `<footer>` por conveniência.
 
 XXXIMAGEM
 
 
-4.Dentro do elemento `<section>` que apresenta a nossa conferência, logo abaixo do nosso cabeçalho, também devemos incluir um link para registar a conferência. Colocar um link abaixo do parágrafo funcionará perfeitamente.
+4. Dentro do elemento `<section>` que apresenta a nossa conferência, logo abaixo do nosso cabeçalho, também devemos incluir um link para registar a conferência. Colocar um link abaixo do parágrafo funcionará perfeitamente.
 
 XXXIMAGEM
 
-5.Não podemos esquecer de adicionar links para todas as secções que provocam as outras páginas. Dentro de cada secção, vamos embrulhar ambos os elementos `<h3>` e `<h5>` dentro de um elemento âncora vinculando-se à página apropriada.
+5. Não podemos esquecer de adicionar links para todas as secções que provocam as outras páginas. Dentro de cada secção, vamos embrulhar ambos os elementos `<h3>` e `<h5>` dentro de um elemento âncora vinculando-se à página apropriada.
 
 Queremos garantir que façamos isso para cada secção conforme.
 
 XXXIMAGEM
 
-6.Agora precisamos de criar algumas páginas novas. Vamos criar os arquivos speakers.html, schedule.html, venue.html e register.html. Esses arquivos devem estar dentro da mesma pasta que o arquivo index.html, porque os estamos a manter dentro da mesma pasta, todos os links devem funcionar como esperado.
+6. Agora precisamos de criar algumas páginas novas. Vamos criar os arquivos speakers.html, schedule.html, venue.html e register.html. Esses arquivos devem estar dentro da mesma pasta que o arquivo index.html, porque os estamos a manter dentro da mesma pasta, todos os links devem funcionar como esperado.
 
 Para garantir que todas as páginas sejam iguais, asseguremos que todos esses novos arquivos tenham a mesma estrutura do documento e os elementos `<header>` e `<footer>` como o arquivo index.html.
 

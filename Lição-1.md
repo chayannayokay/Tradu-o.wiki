@@ -74,27 +74,17 @@ Dentro do elemento `<html>`, o elemento `<head>` identifica a parte superior do 
 
 Todo o conteúdo visível dentro da página Web entrará no elemento `<body>`. Uma quebra de uma estrutura de documento HTML típica será parecida a isto:
 
-1  `<!DOCTYPE html>`
-
-2  `<html lang="en">`
-
-3    `<head>`
-
-4      `<meta charset="utf-8">`
-
-5      `<title>Hello World</title>`
-
-6    `</head>`
-
-7    `<body>`
-
-8      `<h1>Hello World</h1>`
-
-9      `<p>This is a web page.</p>`
-
-10   `</body>`
-
-11   `</html>`
+ `<!DOCTYPE html>`
+`<html lang="en">`
+  `<head>`
+    `<meta charset="utf-8">`
+    `<title>Hello World</title>`
+  `</head>`
+  `<body>`
+    `<h1>Hello World</h1>`
+    `<p>This is a web page.</p>`
+  `</body>`
+`</html>`
 
 
 

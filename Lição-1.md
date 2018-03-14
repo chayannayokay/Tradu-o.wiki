@@ -54,6 +54,9 @@ Os atributos são definidos dentro da etiqueta de abertura, após o nome de um e
 
 1. `<a href="http://shayhowe.com/">Shay Howe</a>`
 
+...IMAGEM...
+
+O código anterior exibirá o texto "Shay Howe" na página Web e vai conduzir os usuários a http://shayhowe.com/, depois de clicar no texto "Shay Howe". O elemento âncora é declarado com as tags de abertura `<a>` e fechando `</a>` abrangendo o texto, e o atributo e valor de referência de hiperlinks são declarados com href = "http://shayhowe.com" na tag de abertura.
 
 
 

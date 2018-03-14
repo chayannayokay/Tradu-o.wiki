@@ -36,7 +36,7 @@ Por exemplo, se tivermos um `<div>` com um fundo laranja que contenha links de s
 
 
 
-IMAGEM
+XXXIMAGEM
 
 
 ### Comentários em HTML & CSS
@@ -48,8 +48,8 @@ HTML e CSS dão nos a possibilidade de deixar comentários dentro do nosso códi
 Os comentários em HTML começam com `<! - e terminam com ->`. Os comentários do CSS começam com `/ * e terminam com * /`.
 
 
+# Usar elementos baseados em texto
 
-
-
+Muitas formas diferentes de media e conteúdo existem online; no entanto, o texto é predominante. Consequentemente, há uma série de elementos diferentes para exibir texto numa página web. Por enquanto, vamos nos concentrar nos elementos mais populares, incluindo títulos, parágrafos, texto em negrito para mostrar importância e itálico para a ênfase. Mais tarde, dentro da Lição 6, "Trabalhando com Tipografia", analisaremos mais de perto o estilo de texto.
 
 

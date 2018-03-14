@@ -46,6 +46,12 @@ Então, as tags de âncora ficam algo parecido a isto:
 
 1. `<a>`...`</a>`
 
+###  Atributos
+
+Os atributos são propriedades usadas para fornecer informações adicionais sobre um elemento. Os atributos mais comuns incluem o atributo id, que identifica um elemento, o atributo de classe, que classifica um elemento, o atributo src, que especifica uma fonte para conteúdo incorporável, e o atributo href, que fornece uma referência de hiperlink para um recurso vinculado.
+
+Os atributos são definidos dentro da etiqueta de abertura, após o nome de um elemento. Geralmente, os atributos incluem um nome e um valor. O formato desses atributos consiste no nome do atributo seguido por um sinal de igual e, em seguida, por um valor de atributo cotado. Por exemplo, um elemento `<a>` que inclua um atributo href pareceria o seguinte:
+
 
 
 

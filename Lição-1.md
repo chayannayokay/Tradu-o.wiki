@@ -97,21 +97,10 @@ Todo o conteúdo visível dentro da página Web entrará no elemento `<body>`. U
 `</html>`
 
 
+...IMAGEM...
 
-***
-`<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <title>Hello World</title>
-  </head>
-  <body>
-    <h1>Hello World</h1>
-    <p>This is a web page.</p>
-  </body>
-</html>
-`
+O código anterior mostra o documento que começa com a declaração do tipo de documento, `<! DOCTYPE html>`, seguido diretamente pelo elemento `<html>`. Dentro do elemento `<html>` vêm os elementos `<head>` e `<body>`. O elemento `<head>` inclui a codificação de caracteres da página através da tag `<meta charset = "utf-8">` e o título do documento através do elemento `<title>`. O elemento `<body>` inclui um título através do elemento `<h1>` e um parágrafo através do elemento `<p>`. Como o título e o parágrafo estão juntos no elemento `<body>`, eles estão visíveis na página da Web.
 
-
+Quando um elemento é colocado dentro de outro elemento, também conhecido como nested, é uma boa ideia ignorar esse elemento para manter a estrutura do documento bem organizada e legível. No código anterior, ambos os elementos `<head>` e `<body>` foram juntos e recuados - dentro do elemento `<html>`. O padrão de recuo para elementos continua à medida que novos elementos são adicionados dentro dos elementos `<head>` e `<body>`.
 
 

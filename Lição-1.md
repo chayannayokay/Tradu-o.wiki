@@ -180,7 +180,21 @@ Como web designers e desenvolvedores de front-end, temos o luxo de participar nu
 
 5. Agora é hora de ver como ficou! Vamos encontrar o nosso arquivo index.html (dentro da pasta "conferência de estilos" no Ambiente de trabalho). Ao clicar duas vezes neste arquivo ou arrastá-lo para um navegador da Web, ele vai abrir para que o possamos analisar. 
 
+XXXIMAGEM
 
+Vamos mudar um pouco as engrenagens, afastando-nos do HTML, dê uma olhada no CSS. Lembre-se, HTML definirá o conteúdo e a estrutura de nossas páginas web, enquanto o CSS definirá o estilo visual e a aparência de nossas páginas web.
+
+# Compreendendo os termos comuns do CSS 
+
+Além dos termos HTML, existem alguns termos comuns do CSS que talvez queira familiarizar-se. Esses termos incluem seletores, propriedades e valores. Tal como acontece com a terminologia em HTML, quanto mais se trabalha com CSS, mais esses termos se tornarão uma segunda natureza.
+
+### Seletores
+
+À medida que os elementos são adicionados a uma página Web, eles podem ser denominados usando o CSS. Um seletor designa exatamente qual elemento ou elementos dentro do nosso HTML para segmentar e aplicar estilos (como cor, tamanho e posição). Os seletores podem incluir uma combinação de qualificadores diferentes para selecionar elementos exclusivos, tudo dependendo da especificidade que desejamos ter. Por exemplo, podemos querer selecionar cada parágrafo numa página, ou talvez desejamos selecionar apenas um parágrafo específico numa página.
+
+Os seletores geralmente segmentam um valor de atributo, como um valor id ou classe, ou segmentam o tipo de elemento, como `<h1>` ou `<p>`.
+
+Dentro do CSS, os seletores são seguidos com suportes curly, {}, que abrangem os estilos a serem aplicados ao elemento selecionado. O seletor aqui está segmentando todos os elementos `<p>`.
     
     
     

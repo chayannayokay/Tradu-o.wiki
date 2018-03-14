@@ -280,6 +280,160 @@ Dentro do CSS, os seletores ID são indicados por um sinal de hash principal, #,
 
 `<div id="shayhowe">...</div>`
 
+## Seletores adicionais
+
+Os seletores são extremamente poderosos, e os seletores descritos aqui são os seletores mais comuns que encontraremos. Esses seletores também são apenas o começo. Existem muitos seletores mais avançados e estão prontamente disponíveis. Quando se sentir confortável com esses seletores, não tenha medo de procurar alguns dos seletores mais avançados.
+
+Tudo bem, tudo está começando a se unir. Nós adicionamos elementos a uma página dentro do nosso HTML, e podemos selecionar esses elementos e aplicar estilos usando o CSS. Agora vamos conectar os pontos entre o nosso HTML e CSS, e obter esses dois idiomas trabalhando juntos.
+
+# Referindo CSS
+
+Para que o nosso CSS fale com o nosso HTML, precisamos fazer referência ao nosso arquivo CSS dentro do nosso HTML. A melhor prática para referenciar o nosso CSS é incluir todos os nossos estilos numa única folha de estilo externa, que é referenciada a partir do elemento `<head>` do nosso documento HTML. O uso de uma única folha de estilo externa permite-nos usar os mesmos estilos em todo um site e rapidamente fazer alterações em todo o site.
+
+## Outras opções para adicionar CSS
+
+Outras opções para referenciar CSS incluem o uso de estilos internos e inline. Pode encontrar essas opções na natureza, mas geralmente são mal vistos, pois tornam os sites pesados.
+
+Para criar a nossa folha de estilo CSS externa, queremos usar o nosso editor de texto de escolha novamente para criar um novo arquivo de texto simples com uma extensão de arquivo .css. O nosso arquivo CSS deve ser salvo na mesma pasta ou numa subpasta, onde o nosso arquivo HTML está localizado.
+
+Dentro do elemento `<head>` do documento HTML, o elemento `<link>` é usado para definir a relação entre o arquivo HTML e o arquivo CSS. Como estamos ligando ao CSS, usamos o atributo rel com um valor de folha de estilo para especificar o seu relacionamento. Além disso, o atributo href (ou referência de hiperligação) é usado para identificar a localização ou o caminho do arquivo CSS.
+
+Considere o seguinte exemplo de um elemento `<head>` de documento HTML que faz referência a uma única folha de estilo externa.
+
+`<head>`
+
+  `<link rel="stylesheet" href="main.css">`
+
+`</head>`
+
+Para que o CSS seja processado corretamente, o caminho do valor do atributo href deve se correlacionar diretamente com o local onde o nosso arquivo CSS é salvo. No exemplo anterior, o arquivo main.css é armazenado no mesmo local que o arquivo HTML, também conhecido como diretório raiz.
+
+Se o nosso arquivo CSS estiver dentro de um subdiretório ou subpasta, o valor do atributo href precisa de se correlacionar com este caminho de acordo. Por exemplo, se o nosso arquivo main.css fosse armazenado dentro de um subdiretório denominado folhas de estilo, o valor do atributo href seria stylesheets / main.css, usando uma barra invertida para indicar a mudança para um subdiretório.
+
+Neste ponto, as nossas páginas estão a começar a ganhar vida, lenta mas seguramente. Nós não mergulhamos no CSS demais, mas pode ter notado que alguns elementos têm estilos padrão que não declaramos no nosso CSS. Esse é o navegador que impõe os seus próprios estilos CSS preferidos para esses elementos. Felizmente, podemos substituir esses estilos com bastante facilidade, e é o que faremos em seguida usando resfriamentos CSS.
+
+# Usando CSS Resets
+
+Todo o navegador Web possui os seus próprios estilos padrão para diferentes elementos. Como o Google Chrome processa títulos, parágrafos, listas e assim por diante pode ser diferente de como o Internet Explorer faz. Para garantir a compatibilidade entre navegadores, os reinícios CSS tornaram-se amplamente utilizados.
+
+CSS redefine cada elemento HTML comum com um estilo predefinido e fornece um estilo unificado para todos os navegadores. Esses reinícios geralmente envolvem a remoção de tamanho, margens, preenchimentos ou estilos adicionais e tonificando esses valores. Como o CSS cai de cima para baixo - mais sobre isso em breve - o nosso reset precisa de estar no topo da nossa folha de estilos. Isso garante que esses estilos sejam lidos primeiro e que todos os diferentes navegadores da Web estejam a trabalhar a partir de uma linha de base comum.
+
+Há um monte de resets diferentes disponíveis para uso, todos os quais têm os seus próprios pontos fortes. Um dos resets mais populares é o reinício de _Eric Meyer_, que foi adaptado para incluir estilos para os novos elementos HTML5.
+
+Se está a sentir-se um pouco mais aventureiro, também há Normalize.css, criado por Nicolas Gallagher. O Normalize.css concentra-se não na utilização de uma reinicialização total para todos os elementos comuns, mas sim na definição de estilos comuns para esses elementos. Isso requer uma compreensão mais forte do CSS, bem como a consciência do que gostaria que os seus estilos fossem.
+
+## Navegador cruzado Compatibilidade & Testes
+
+Como mencionado anteriormente, diferentes navegadores tornam os elementos de diferentes maneiras. É importante reconhecer o valor na compatibilidade e nos testes do navegador cruzado. Os sites não precisam de ficar exatamente iguais em todos os navegadores, mas devem estar próximos. Quais os navegadores que deseja suportar, e até que ponto, é uma decisão que vai precisar de fazer com base no que é melhor para o seu site.
+
+Ao todo, há um punhado de coisas para estar atento ao escrever CSS. A boa notícia é que tudo é possível, e com um pouco de paciência, descobriremos tudo.
+
+# Na prática
+
+Voltando para onde ficámos pela última vez no nosso site da conferência, vejamos se podemos adicionar um pouco de CSS.
+
+1. Dentro da nossa pasta "conferência de estilos", vamos criar uma nova pasta chamada "ativos". Vamos armazenar todos os recursos para o nosso site, como as nossas folhas de estilo, imagens, vídeos e assim por diante, nesta pasta. Para as nossas folhas de estilo, vamos em frente e adicionamos outra pasta chamada "folhas de estilo" dentro da pasta "ativos".
+
+2. Utilizando o nosso editor de texto, vamos criar um novo arquivo chamado main.css e salvá-lo na pasta "folhas de estilo" que acabámos de criar. 
+
+3. Se olhar-mos para o nosso arquivo index.html num navegador da Web, podemos ver que os elementos `<h1>` e `<p>` cada um têm estilos CSS padrão. Especificamente, eles têm um tamanho de letra e espaçamento únicos em torno deles. Usando a reinicialização de Eric Meyer, podemos diminuir esses estilos, permitindo que cada um deles seja desenhado a partir da mesma base. Para fazer isso, vamos ao site do Eric, copiem a reinicialização e colem-na no topo do nosso arquivo main.css. 
+
+/* http://meyerweb.com/eric/tools/css/reset/ 2. v2.0 | 20110126
+
+  License: none (public domain)
+
+*/
+
+html, body, div, span, applet, object, iframe,
+
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+
+a, abbr, acronym, address, big, cite, code,
+
+del, dfn, em, img, ins, kbd, q, s, samp,
+
+small, strike, strong, sub, sup, tt, var,
+
+b, u, i, center,
+
+dl, dt, dd, ol, ul, li,
+
+fieldset, form, label, legend,
+
+table, caption, tbody, tfoot, thead, tr, th, td,
+
+article, aside, canvas, details, embed,
+
+figure, figcaption, footer, header, hgroup,
+
+menu, nav, output, ruby, section, summary,
+
+time, mark, audio, video {
+
+  margin: 0;
+
+  padding: 0;
+
+  border: 0;
+
+  font-size: 100%;
+
+  font: inherit;
+
+  vertical-align: baseline;
+
+}
+
+/* HTML5 display-role reset for older browsers */
+
+article, aside, details, figcaption, figure,
+
+footer, header, hgroup, menu, nav, section {
+
+  display: block;
+
+}
+
+body {
+
+  line-height: 1;
+
+}
+ol, ul {
+  list-style: none;
+}
+
+blockquote, q {
+
+  quotes: none;
+
+}
+
+blockquote:before, blockquote:after,
+
+q:before, q:after {
+
+  content: '';
+
+  content: none;
+
+}
+
+table {
+
+  border-collapse: collapse;
+
+  border-spacing: 0;
+
+}
+
+
+
+
+
+
+
+
 
 
 

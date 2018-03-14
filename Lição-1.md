@@ -9,6 +9,8 @@ Dentro deste livro, vou mostrar-lhe como construir os seus próprios sites usand
 
 Antes de começar a aprender a construir sites com HTML e CSS, é importante compreender as diferenças entre os dois idiomas, a sintaxe de cada idioma e algumas terminologias comuns.
 
+1. `<a>`...`</a>`
+
 # O que é HTML & CSS?
 
 HTML, HyperText Markup Language, fornece estrutura de conteúdo e significado, definindo esse conteúdo como, por exemplo, títulos, parágrafos ou imagens. CSS ou Cascading Style Sheets, é um idioma de apresentação criado para modelar a aparência do conteúdo, usando, por exemplo, tipos de letra ou cores.

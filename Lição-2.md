@@ -150,6 +150,178 @@ XXXIMAGEM
 
 ### Artigo
 
+O elemento `<artigo>` é usado para identificar uma secção de conteúdo independente e autónomo que pode ser distribuído ou reutilizado de forma independente. Muitas vezes, usaremos o elemento `<artigo>` para marcar publicações de blog, artigos de jornal, conteúdo enviado pelo utilizador e outros.
+
+Ao decidir se deseja usar o elemento `<artigo>`, devemos determinar se o conteúdo dentro do elemento pode ser replicado noutro lugar sem confusão. Se o conteúdo do elemento `<artigo>` fosse removido do contexto da página e colocado, por exemplo, dentro de um email ou trabalho impresso, esse conteúdo ainda deveria ter sentido.
+
+
+XXXIMAGEM
+
+### Secção
+
+O elemento `<section>` é usado para identificar um grupo temático de conteúdo, que geralmente, mas nem sempre, inclui um título. O grupo de conteúdo dentro do elemento `<section>` pode ser de natureza genérica, mas é útil identificar todo o conteúdo como relacionado.
+
+O elemento `<section>` é comum usa-lo para dividir e fornecer hierarquia para uma página.
+
+
+XXXIMAGEM
+
+### Decidir entre `<artigo>`, `<secção>` ou `<div>` Elementos
+
+Às vezes, torna-se bastante difícil decidir qual elemento - `<artigo>`, `<section>`, ou `<div>` - é o melhor elemento para o trabalho com base no seu significado semântico. O truque aqui, como com cada decisão semântica, é olhar para o conteúdo.
+
+Ambos os elementos `<article>` e `<section>` contribuem para a estrutura de um documento e ajudam a delinear um documento. Se o conteúdo estiver a ser agrupado apenas para fins de estilo e não fornece valor ao contorno de um documento, use o elemento `<div>`.
+
+Se o conteúdo adiciona ao esboço do documento e pode ser redistribuído ou sindicado independentemente, use o elemento `<artigo>`.
+
+Se o conteúdo adiciona ao esboço do documento e representa um grupo temático de conteúdo, use o elemento <section>.
+
+### De lado
+
+O elemento `<de lado>` contém conteúdo, como barras laterais, inserções ou explicações breves, que está tangencialmente relacionado ao conteúdo que o rodeia. Quando usado um elemento `<artigo>`, por exemplo, o elemento `<de lado>` pode identificar o conteúdo relacionado ao autor do artigo.
+
+Podemos instintivamente pensar no elemento `<lado>` como um elemento que aparece no lado esquerdo ou direito de uma página. No entanto, devemos lembrar que todos os elementos estruturais, incluindo o elemento `<de lado>`, são elementos de nível do bloco e, como tal, aparecerão numa nova linha, ocupando a largura total disponível da página ou do elemento que eles são juntos dentro, também conhecido como o elemento pai.
+
+XXXIMAGEM
+
+Vamos discutir como mudar a posição de um elemento, talvez colocá-lo à direita ou a esquerda de um grupo de conteúdo, na Lição 5, "Posicionando Conteúdo".
+
+### Rodapé
+
+O elemento `<footer>` identifica o fecho ou o fim de uma página, artigo, secção ou outro segmento de uma página. Geralmente o elemento `<footer>` é encontrado na parte inferior do seu elemento pai. O conteúdo dentro do elemento `<footer>` deve ser uma informação relativa e não deve divergir do documento ou secção em que está incluído.
+
+
+XXXIMAGEM
+
+Com elementos estruturais e elementos baseados em texto sob nossos cintos, o nosso conhecimento em HTML está realmente a começar a crescer. Agora é um bom momento para rever o nosso site da Conferência Styles e ver se podemos fornecer uma estrutura um pouco melhor.
+
+
+# Na prática
+
+Atualmente, o nosso site da Conferência Styles não possui estrutura real e conteúdo para esse assunto. Vamos demorar algum tempo a expandir nossa página inicial um pouco.
+
+1. Usando nosso arquivo index.html existente, vamos adicionar um elemento `<header>`. Nosso elemento `<header>` deve incluir o elemento `<h1>` existente; Vamos também adicionar um elemento `<h3>` como um slogan para suportar o elemento <h1>.
+
+XXX IMAGEM
+
+2. Após o nosso elemento `<header>`, vamos adicionar um novo grupo de conteúdo, usando o elemento `<section>`, que apresenta a conferência. Vamos começar esta secção com um novo elemento `<h2>` e terminá-lo com o parágrafo existente.
+
+XXXIMAGEM
+
+3.Após a introdução à conferência, vamos adicionar outro grupo de conteúdo que usaremos nalgumas das páginas que iremos adicionar, especificamente as páginas de speakers, agendamento e local. Cada uma das páginas que estamos a usar também deve residir dentro da sua própria secção e incluir texto de suporte.
+
+Vamos agrupar todos os teasers dentro de um elemento `<section>`, e cada provocador individual também será envolvido dentro de um elemento `<section>`. Ao todo, teremos três elementos `<secção>` dentro de outro elemento `<secção>`.
+
+XXXIMAGEM
+
+4.Por fim, vamos adicionar os direitos de autor dentro do elemento `<footer>` no final da nossa página. Para isso, vamos usar o elemento `<small>`, que semanticamente representa comentários laterais e impressões pequenas, perfeitas para os direitos de autor.
+
+Geralmente, o conteúdo dentro do elemento `<small>` será renderizado como, bem, pequeno, mas o reset CSS impedirá que isso aconteça.
+
+XXXIMAGEM
+
+Agora, podemos ver a página inicial a começar a ganhar vida.
+
+XXXIMAGEM
+
+### Codificar Carateres Especiais
+
+O elemento `<h3>` dentro do elemento `<header>`, bem como o elemento `<small>` no nosso elemento `<footer>`, têm algumas coisas interessantes. Especificamente, alguns caracteres especiais dentro desses elementos que estão codificados.
+
+Os caracteres especiais incluem vários sinais de pontuação, letras acentuadas e símbolos. Quando escrito diretamente em HTML, eles podem ser mal interpretados ou confundidos com o caracter errado; portanto, eles precisam ser codificados.
+
+Cada carater codificado começará com um & , e terminará com um ponto-e-vírgula; O que cai entre o e comercial e o ponto e vírgula é a codificação única de um carater, seja um nome ou codificação numérica.
+
+Por exemplo, codificamos a palavra "resumé" como resum&eacute;. Dentro do nosso cabeçalho, codificamos nos en e nos traços, e dentro do nosso rodapé codificamos o símbolo de direitos de autor. Para referência, uma longa lista de codificações de caracteres pode ser encontrada em Copiar Colar o carater.
+
+
+Com a página inicial ganahdno forma, vamos dar uma olhadela na criação de hiperlinks para que possamos adicionar páginas adicionais e construir o resto do nosso site.
+
+
+#Criar Hyperlinks
+
+Junto com o texto, um dos principais componentes da Internet é o hiperlink, que fornece a capacidade de se conectar de uma página Web ou de um recurso para outro. Os hiperlinks são estabelecidos usando a âncora, `<a>`, elemento no nível de linha. Para criar um link de uma página (ou recurso) para outra, é necessário o atributo href, conhecido como referência de hiperlink. O valor do atributo href identifica o destino do link.
+
+Por exemplo, clicar no texto "Shay", que está envolvido dentro do elemento âncora com o valor do atributo href de http://shayhowe.com, levará os utilizadores ao site.
+
+XXXIMAGEM
+
+
+### Criar Hyperlinks Demo
+
+XXXIMAGEM
+
+### Elementos de nível do bloco com âncoras
+
+Por natureza, o elemento âncora, `<a>`, é um elemento em linha e, de acordo com os padrões da web, elementos no nível de linha podem não conter elementos de nível do bloco. Com a introdução do HTML5, no entanto, os elementos âncoras especificamente têm permissão para envolver os blocos, inline ou outros elementos de nível. Esta é uma interrupção da convenção padrão, mas é permitido para permitir que blocos inteiros de conteúdo numa página se tornem links.
+
+### Caminhos relativos e absolutos
+
+Os dois tipos mais comuns de links são links para outras páginas do mesmo site e links para outros sites. Esses links são identificados pelos seus valores de atributo href, também conhecidos como seus caminhos.
+
+Links apontandos para outras páginas do mesmo site terão um caminho relativo, que não inclui o domínio (.com, .org, .edu, etc.) no valor do atributo href. Como o link está apontando para outra página no mesmo site, o valor do atributo href precisa incluir apenas o nome do arquivo da página que está a ser vinculada a: about.html, por exemplo.
+
+Se a página estiver vinculada para residir dentro de um diretório diferente ou pasta, o valor do atributo href precisará refletir isso também. Diga que a página about.html reside no diretório das páginas; o caminho relativo seria então páginas / about.html.
+
+Vincular a outros sites fora do atual exige um caminho absoluto, onde o valor do atributo href deve incluir o domínio completo. Um link para o Google precisaria do valor do atributo href de http://google.com, começando com http e incluindo o domínio, .com neste caso.
+
+Aqui, clicar no texto "Sobre" abrirá a página about.html dentro do navegador. Ao clicar no texto "Google", por outro lado, abrirá http://google.com/ no navegador.
+
+
+XXXIMAGEM
+
+### Ligação a um endereço de e-mail
+
+Ocasionalmente, podemos querer criar uma hiperligação para o nosso endereço de e-mail - por exemplo, texto de hiperlink que diz "Email Me", que quando clicado abre o cliente de e-mail padrão de um utilizador. No mínimo, o endereço de e-mail para o qual o e-mail está sendo enviado é preenchido; Outras informações, como uma linha de assunto e texto corporal, também podem ser incluídas.
+
+Para criar um link de e-mail, o valor do atributo href precisa começar com mailto: seguido do endereço de e-mail ao qual o e-mail deve ser enviado. Para criar um link de e-mail para shay@awesome.com, por exemplo, o valor do atributo href seria mailto: shay@awesome.com.
+
+Além disso, o assunto, o texto do corpo e outras informações para o e-mail podem ser preenchidas. Para adicionar uma linha de assunto, incluiremos o assunto = parâmetro após o endereço de e-mail. O primeiro parâmetro que segue o endereço de e-mail deve começar com um ponto de interrogação,?, Para vinculá-lo ao caminho de hiperlink. Múltiplas palavras dentro de uma linha de assunto exigem que os espaços sejam codificados usando %20.
+
+A adição de texto do corpo funciona da mesma forma que a adição do assunto, desta vez usando o parâmetro body = no valor do atributo href. Como estamos a vincular um parâmetro a outro, precisamos de usar o &, para separar os dois. Tal como acontece com o assunto, os espaços devem ser codificados usando %20 e as quebras de linha devem ser codificadas usando %0A.
+
+No total, um link para shay@awesome.com com o assunto "Reaching Out" e o texto do corpo de "How are you" exigiria um valor de atributo href de mailto: shay@awesome.com? Subject = Alcançando% 20Out & body = How% 20% 20você.
+
+Aqui está a queda total:
+
+XXXIMAGEM
+
+### Abrir links numa nova janela
+
+Um recurso disponível com hiperlinks é a capacidade de determinar onde um link abre quando clicado. Normalmente, os links abrem na mesma janela a partir da qual são clicados; No entanto, os links também podem ser abertos numa nova janela.
+
+Para desencadear a ação de abrir um link numa nova janela, use o atributo de destino com um valor de _blank. O atributo de destino determina exatamente onde o link será exibido e o valor _blank especifica uma nova janela.
+
+Para abrir http://shayhowe.com/ numa nova janela, o código ficaria assim:
+
+XXXIMAGEM
+
+### Ligação para partes da mesma página
+
+Periodicamente veremos hiperlinks que se ligam a parte da mesma página em que o link aparece. Um exemplo comum desses links da mesma página são links "Voltar ao topo" que retornam um utilizador para o topo de uma página.
+
+Podemos criar um link na página, estabelecendo primeiro um atributo id no elemento ao qual desejamos vincular e, em seguida, usando o valor desse atributo id dentro do atributo href de um elemento de âncora.
+
+Usando o link "Voltar ao topo" como um exemplo, podemos colocar um valor de atributo id de topo no elemento <body>. Agora, podemos criar um elemento de âncora com um valor de atributo href de #top, sinal de libra e tudo, para ligar ao início do elemento <body>.
+
+O código para este link da mesma página seria o seguinte:
+
+XXXIMAGEM
+
+Os hiperlinks são incrivelmente úteis e revolucionaram a forma como usamos a Internet. Até agora, cobrimos como vincular a outras páginas ou sites, bem como criar links de e-mail e links para partes da mesma página. Antes de avançarmos, vamos criar alguns links.
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

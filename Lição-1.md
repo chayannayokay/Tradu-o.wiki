@@ -195,6 +195,58 @@ Além dos termos HTML, existem alguns termos comuns do CSS que talvez queira fam
 Os seletores geralmente segmentam um valor de atributo, como um valor id ou classe, ou segmentam o tipo de elemento, como `<h1>` ou `<p>`.
 
 Dentro do CSS, os seletores são seguidos com suportes curly, {}, que abrangem os estilos a serem aplicados ao elemento selecionado. O seletor aqui está segmentando todos os elementos `<p>`.
+
+p { ... }
+
+### Propriedades
+
+Uma vez que um elemento é selecionado, uma propriedade determina os estilos que serão aplicados a esse elemento. Os nomes das propriedades caem após um seletor, dentro dos suportes curly, {}, e imediatamente antes a dois pontos,:. Existem inúmeras propriedades que podemos usar, como fundo, cor, tamanho da letra, altura e largura, e as novas propriedades são frequentemente adicionadas. No código a seguir, vamos definir as propriedades de cor e tamanho da letra a serem aplicadas a todos os elementos `<p>`.
+
+p {
+
+  color: ...;
+
+  font-size: ...;
+
+}
+
+### Valores
+
+Até agora, selecionámos um elemento com um seletor e determinámos o estilo que gostaríamos de aplicar com uma propriedade. Agora, podemos determinar o comportamento dessa propriedade com um valor. Os valores podem ser identificados como o texto entre os dois pontos, e o ponto-e-vírgula; Aqui vamos selecionar todos os elementos `<p>` e definir o valor da propriedade de cor como laranja e o valor da propriedade tamanho da letra para ser 16 pixels.
+
+p {
+
+  color: orange;
+
+  font-size: 16px;
+
+}
+
+Para rever, no CSS, o nosso conjunto de regras começa com o seletor, que é seguido imediatamente por suportes curly. Estes suportes curly são declarações que consistem em pares de propriedades e valores. Cada declaração começa com uma propriedade, que é seguida por dois pontos, o valor da propriedade e, finalmente, um ponto e vírgula.
+
+É uma prática comum induzir os pares de propriedades e valores dentro dos suportes curly. Tal como acontece com o HTML, estas indentações ajudam a manter o nosso código organizado e legível.
+
+XXXIMAGEM
+
+Conhecer alguns termos comuns e a sintaxe geral do CSS é um excelente começo, mas temos mais alguns itens para aprender antes de avançar para o mais profundo. Especificamente, precisamos de examinar mais de perto como funcionam os seletores dentro do CSS.
+
+# Trabalhando com os Seletores
+
+Os seletores, como mencionado anteriormente, indicam quais os elementos HTML que estão a ser desenhados. É importante entender completamente como usar os seletores e como eles podem ser alavancados. O primeiro passo é familiarizar-se com os diferentes tipos de seletores. Começaremos com os seletores mais comuns: tipo, classe e seletores de ID.
+
+### Selectores de tipo
+
+## CSS
+
+div { ... }
+
+## HTML
+
+`<div>...</div> `
+         
+`<div>...</div>`
+
+
     
     
     

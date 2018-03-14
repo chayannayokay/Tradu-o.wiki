@@ -22,9 +22,28 @@ Com esta compreensão da diferença entre HTML e CSS, vamos mergulhar em HTML co
 Ao começar o HTML, provavelmente encontrará novos termos, e muitas vezes estranhos. Ao longo do tempo, vai-se tornando mais familiar com todos eles, mas os três termos HTML comuns pelos quais deve começar são elementos, tags e atributos.
 
 ### Elementos
+
 Elementos são designadores que definem a estrutura e o conteúdo dos objetos dentro de uma página. Alguns dos elementos mais utilizados incluem múltiplos níveis de títulos (identificados como `<h1>` através de elementos `<h6>`) e parágrafos (identificados como o elemento `<p>`); A lista continua a incluir os elementos `<a>`, `<div>`, `<span>`, `<strong>` e `<em>`, e muito mais.
 
-Os elementos são identificados pelo uso de suportes de ângulos inferiores e maiores, <>, em torno do nome do elemento. Assim, um elemento se parecerá com o seguinte:
+Os elementos são identificados pelo uso de suportes de ângulos inferiores e maiores, <>, em torno do nome do elemento. 
+
+Assim, um elemento se parecerá com o seguinte:
+
+1. `<a>`
+
+### Tags
+
+O uso de contornos inferiores e maiores do que em torno de um elemento cria o que é conhecido como uma etiqueta. As tags geralmente ocorrem em pares de tags de abertura e fechamento.
+
+Uma marca de abertura marca o início de um elemento. Consiste em um sinal menos que seguido pelo nome de um elemento, e depois termina com um sinal maior que; por exemplo, <div>.
+
+Uma marca de fechamento marca o fim de um elemento. Consiste em um sinal menos que seguido por uma barra inclinada e o nome do elemento, e depois termina com um sinal maior que; por exemplo, </ div>.
+
+O conteúdo que cai entre as tags de abertura e de fechamento é o conteúdo desse elemento. Um link âncora, por exemplo, terá uma tag de abertura de <a> e uma tag de fechamento de </a>. O que cai entre essas duas tags será o conteúdo do link de âncora.
+
+Então, as tags de âncora ficarão um pouco assim:
+
+
 
 
 

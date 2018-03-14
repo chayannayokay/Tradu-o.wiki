@@ -71,7 +71,7 @@ XXXIMAGEM
 XXXIMAGEM
 
 
-# Paragrafos
+### Paragrafos
 
 Os títulos são frequentemente seguidos de parágrafos de suporte. Os parágrafos são definidos usando o elemento de nível do bloco `<p>`. Os parágrafos podem aparecer um após o outro, adicionando informações a uma página conforme desejado. Aqui está um exemplo de como configurar parágrafos.
 

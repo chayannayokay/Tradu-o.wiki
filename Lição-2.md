@@ -1,5 +1,6 @@
- Getting to Know HTML
-In this Lesson 2
+# lição 2
+### Getting to Know HTML
+ In this Lesson 2
 HTML
 
     Semantics Overview

@@ -62,6 +62,8 @@ O código anterior exibirá o texto "Shay Howe" na página Web e vai conduzir os
 
 Agora que tem conhecimento de quais são os elementos, tags e atributos HTML, vamos dar uma olhada na nossa primeira página web. Se alguma coisa parece nova aqui, sem preocupações - vamos decifrá-lo à medida que avançamos.
 
+# Configurando a Estrutura do Documento HTML
+
 
 
 

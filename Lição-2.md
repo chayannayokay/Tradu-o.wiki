@@ -64,4 +64,66 @@ Cada nível de título deve ser usado onde é semanticamente avaliado, e não de
 Aqui está um exemplo de HTML para todos os diferentes níveis de cabeçalho e a exibição resultante em uma página Web.
 
 
+XXXIMAGEM
+
+
+
+XXXIMAGEM
+
+
+# Paragrafos
+
+Os títulos são frequentemente seguidos de parágrafos de suporte. Os parágrafos são definidos usando o elemento de nível do bloco `<p>`. Os parágrafos podem aparecer um após o outro, adicionando informações a uma página conforme desejado. Aqui está um exemplo de como configurar parágrafos.
+
+
+XXXIMAGEM
+
+### Paragrafo Demo
+
+XXXIMAGEM
+
+### Texto em negrito com forte
+
+Para por o texto em negrito e colocar uma forte importância nisso, usaremos o elemento `<strong>` em nível de linha. Existem dois elementos que serão em negrito para nós: os elementos `<strong>` e `<b>`. É importante compreender a diferença semântica entre os dois.
+
+O elemento `<strong>` é utilizado semanticamente para dar uma grande importância ao texto e, portanto, é a opção mais popular para o texto em negrito. O elemento `<b>`, por outro lado, semanticamente significa deslocalizar estilisticamente o texto, o que nem sempre é a melhor escolha para o texto que merece atenção proeminente. Temos que avaliar o significado do texto que desejamos definir como negrito e escolher um elemento em conformidade.
+
+Aqui estão as duas opções de HTML para criar texto em negrito em ação:
+
+
+XXXIMAGEM
+
+### Texto em negrito com forte demonstração
+
+XXXIMAGEM
+
+### Texto com ênfase em Itálico
+
+Para colocar o texto em itálico, colocando ênfase nisso, usamos o elemento em nível de linha `<em>`. Tal como acontece com os elementos para texto em negrito, existem dois elementos diferentes que iram por o texto em itálico, cada um com um significado semântico ligeiramente diferente.
+
+O elemento `<em>` é usado semanticamente para colocar uma ênfase stressada no texto; é, portanto, a opção mais popular para o texto em itálico. A outra opção, o elemento `<i>`, é usada semanticamente para transmitir texto em uma voz ou tom alternativo, quase como se fosse colocado entre aspas. Mais uma vez, precisamos avaliar o significado do texto que queremos em itálico e escolher um elemento em conformidade.
+
+Aqui está o código HTML para itálico:
+
+XXXIMAGEM
+
+### Texto Itálico com Emphasis Demo
+
+XXXIMAGEM
+
+Esses elementos de nível de texto são bastante úteis para dar vida ao nosso conteúdo. Além disso, existem elementos estruturalmente baseados. Enquanto os elementos baseados em texto identificam títulos e parágrafos, elementos estruturais identificam grupos de conteúdo, como cabeçalhos, artigos, rodapés e por adiante. 
+
+
+# Estrutura de construção
+
+
+
+
+
+
+
+
+
+
+
 

@@ -246,6 +246,43 @@ div { ... }
          
 `<div>...</div>`
 
+## Seletores de classe
+
+Os seletores de classe permitem-nos selecionar um elemento com base no valor do atributo da classe do elemento. Os seletores de classe são um pouco mais específicos do que os seletores de tipo, pois selecionam um grupo específico de elementos ao invés de todos os elementos de um tipo.
+
+Os seletores de classe permitem-nos aplicar os mesmos estilos a diferentes elementos ao mesmo tempo usando o mesmo valor de atributo de classe em vários elementos.
+
+Dentro do CSS, as classes são indicadas por um período de liderança,., Seguido pelo valor do atributo da classe. Aqui, o seletor de classe selecionará qualquer elemento que contenha o valor do atributo da classe de _awesome_, incluindo elementos de divisão e parágrafo.
+
+###  CSS
+
+.awesome { ... }
+
+###  HTML
+
+`<div class="awesome">...</div>`
+
+`<p class="awesome">...</p>`
+
+## Selectores de ID
+
+Os seletores de identidade são ainda mais precisos do que os seletores de classe, pois visam apenas um elemento exclusivo por vez. Assim como os seletores de classe usam o valor do atributo de classe de um elemento como seletor, os seletores ID usam o valor do atributo id de um elemento como seletor.
+
+Independentemente do tipo de elemento que aparece, os valores de atributo id só podem ser usados uma vez por página. Se forem utilizados, eles devem ser reservados para elementos significativos.
+
+Dentro do CSS, os seletores ID são indicados por um sinal de hash principal, #, seguido do valor do atributo id. Aqui, o seletor ID só selecionará o elemento que contém o valor do atributo id de _shayhowe_.
+
+###  CSS
+
+#shayhowe { ... }
+
+###  HTML
+
+`<div id="shayhowe">...</div>`
+
+
+
+
 
     
     

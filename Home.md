@@ -1,7 +1,6 @@
 ### Lição 1
 # Construindo a tua primeira página web
-## Se conseguires, imagina como era antes da invenção da Internet. Os Websites não existiam, e os livros, impressos em papel, foram a tua principal fonte de informação. It took a considerable amount of effort—and reading—to track down the exact piece of information you were after.
-
+## Se conseguires, imagina como era antes da invenção da Internet. Os Websites não existiam, e os livros, impressos em papel, foram a tua principal fonte de informação. Foi preciso um esforço considerável - e leitura - para rastrear a informação exata que se estava à procura.
 Today you can open a web browser, jump over to your search engine of choice, and search away. Any bit of imaginable information rests at your fingertips. And chances are someone somewhere has built a website with your exact search in mind.
 
 Within this book I’m going to show you how to build your own websites using the two most dominant computer languages—HTML and CSS.

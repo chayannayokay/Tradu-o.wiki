@@ -52,6 +52,7 @@ Os atributos são propriedades usadas para fornecer informações adicionais sob
 
 Os atributos são definidos dentro da etiqueta de abertura, após o nome de um elemento. Geralmente, os atributos incluem um nome e um valor. O formato desses atributos consiste no nome do atributo seguido por um sinal de igual e, em seguida, por um valor de atributo cotado. Por exemplo, um elemento `<a>` que inclua um atributo href pareceria o seguinte:
 
+1. `<a href="http://shayhowe.com/">Shay Howe</a>`
 
 
 

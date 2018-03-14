@@ -310,23 +310,71 @@ XXXIMAGEM
 
 Os hiperlinks são incrivelmente úteis e revolucionaram a forma como usamos a Internet. Até agora, cobrimos como vincular a outras páginas ou sites, bem como criar links de e-mail e links para partes da mesma página. Antes de avançarmos, vamos criar alguns links.
 
+# Na prática
+
+É hora de levar a Conferência Styles de um site de uma única página para um site completo com várias páginas, todas as quais serão vinculadas usando hiperlinks.
+
+1. Começamos por fazer o texto "Conferência de estilos" dentro do elemento `<h1>` no nosso link de elemento `<header>` para a página index.html.
+
+Porque já estamos na página index.html, isso pode parecer um pouco estranho e, com razão, mas como o cabeçalho é replicado noutras páginas, o link para a página inicial fará sentido.
+
+XXXIMAGEM
+
+2.Para navegar em todas as diferentes páginas, vamos adicionar um menu de navegação, usando o elemento `<nav>`, no nosso elemento `<header>`. Estaremos a criar páginas de speakers, agendamento, local e registro para entrar com nossa página inicial, então devemos criar links para todos.
+
+XXXIMAGEM
+
+3.Vamos também adicionar o mesmo menu de navegação do nosso elemento `<header>` para nosso elemento `<footer>` por conveniência.
+
+XXXIMAGEM
 
 
+4.Dentro do elemento `<section>` que apresenta a nossa conferência, logo abaixo do nosso cabeçalho, também devemos incluir um link para registar a conferência. Colocar um link abaixo do parágrafo funcionará perfeitamente.
 
+XXXIMAGEM
 
+5.Não podemos esquecer de adicionar links para todas as secções que provocam as outras páginas. Dentro de cada secção, vamos embrulhar ambos os elementos `<h3>` e `<h5>` dentro de um elemento âncora vinculando-se à página apropriada.
 
+Queremos garantir que façamos isso para cada secção conforme.
 
+XXXIMAGEM
 
+6.Agora precisamos de criar algumas páginas novas. Vamos criar os arquivos speakers.html, schedule.html, venue.html e register.html. Esses arquivos devem estar dentro da mesma pasta que o arquivo index.html, porque os estamos a manter dentro da mesma pasta, todos os links devem funcionar como esperado.
 
+Para garantir que todas as páginas sejam iguais, asseguremos que todos esses novos arquivos tenham a mesma estrutura do documento e os elementos `<header>` e `<footer>` como o arquivo index.html.
 
+É oficial, não estamos mais a trabalhar com uma única página, mas sim um site completo.
 
+XXXIMGAGEM
 
+### Demo & Source Code
 
+Abaixo, pode visualizar o site da Conferência Styles no seu estado atual, bem como fazer o download do código-fonte do site no seu estado atual.
 
+XXXDOWNLOAD
 
+# Sumário
 
+A semântica, conforme discutido nesta lição, é essencial para fornecer ao nosso HTML com estrutura e significado. Avançando, apresentamos periodicamente novos elementos, todos os quais virão com seu próprio significado semântico. É o significado de todos esses elementos que proporcionará o nosso conteúdo com maior valor.
 
+Mais uma vez, nesta lição cobrimos o seguinte:
 
+* Quais são as semânticas e porque são importantes?
+* `<div>` s e `<spanans>` s, e a diferença entre os elementos do nível do bloco e do nível interno
+* Quais os elementos baseados no texto que melhor representam o conteúdo de uma página
+* Os elementos estruturais HTML5 e como definir a estrutura e organização do nosso conteúdo e página
+* Como usar hiperlinks para navegar entre páginas da web ou sites
 
+Espero que esteja a começar a sentir se muito bem em HTML. Ainda há um pouco para aprender, mas a base está no lugar. De seguida, vamos dar uma olhada mais profunda no CSS.
 
+# Recursos e Links
 
+XXXIMAGEM
+
+# Saiba mais HTML e CSS ou estude outros tópicos
+
+Aprender a codificar HTML e CSS e criar sites bem-sucedidos pode ser um desafio e, às vezes, ajuda e explicação adicionais podem percorrer um longo caminho. Felizmente, há muitas escolas on-line, campos de treinamento, oficinas e similares, que podem ajudar.
+
+Seleccione o tópico de interesse abaixo e será recomendado um curso que proporcionará a melhor oportunidade de aprendizagem para você.
+
+XXXIMAGEM

@@ -432,17 +432,17 @@ Infelizmente, o nosso site da Conferência de Estilos está inactivo nesta liç�
 
 Para recapitular brevemente, nesta lição discutimos o seguinte:
 
-* How style sheets cascade from the top to the bottom of a file
+* Como as folhas de estilo caiem de cima para baixo de um arquivo
 
-* What specificity is and how we can calculate it
+* Qual a especificidade e como podemos calcular
 
-* How to combine selectors to target specific elements or groups of elements
+* Como combinar seletores para direcionar elementos específicos ou grupos de elementos
 
-* How to use multiple classes on a single element to layer on different styles for more modular code
+* Como usar várias classes em um único elemento para camada em estilos diferentes para um código mais modular
 
-* The different color values available to use within CSS, including keyword, hexadecimal, RGB, and HSL values
+* Os diferentes valores de cores disponíveis para usar dentro de CSS, incluindo valores de palavra-chave, hexadecimal, RGB e HSL
 
-* The different length values available to use within CSS, including pixels, percentages, and em units
+* Os diferentes valores de comprimento disponíveis para usar dentro de CSS, incluindo pixels, porcentagens e unidades em.
 
 Ainda temos muito a descobrir, mas os fundamentos estão a começar a cair no lugar. Dentro das próximas lições, continuaremos a mergulhar no CSS, e o nosso site realmente vai começar a ganhar alguma forma.
 

@@ -36,4 +36,20 @@ Por exemplo, se tivermos um `<div>` com um fundo laranja que contenha links de s
 
 
 
+IMAGEM
+
+
+### Comentários em HTML & CSS
+
+O código anterior inclui pontos de exclamação dentro do HTML, e está tudo bem. Esses não são elementos, são comentários.
+
+HTML e CSS dão nos a possibilidade de deixar comentários dentro do nosso código, e qualquer conteúdo dentro de um comentário não será exibido na página web. Os comentários ajudam a manter os nossos arquivos organizados, permitem definir lembretes e fornecer uma maneira de nós gerirmos de forma mais eficiente o nosso código. Os comentários tornam se  especialmente úteis quando há várias pessoas a trabalhar nos mesmos arquivos.
+
+Os comentários em HTML começam com `<! - e terminam com ->`. Os comentários do CSS começam com `/ * e terminam com * /`.
+
+
+
+
+
+
 

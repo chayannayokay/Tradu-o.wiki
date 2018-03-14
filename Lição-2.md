@@ -1,25 +1,12 @@
-# lição 2
-### Getting to Know HTML
- In this Lesson 2
-HTML
+### Lição 2
+#  Conhecer HTML
 
-    Semantics Overview
-    Divisions & Spans
-    Text-Based Elements
-    Building Structure
-    Creating Hyperlinks
+Com a nossa introdução ao HTML e ao CSS completa, está na hora de ir um pouco mais fundo em relação a HTML e analisar os vários componentes que fazem parte desta linguagem.
 
-Share
+Para começar a construir websites, precisamos de aprender um pouco sobre quais são os elementos HTML  que são melhores para exibir os diferentes tipos de conteúdo. Também é importante entender como é que os elementos são visualmente exibidos numa página web, bem como o que os diferentes elementos significam semanticamente.
 
-    Share on Twitter
-    Share on Facebook
-    Share on Google+
+## Visão geral semântica
 
-The Brother QL-1100 label printers makes app integration easy.
-ads via Carbon
+Então, o que é exatamente semânticas? A semântica em HTML é a prática de dar conteúdo no significado e estrutura da página usando o elemento apropriado. O código semântico descreve o valor do conteúdo numa página, independentemente do estilo ou aparência desse conteúdo. Existem vários benefícios para o uso de elementos semânticos, incluindo a possibilidade de computadores, leitores de ecrã, mecanismos de busca e outros dispositivos para ler e entender o conteúdo de uma página Web. Além disso, o HTML semântico é mais fácil de trabalhar, pois mostra claramente sobre o que é cada conteúdo.
 
-With our introduction to HTML and CSS complete, it’s time to dig a little deeper into HTML and examine the different components that make up this language.
-
-In order to start building websites, we need to learn a little about which HTML elements are best used to display different types of content. It’s also important to understand how elements are visually displayed on a web page, as well as what different elements mean semantically.
-
-Using the proper element for the job goes a long way, and we’ll want to make well-informed decisions in the process.
+Avançando, à medida que novos elementos são introduzidos, falaremos sobre o que realmente significam esses elementos e o tipo de conteúdo que melhor representam. Antes de fazer isso, no entanto, vejamos dois elementos - `<div>`s e `<span>`s - que na verdade não possuem nenhum valor semântico. Eles existem apenas para fins de estilo.

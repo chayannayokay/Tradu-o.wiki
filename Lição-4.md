@@ -280,29 +280,95 @@ XXXIMAGEM
 O modelo de caixa é uma das partes mais confusas de aprender a escrever HTML e CSS. É também uma das partes mais poderosas do HTML e do CSS, e uma vez que o dominamos, a maioria dos outros - como o conteúdo de posicionamento - virá com bastante facilidade.
 
 
+## Na prática
+
+Vamos voltar ao nosso site da Conferência Styles para centrá-lo na página e adicionar mais conteúdo.
+
+1. Vamos começar por ajustar o tamanho da nossa caixa para usar a versão da caixa de borda do modelo da caixa, o que tornará o tamanho de todos os nossos elementos muito mais fácil. Dentro do nosso arquivo main.css, logo abaixo do nosso reset, vamos adicionar um comentário para identificar o código para o que será a nossa grade e ajudar a determinar o layout do nosso site. Estamos a colocar isso abaixo do nosso reset para que ele caia na posição correta dentro da cascata.
+
+A partir daí, podemos usar o seletor universal, *, juntamente com pseudo-elementos universais, *: antes e *: depois, para selecionar todos os elementos imagináveis e alterar o tamanho da caixa para a caixa de borda. Lembre-se, vamos querer incluir os prefixos de fornecedor necessários para a propriedade box-sizing, pois é uma propriedade relativamente nova.
+
+XXXIMAGEM
 
 
+2. Em seguida, queremos criar uma classe que servirá como um recipiente para nossos elementos. Podemos usar essa classe de conteúdo em diferentes elementos para definir uma largura comum, centrar os elementos na página e aplicar algum preenchimento horizontal comum.
 
+Logo abaixo do nosso conjunto de regras de seletor universal, vamos criar um seletor com uma classe de conteúdo. Dentro deste selector vamos definir a nossa largura para 960 pixels, o preenchimento esquerdo e direito para 30 pixels, as margens superior e inferior para 0 e as margens esquerda e direita para auto.
 
+Definir uma largura diz ao browser definitivamente como é amplo qualquer elemento com a classe de recipiente. Usando uma margem de auto esquerda e direita em conjunto com essa largura, o browser descobre automaticamente as margens esquerda e direita iguais para o elemento, centralizando-o na página. Por fim, o preenchimento esquerdo e direito garante que o conteúdo não esteja diretamente na borda do elemento e oferece um pouco de espaço para o conteúdo.
 
+XXXIMAGEM
 
+3. Agora que temos uma classe de conteúdo disponível para usar, vamos em frente e apliquemos a classe de conteúdo em todo o  HTML para os elementos `<header>` e `<footer>` em cada página, incluindo o index.html, speakers.html, schedule.html , local.html e register.html arquivos.
 
+XXXIMAGEM
 
+4. Enquanto estivermos nisso, vamos continuar e centrar o resto do conteúdo nas páginas. Na página inicial, no arquivo index.html, vamos adicionar a classe de conteúdo a cada elemento `<section>` na página, um para nossa secção de heróis (a secção que apresenta a conferência) e uma para a secção de provocações.
 
+XXXIMAGEM
 
+Além disso, vamos embrulhar todos os elementos `<h1>` em cada página com um elemento `<section>` com a classe de conteúdo.
 
+XXXIMAGEM
 
+Vamos voltar e ajustar esses elementos e classes mais tarde, por enquanto, estamos a ir na direção certa.
 
+5. Agora que todo o nosso conteúdo está centrado, vamos criar algum espaço vertical entre os elementos. Para começar, coloque uma margem inferior de 22 pixels em alguns dos elementos de título e parágrafo. Vamos colocar e comentar esses estilos de tipografia abaixo dos estilos de grade.
 
+XXXIMAGEM
 
+Nós ignoramos intencionalmente os elementos `<h2>` e `<h6>`, pois o design não exige margens em elementos `<h2>` e, como não vamos usar os elementos <`h6>` neste momento.
 
+6. Vamos também tentar criar uma borda e alguns cantos arredondados. Começamos por colocar um botão dentro do elemento `<section>` superior na página inicial, logo por baixo do cabeçalho.
 
+Anteriormente, adicionamos um elemento `<a>` neste elemento `<section>`. Vamos adicionar as classes de btn e btn-alt a esta âncora.
 
+XXXIMAGEM
 
+Agora vamos criar alguns estilos para essas classes dentro do nosso CSS. Abaixo do conjunto de regras de tipografia, vamos criar uma nova secção do arquivo CSS para botões.
 
+Para começar, vamos adicionar a classe btn e aplicar alguns estilos comuns que podem ser compartilhados em todos os botões. Queremos que todos os botões tenham um raio de limite de 5 pixels. Eles devem ser exibidos como elementos do bloco em linha para que possamos adicionar preenchimento em torno de todos os quatro lados sem problema e remover qualquer margem.
 
+XXXIMAGEM
 
+Nós também queremos incluir estilos específicos para este botão, o que faremos usando a classe btn-alt. Aqui vamos adicionar um limite de 1 pixel, sólido e cinza com 10 pixels de preenchimento na parte superior e inferior do botão e 30 pixels de preenchimento à esquerda e à direita do botão.
 
+XXXIMAGEM
 
+O uso de ambas as classes btn e btn-alt no mesmo elemento `<a>`permite que esses estilos sejam colocados em camadas, renderizando todos os estilos num único elemento.
 
+7. Como estamos a trabalhar na página inicial, adicione também um pouco de preenchimento ao elemento `<section>` que contém o elemento `<a>` com as classes de btn e btn-alt. Faremos isso adicionando um valor de atributo de classe de herói ao elemento `<section>`, ao lado do valor do atributo de classe de conteúdo, pois esta será a secção principal do nosso site.
 
+XXXIMAGEM
+
+Em seguida, queremos criar uma nova secção dentro do arquivo CSS para estilos de página inicial, usaremos a classe de herói para aplicar o preenchimento em torno de todos os quatro lados do elemento `<section>`.
+
+XXXIMAGEM
+
+O site está a começar a unir-se, especialmente a página inicial.
+
+XXXIMAGEM
+
+### Demo & Source Code
+
+Abaixo, pode visualizar o site da Conferência Styles no seu estado atual, bem como fazer download do código-fonte do site no seu estado atual. 
+
+### O Seletor Universal
+
+No primeiro passo deste exercício, fomos apresentados ao seletor universal. Em CSS, o asterisco, *, é o seletor universal, que seleciona cada elemento. Em vez de listar todos os elementos imagináveis, podemos usar o asterisco como um catch-all para selecionar todos os elementos para nós.
+
+O: antes e : depois de pseudo-elementos também mencionados nesta etapa são elementos que podem ser gerados dinamicamente com CSS. Não vamos usar esses elementos dentro do nosso projeto. No entanto, ao usar o seletor universal, é uma boa prática incluir também esses pseudo-elementos caso eles nunca apareçam.
+
+## Sumário
+
+Aprender todas as partes diferentes do modelo de caixa não é um feito pequeno. Esses conceitos, embora brevemente apresentados, levam um pouco de tempo para dominar completamente, e estamos no caminho certo para fazê-lo.
+
+Em resumo, nesta lição, falámos sobre o seguinte:
+
+* Como os diferentes elementos são exibidos;
+* Qual é o modelo da caixa e porque é importante?;
+* Como alterar o tamanho, incluindo a altura e largura, de elementos;
+* Como adicionar margem, preenchimento e bordas aos elementos;
+* Como alterar a dimensão da caixa dos elementos e os efeitos que isto tem no modelo da caixa.
+
+Agora que temos uma melhor compreensão de como os elementos são exibidos e dimensionados, é hora de se mover para posicionar esses elementos.

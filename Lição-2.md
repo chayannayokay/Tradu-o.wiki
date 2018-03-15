@@ -5,13 +5,13 @@ Com a nossa introdução ao HTML e ao CSS completa, está na hora de ir um pouco
 
 Para começar a construir websites, precisamos de aprender um pouco sobre quais são os elementos HTML  que são melhores para exibir os diferentes tipos de conteúdo. Também é importante entender como é que os elementos são visualmente exibidos numa página web, bem como o que os diferentes elementos significam semanticamente.
 
-# Visão geral semântica
+## Visão geral semântica
 
 Então, o que é exatamente semânticas? A semântica em HTML é a prática de dar conteúdo no significado e estrutura da página usando o elemento apropriado. O código semântico descreve o valor do conteúdo numa página, independentemente do estilo ou aparência desse conteúdo. Existem vários benefícios para o uso de elementos semânticos, incluindo a possibilidade de computadores, leitores de ecrã, mecanismos de busca e outros dispositivos para ler e entender o conteúdo de uma página Web. Além disso, o HTML semântico é mais fácil de trabalhar, pois mostra claramente sobre o que é cada conteúdo.
 
 Avançando, à medida que novos elementos são introduzidos, falaremos sobre o que realmente significam esses elementos e o tipo de conteúdo que melhor representam. Antes de fazer isso, no entanto, vejamos dois elementos - `<div>`s e `<span>`s - que na verdade não possuem nenhum valor semântico. Eles existem apenas para fins de estilo.
 
-# Identificar divisões e espaços
+## Identificar divisões e espaços
 
 Divisões, ou` <div>`s, e `<span>`s são elementos HTML que atuam como conteúdo exclusivamente para fins de estilo. Como conteúdos genéricos, eles não possuem nenhum significado abrangente ou valor semântico. Os parágrafos são semânticos em que o conteúdo dentro de um elemento `<p>`é conhecido e entendido como um parágrafo. `<div>`s e `<span>`s não possuem tal significado e são simplesmente conteúdo.
 
@@ -48,7 +48,7 @@ HTML e CSS dão nos a possibilidade de deixar comentários dentro do nosso códi
 Os comentários em HTML começam com `<! - e terminam com ->`. Os comentários do CSS começam com `/ * e terminam com * /`.
 
 
-# Usar elementos baseados em texto
+## Usar elementos baseados em texto
 
 Muitas formas diferentes de media e conteúdo existem online; no entanto, o texto é predominante. Consequentemente, há uma série de elementos diferentes para exibir texto numa página web. Por enquanto, vamos nos concentrar nos elementos mais populares, incluindo títulos, parágrafos, texto em negrito para mostrar importância e itálico para a ênfase. Mais tarde, dentro da Lição 6, "Trabalhando com Tipografia", analisaremos mais de perto o estilo de texto.
 
@@ -114,7 +114,7 @@ XXXIMAGEM
 Esses elementos de nível de texto são bastante úteis para dar vida ao nosso conteúdo. Além disso, existem elementos estruturalmente baseados. Enquanto os elementos baseados em texto identificam títulos e parágrafos, elementos estruturais identificam grupos de conteúdo, como cabeçalhos, artigos, rodapés e por adiante. 
 
 
-# Estrutura de construção
+## Estrutura de construção
 
 Durante a maior parte do tempo, a estrutura de uma página web foi construída usando divisões. O problema era que as divisões não fornecem valor semântico, e foi bastante difícil determinar a intenção dessas divisões. Felizmente HTML5 introduziu novos elementos estruturalmente baseados, incluindo os elementos `<header>`, `<nav>`, `<article>`, `<section>`, `<aside>` e `<footer>`.
 
@@ -196,7 +196,7 @@ XXXIMAGEM
 Com elementos estruturais e elementos baseados em texto sob nossos cintos, o nosso conhecimento em HTML está realmente a começar a crescer. Agora é um bom momento para rever o nosso site da Conferência Styles e ver se podemos fornecer uma estrutura um pouco melhor.
 
 
-# Na prática
+## Na prática
 
 Atualmente, o nosso site da Conferência Styles não possui estrutura real e conteúdo para esse assunto. Vamos demorar algum tempo a expandir nossa página inicial um pouco.
 
@@ -238,7 +238,7 @@ Por exemplo, codificamos a palavra "resumé" como resum&eacute;. Dentro do nosso
 Com a página inicial ganahdno forma, vamos dar uma olhadela na criação de hiperlinks para que possamos adicionar páginas adicionais e construir o resto do nosso site.
 
 
-#Criar Hyperlinks
+## Criar Hyperlinks
 
 Junto com o texto, um dos principais componentes da Internet é o hiperlink, que fornece a capacidade de se conectar de uma página Web ou de um recurso para outro. Os hiperlinks são estabelecidos usando a âncora, `<a>`, elemento no nível de linha. Para criar um link de uma página (ou recurso) para outra, é necessário o atributo href, conhecido como referência de hiperlink. O valor do atributo href identifica o destino do link.
 
@@ -310,7 +310,7 @@ XXXIMAGEM
 
 Os hiperlinks são incrivelmente úteis e revolucionaram a forma como usamos a Internet. Até agora, cobrimos como vincular a outras páginas ou sites, bem como criar links de e-mail e links para partes da mesma página. Antes de avançarmos, vamos criar alguns links.
 
-# Na prática
+## Na prática
 
 É hora de levar a Conferência Styles de um site de uma única página para um site completo com várias páginas, todas as quais serão vinculadas usando hiperlinks.
 
@@ -353,7 +353,7 @@ Abaixo, pode visualizar o site da Conferência Styles no seu estado atual, bem c
 
 XXXDOWNLOAD
 
-# Sumário
+## Sumário
 
 A semântica, conforme discutido nesta lição, é essencial para fornecer ao nosso HTML com estrutura e significado. Avançando, apresentamos periodicamente novos elementos, todos os quais virão com seu próprio significado semântico. É o significado de todos esses elementos que proporcionará o nosso conteúdo com maior valor.
 
@@ -367,11 +367,11 @@ Mais uma vez, nesta lição cobrimos o seguinte:
 
 Espero que esteja a começar a sentir se muito bem em HTML. Ainda há um pouco para aprender, mas a base está no lugar. De seguida, vamos dar uma olhada mais profunda no CSS.
 
-# Recursos e Links
+## Recursos e Links
 
 XXXIMAGEM
 
-# Saiba mais HTML e CSS ou estude outros tópicos
+## Saiba mais HTML e CSS ou estude outros tópicos
 
 Aprender a codificar HTML e CSS e criar sites bem-sucedidos pode ser um desafio e, às vezes, ajuda e explicação adicionais podem percorrer um longo caminho. Felizmente, há muitas escolas on-line, campos de treinamento, oficinas e similares, que podem ajudar.
 

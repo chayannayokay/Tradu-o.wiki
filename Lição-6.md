@@ -339,35 +339,200 @@ XXXIMAGEM
 
 Os estilos para o elemento `<nav>` com o valor do atributo da classe `prim-nav` devem ser assim:
 
+XXXIMAGEM
+
+4. Anteriormente, flutuamos o logotipo para a esquerda dentro do elemento `<header>`. Agora, o tagline fica diretamente à direita do logotipo. No entanto, gostaríamos que aparecesse todo o caminho à direita do elemento `<header>`, basta direita.
+
+Precisamos adicionar a propriedade text-align com um valor de direito ao elemento `<h3>` com o valor de atributo de classe do slogan para que o slogan se assista todo o caminho para a direita.
+
+Quando adicionado à propriedade de margem existente, os novos estilos para o elemento `<h3>` com o valor do atributo de classe do tagline serão assim:
+
+XXXIMAGEM
+
+5. Também gostaríamos que os menus de navegação, tanto nos elementos `<header>` quanto `<footer>`, se sentassem à direita. Como os elementos `<header>` e `<footer>` possuem elementos filho que flutuam para a esquerda, podemos usar a mesma abordagem que fizemos com o tagline.
+
+Os elementos flutuados nos elementos `<header>` e `<footer>` são retirados do fluxo normal da página, e isso faz com que outros elementos se envolvam em torno deles. Neste caso específico, os menus de navegação são os elementos envolvendo os elementos flutuados.
+
+Porque estaremos a compartilhar os mesmos estilos em ambos os menus de navegação, vamos dar  cada classe de nav, o elemento `<header>` agora parecesse com isto:
+
+XXXIMAGEM
+E o elemento `<footer>` agora parecesse com isto:
+
+XXXIMAGEM
+Não esqueçamos, as mudanças nos os elementos `<header>` e `<footer>` precisam de ser feitas em todas as páginas.
+
+6. Com a classe Nav no lugar em ambos os menus de navegação, vamos criar uma nova secção dentro do arquivo main.css para adicionar estilos de navegação compartilhados. Começaremos por adicionar a propriedade text-align com um valor de direito a um conjunto de regras da classe nav. Vamos expandir esses estilos mais tarde, mas isso servirá como uma base excelente.
+
+XXXIMAGEM
+
+7. Enquanto estamos a adicionar a propriedade `text-align` para alguns elementos diferentes, também vamos adicionar a propriedade `text-align` com um valor de center ao conjunto de regras do seletor de classe Hero. Para referência, esses estilos, incluindo as propriedades existentes de altura de linha e preenchimento, estão localizados na secção da página inicial do nosso arquivo main.css.
+
+XXXIMAGEM
+
+A nossa Conferência de estilos agora tem algum estilo sério. No entanto, todos os estilos estão a chegar bastante bem, e o site está a progredir.
 
 
+XXXIMAGEM
 
+## Usar Fontes Web-Safe
 
+Por padrão, existem algumas fontes que estão pré-instaladas em todos os computadores, tablets, smartphones ou outros dispositivos compatíveis com navegação web. Como eles foram instalados em todos os dispositivos, podemos usar essas fontes livremente em sites, sabendo que não importa qual dispositivo esteja a navegar no site, a fonte irá renderizar corretamente. Esses tipos de letra tornaram-se conhecidos como "fontes web-safe". Há apenas um punhado deles, e as fontes mais seguras da internet são listadas aqui:
 
+* Arial                          
+* Garamond
+* Lucida Sans, Lucida Grande, Lucida
+* Tahoma
+* Trebuchet
+* Courier New, Courier
+* Georgia
+* Palatino Linotype
+* Times New Roman, Times
+* Verdana
 
+## Incorporar fontes da Web
 
+Também temos a capacidade de carregar fontes num servidor e incluí-las num site via CSS @ `font-face` `at-rule`. Essa capacidade fez maravilhas para a tipografia on-line. Agora, mais do que nunca, a tipografia está a ganhar vida on-line.
 
+Incorporar as próprias fontes da web parece um pouco como o seguinte CSS. Primeiro, usamos o @ `font-face` `at-rule` para identificar o nome da fonte, através da propriedade `font-family`, bem como a fonte (o caminho para o arquivo de fonte que contém a fonte escolhida), através da propriedade src . A partir daí, podemos usar essa fonte incluindo o seu nome dentro de qualquer valor de propriedade de fonte-família.
 
+XXXIMAGEM
 
+### Demonstração de propriedades de texto
 
+XXXIMAGEM
 
+Ter a capacidade de incorporar qualquer tipo de letra num site não significa que legalmente temos autoridade para fazê-lo. Os tipos de letra são obras de arte, e publicá-las no servidor pode permitir que outras pessoas as roubem facilmente. A autoridade para usar um tipo de letra depende do licenciamento que garantimos.
 
+Felizmente, o valor do uso de novos tipos de letra em linha foi reconhecido e as empresas começaram a desenvolver formas de licenciar e incluir novas fontes em sites. Algumas dessas empresas, como Typekit e Fontdeck, trabalham com um modelo de assinatura para licenciamento de fontes, enquanto outros, como fontes do Google, licenciam as fontes gratuitamente. Antes de fazer o upload de todas as fontes, vamos ter certeza de que temos permissão para fazê-lo.
 
+## Na prática
 
+Para adicionar um pequeno carater ao site da Conferência Styles, vamos tentar usar um Google Font em no nosso site.
 
+1. Voltemos ao site Google Fonts e procuremos a fonte que gostaríamos de usar: Lato. Depois de encontrarmos, vamos continuar a adicioná-lo à nossa coleção e seguir as etapas no seu site para usar a fonte.
 
+Quando chegar a hora de escolher os pesos de fonte que gostaríamos de usar, vamos nos certificar de selecionar 300 e 400, já que usamos aqueles dentro do nosso CSS. Vamos também adicionar 100 à coleção para outra variação.
 
+O Google vai nos dar um elemento `<link>` adicional para incluir no elemento `<head>` de todas as nossas páginas. Vamos colocar este novo elemento `<link>` diretamente abaixo do nosso elemento `<link>` existente. O novo elemento incluirá a referência de folha de estilo apropriada para o Google, que cuidará de incluir um novo arquivo CSS com a própria regra de letra @ font-face necessária para usar a fonte Lato.
 
+Com a adição do novo elemento `<link>`, o elemento `<head>` ficará assim:
 
+XXXIMAGEM
 
+2. Uma vez que adicionamos o novo elemento `<link>` a todas as páginas, estamos prontos para começar a usar a fonte Lato. Vamos fazê-lo adicionando-o à nossa pilha de fontes primárias dentro da propriedade da fonte, dentro dos nossos estilos de elemento `<body>`.
 
+Vamos adicionar Lato ao início da nossa pilha de fontes para torná-lo "Lato", "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif.
 
+Embora o Lato seja uma única palavra, porque é uma fonte da Web incorporada, queremos cercá-la com aspas em qualquer referência CSS. Os novos estilos de elementos `<body>` serão assim:
 
+XXXIMAGEM
 
+3. O Lato agora deve estar a funcionar, visível em todo o nosso texto e em todo o site da Conferência Styles. Vamos ver o nosso logotipo e atualizá-lo um pouco.
 
+Dentro do nosso conjunto de regras de seleção de classe de logotipo, começaremos por adicionar a propriedade `font-weight` com um valor de 100 para tornar o texto bastante fino. Também usamos a propriedade `text-transform` com um valor de maiúsculas para fazer todas as letras maiúsculas, bem como a propriedade de espaço de letras com um valor de .5 pixeis para adicionar um pequeno espaço entre cada letra dentro do logotipo.
 
+No total, os estilos para o logotipo ficarão assim:
 
+XXXIMAGEM
 
+4. Como temos um valor de propriedade de fonte de 100 disponíveis, também vamos definir o elemento de parágrafo dentro da secção do herói para esse peso. Podemos usar o seletor existente para fazer isso, e o novo conjunto de regras será assim:
+
+XXXIMAGEM
+
+O nosso site da Conferência Styles deu alguns passos importantes nesta lição, e a aparência do site está começar realmente a brilhar.
+
+XXXIMAGEM
+
+### Demo & Source Code
+
+Abaixo, pode visualizar o site da Conferência Styles no seu estado atual, bem como fazer download do código-fonte do site no seu estado atual.
+
+XXXDOWNLOAD
+
+## Incluindo Citações e Cotações
+
+Escrever online às vezes envolve citar diferentes fontes ou citações. Todos os diferentes casos de citação e cotação podem ser cobertos semanticamente em HTML usando os elementos `<cite>`, `<q>` e `<blockquote>`.
+Saber quando usar qual elemento e atributo para marcar corretamente citações e citações leva um pouco de prática. Em geral, siga estas regras:
+
+* `<cite>`: usado para fazer referência a um trabalho criativo, autor ou recurso;
+* `<q>`: usado para cotações curtas e inline;
+* `<blockquote>`: usado para cotações externas mais longas.
+
+### Citar um trabalho criativo
+
+O elemento `<cite>` inline é usado em HTML para citar especificamente um trabalho criativo, o elemento deve incluir o título do trabalho, o nome do autor ou uma referência de URL para o trabalho. Por padrão, o conteúdo enrolado dentro do elemento `<cite>` aparecerá em itálico dentro do browser.
+
+Para uma referência adicional, ajuda a incluir um hiperlink para a fonte original da citação quando relevante.
+
+Aqui, o livro Steve Jobs, de Walter Isaacson, é referenciado no elemento `<cite>`. Dentro da citação também é um hiperlink para o livro.
+
+XXXIMAGEM
+
+### Citar uma demonstração de trabalho criativo
+
+XXXIMAGEM
+
+### Citação de diálogo e prosa
+
+Muitas vezes, o diálogo ou a prosa é citado inline, dentro de outro texto. Para isso, o elemento `<q>` em linha deve ser aplicado. O elemento `<q>` indica semanticamente o diálogo citado ou a prosa e não deve ser usado para outros fins.
+
+Por padrão, o browser irá inserir as aspas apropriadas para nós e alterará aspas com base no idioma identificado no atributo global Lang.
+
+Aqui está um exemplo:
+
+XXXIMAGEM
+
+### Diálogo e citação de prosa
+
+Um atributo opcional para incluir no elemento `<q>` é o atributo cite. O atributo cite age como uma referência de citação à citação sob a forma de um URL. Este atributo não altera a aparência do elemento, simplesmente adiciona valor para os leitores de ecrã e outros dispositivos. Como o atributo não é visível no browser, também é útil fornecer um hiperlink para esta fonte ao lado da cotação real.
+
+Aqui está um exemplo:
+
+XXXIMAGEM
+
+### Diálogo e Prosa citando Demo
+
+XXXIMAGEM
+
+### Cotação Externa
+
+Para citar um grande bloco de texto que vem de uma fonte externa e abrange várias linhas, usaremos o elemento `<blockquote>`. O `<blockquote>` é um elemento de nível do bloco que pode ter outros elementos de nível do bloco juntos dentro dele, incluindo títulos e parágrafos.
+
+Aqui está um exemplo que usa o elemento `<blockquote>`:
+
+XXXIMAGEM
+
+### Citação Externa
+
+As cotações mais longas usadas no elemento `<blockquote>` geralmente incluiram uma citação. Esta citação pode incluir o atributo cite e o elemento `<cite>`.
+
+O atributo cite pode ser incluído no elemento `<blockquote>`, da mesma forma que foi usado no elemento `<q>` anterior para fornecer uma referência de citação à citação na forma de um URL. O elemento `<cite>` então pode cair após a citação real própria para especificar a origem original da citação.
+
+O HTML aqui descreve uma extensa citação de Steve Jobs que originalmente apareceu na revista Fortune. A cotação é marcada usando o elemento `<blockquote>` com um atributo citar para especificar onde a citação apareceu originalmente. No elemento `<blockquote>`, o elemento `<cite>`, juntamente com um elemento `<a>`, fornece uma citação e uma referência adicionais para a citação que é visível para os utilizadores.
+
+XXXIMAGEM
+
+### Demonstração de citação externa
+
+XXXIMAGEM
+
+## Sumário
+
+Aprender o estilo de texto é emocionante, pois o conteúdo pode começar a transmitir alguma emoção. Também podemos começar a brincar com a hierarquia do nosso conteúdo, tornando o nosso site mais legível e digerível.
+
+Para recapitular rapidamente, nesta lição discutimos o seguinte:
+
+* Adicionar cores ao nosso texto para aprimorá-lo;
+* Aplicar propriedades baseadas em fontes, incluindo fonte-família, tamanho da fonte, tipo de letra, tamanho da fonte;
+* Aplicar propriedades baseadas em texto, incluindo texto-alinhamento, decoração de texto, recuo de texto, sombra de texto;
+* A história por trás das fontes web-safe e como incorporar as próprias fontes web;
+* Como marcar corretamente citações e citações.
+
+Afiar o texto e mexer um pouco com a tipografia trouxe bastante design. Em seguida, vamos trazer um pouco mais de cor para o nosso site, passando por fundos e gradientes.
+
+## Recursos e Links
+
+XXXLINKS
 
 
 

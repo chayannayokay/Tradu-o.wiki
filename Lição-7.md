@@ -418,6 +418,350 @@ Por exemplo, se desejarmos que um gradiente se mova da esquerda de um elemento p
 
 ## Demonstração direção de gradiente linear de fundo
 
+Quando usamos um gradiente diagonal num elemento que não é exatamente quadrado, o gradiente de fundo não irá diretamente de um canto para o outro. Em vez disso, o gradiente identificará o centro absoluto do elemento, colocará âncoras nos cantos perpendiculares de onde deve progredir e, em seguida, move-se para a direção geral do canto indicado dentro do valor. Esses cantos em que o gradiente se move são chamados de "cantos mágicos", pois não são absolutos. Eric Meyer fez um trabalho maravilhoso ao delinear essa sintaxe em seu artigo "Gradual Linear".
+
+Além de palavras-chave, os valores dos graus também são aceitáveis. Se queremos que o gradiente se mova para o topo esquerdo de um elemento, podemos usar o valor do grau de 315deg, ou se queremos que nosso gradiente se mova para a parte inferior direita de um elemento, podemos usar o valor do grau de 135deg. Este mesmo conceito pode ser aplicado para qualquer valor de grau, 0 a 360.
+
+## Fundo de Gradiente Radial
+
+Enquanto o gradiente linear é perfeito para um gradiente que se move de uma direção para outra, muitas vezes a necessidade de um gradiente radial surge. Os gradientes de fundo radial funcionam exatamente como gradientes lineares e compartilham muitos dos mesmos valores. Para gradientes radiais, em vez de usar a função de gradiente linear () na propriedade de plano de fundo ou imagem de fundo, usaremos a função de gradiente radial ().
+
+`div {`
+
+  `background: #466368;`
+
+  `background: radial-gradient(#648880, #293f50);`
+
+`}`
+
+## Demonstração de fundo de gradiente radial
+
+Os gradientes radiais funcionam de dentro para fora de um elemento. Assim, a primeira cor identificada dentro da função de gradiente radial () irá sentar-se no centro absoluto do elemento e a segunda cor se sentará na parte externa de um elemento. O navegador criará a transição entre as duas cores.
+
+Uma das principais diferenças entre gradientes radiais e gradientes lineares é que os gradientes radiais podem ser bastante complexos, com valores de localização, tamanho, raio e assim por diante. Vamos abordar o básico, mas sinta-se livre para aprofundar ainda mais os gradientes radiais, pois proporcionam muito mais poder do que aqui descrito.
+
+## Gerador de fundo de gradiente CSS3
+
+Trabalhar com gradientes CSS3 à mão pode ser bastante difícil às vezes, especialmente se é novo a trabalhar com eles. Felizmente, alguns geradores de gradiente CSS3 surgiram. Cada gerador funciona um pouco diferente e alguns fornecem mais opções do que outros. Se estiver interessado, eu recomendo fazer algumas pesquisas para encontrar o gerador certo para suas necessidades.
+
+## Cortes de cor gradiente
+
+No mínimo, os fundos de gradiente passarão de uma cor para outra; no entanto, podemos adicionar várias cores a um gradiente e ter a transição do navegador entre todos eles. Para fazer isso, adicionaremos paradas de cor para a função de gradiente dada, com vírgulas separando cada parada de cores da próxima.
+
+`div {`
+
+  `background: #648880;`
+
+  `background: linear-gradient(to right, #f6f1d3, #648880, #293f50);`
+
+`}`
+
+## Demonstração de cortes de cor gradiente
+
+Por padrão, o navegador posicionará cada cor para uma distância igual do próximo e irá transitar entre eles de acordo. Se for desejado mais controlo sobre como as cores são posicionadas, um local ao longo do gradiente pode ser identificado para cada corte de cor. A localização deve ser declarada como um valor de comprimento e deve cair após o valor da cor.
+
+`div {`
+
+  `background: #648880;`
+
+  `background: linear-gradient(to right, #f6f1d3, #648880 85%, #293f50);`
+
+`}`
+
+## Demonstração de posições de corte de cor gradiente
+
+Salvo indicação em contrário, o primeiro corte de cores será posicionado em 0% e o último será posicionado em 100%.
+
+## Exemplo de fundo de gradiente
+
+Usando a mesma mensagem de alerta de sucesso de antes, trocaremos a imagem de fundo antiga para uma imagem de fundo de gradiente linear.
+
+Para isso, incluiremos duas propriedades de fundo. A primeira propriedade de fundo especifica um valor hexadecimal de cor sólida, que serve como um retorno se um navegador não suportar fundos de gradiente linear. A segunda propriedade de fundo inclui a função de gradiente linear (), que identifica um fundo de gradiente verde que transita da parte superior do elemento para a parte inferior do elemento.
+
+### HTML
+
+`<div class="notice-success">`
+
+  `Woo hoo! Congratulations, you did it!`
+
+`</div>`
+
+### CSS
+
+`.notice-success {`
+
+  `background: #67b11c;`
+
+  `background: linear-gradient(#72c41f, #5c9e19);`
+
+  `border: 2px solid #467813;`
+
+  `border-radius: 5px;`
+
+  `color: #fff;`
+
+  `font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;`
+
+  `padding: 15px 20px;`
+
+`}`
+
+# Na prática
+
+Com fundos de gradiente agora no mix, vamos criar uma nova linha para o nosso site da Conferência Styles, desta vez usando um gradiente.
+
+1. Vamos criar uma nova linha com um fundo degradado usando a classe de row-alt. Como a nova linha compartilhará a mesma propriedade de min-width e o valor do seletor de classe de linha, combinaremos esses dois seletores.
+
+`.row,`
+
+`.row-alt {`
+
+  `min-width: 960px;`
+
+`}`
+
+Em seguida, queremos criar novos conjuntos de regras para aplicar estilos especificamente ao seletor de classe row-alt. Estes novos estilos incluirão um fundo de gradiente que começa com verde e as transições para amarelo, da esquerda para a direita.
+
+Usando a função linear-gradient () com os valores apropriados e os prefixos do fornecedor, adicionaremos o fundo de gradiente ao conjunto de regras da classe row-alt. Incluiremos também uma única cor de fundo antes do fundo do gradiente como um retorno, apenas no caso de um navegador não suportar fundos de gradiente.
+
+Por fim, também adicionaremos algum preenchimento vertical. Nossa seção de linha atualizada agora se parece com isso:
+
+`.row,`
+
+`.row-alt{`
+
+  `min-width: 960px;`
+
+`}`
+
+`.row {`
+
+  `background: #fff;`
+
+  `padding: 66px 0 44px 0;`
+
+`}`
+
+`.row-alt {`
+
+   `background: #cbe2c1;`
+
+   `background: -webkit-linear-gradient(to right, #a1d3b0, #f6f1d3);`
+
+   `background: -moz-linear-gradient(to right, #a1d3b0, #f6f1d3);`
+
+   `background: linear-gradient(to right, #a1d3b0, #f6f1d3);`
+
+   `padding: 44px 0 22px 0;`
+
+ `}`
+
+2. Com os nossos estilos de alturas de linha, vamos coloca-los em todas as nossas páginas internas. Atualmente, todas as nossas páginas interiores têm um elemento `<section>` com uma classe de contêiner. Então, dentro de cada elemento `<section>` há um elemento `<h1>` que contém o título da página.
+
+Vamos alterar esses elementos `<section>`, como fizemos o elemento teaser `<section>` na página inicial. Vamos embrulhar cada elemento `<section>` com uma classe de container num elemento `<section>` com a classe de row-alt. Em seguida, mudaremos cada elemento `<section>` com uma classe de container para um elemento `<div>` para melhor alinhamento semântico.
+
+Cada uma das nossas páginas interiores deve agora incluir o seguinte:
+
+`<section class="row-alt">`
+
+  `<div class="container">`
+
+    `<h1>...</h1>`
+
+  `</div>`
+
+`</section>`
+
+3. Porque estamos aa atualizar as páginas interiores, vamos fazer as apresentações, ou pistas, um pouco mais atraentes. Vamos começar por adicionar um parágrafo apresentando cada página logo abaixo do elemento `<h1>` em cada elemento `<section>` com uma classe de row-alt. A nossa página speakers.html, por exemplo, agora pode incluir a seguinte seção principal:
+
+`<section class="row-alt">`
+
+  `<div class="container">`
+
+    `<h1>Speakers</h1>`
+
+    `<p>We&#8217;re happy to welcome over twenty speakers to present on the industry&#8217;s latest technologies. 
+Prepare for an inspiration extravaganza.</p>`
+  
+  `</div>`
+
+`</section>`
+
+4. Além de inserir o parágrafo, altere também alguns dos estilos dentro da secção principal. Para fazer isso, vamos adicionar uma classe de liderança ao elemento `<div>` que já possui uma classe de contêiner; isso pode ser encontrado diretamente dentro do elemento `<section>` com uma classe de row-alt. A secção de liderança para cada página interior agora será assim:
+
+`<section class="row-alt">`
+
+  `<div class="lead container">`
+    
+    `...`
+
+  `</div>`
+
+`</section>`
+
+5. Uma vez que a classe principal está no lugar, vamos centrando o texto todo nesses elementos `<div>`. Também vamos aumentar o tamanho da fonte e a altura da linha de qualquer parágrafo desses elementos `<div`>.
+
+Vamos criar uma nova secção para leads dentro do nosso arquivo main.css, logo abaixo da seção de tipografia e adicione os seguintes estilos:
+
+`/*`
+
+  `========================================`
+
+  `Leads`
+
+  `========================================`
+
+`*/`
+
+`.lead {`
+
+  `text-align: center;`
+
+`}`
+
+`.lead p {`
+
+  `font-size: 21px;`
+
+  `line-height: 33px;`
+
+`}`
+
+As páginas internas do nosso site da Conferência Styles agora receberam algum amor há muito atrasado sob a forma de linhas de fundo gradiente e leads. Certifique-se de rever o código de todas as páginas internas para ver os conteúdos, cabeçalhos e parágrafos recém-aprimorados.
+
+XXXIMAGEM
+
+## Demonstração & Código fonte
+
+Abaixo, podemos visualizar o site da Conferência Styles no seu estado atual, bem como baixar o código-fonte do site no seu estado atual.
+
+XXXLINK
+
+# Usando várias imagens de fundo
+
+Durante o maior tempo, os elementos foram autorizados a ter apenas uma imagem de plano de fundo por vez, o que criou algumas restrições ao projetar uma página. Felizmente, com CSS3, agora podemos usar mais de uma imagem de fundo num elemento separando vírgulas de vários valores de fundo dentro de uma propriedade de plano de fundo ou imagem de fundo.
+
+O valor da imagem de fundo que vem primeiro será a imagem de fundo principal, e a imagem de fundo que está listada a última será a imagem de fundo mais avançada. Qualquer valor entre o primeiro e o último residirá no meio do terreno de acordo. Aqui está um exemplo do CSS para um elemento `<div>` que usa três imagens de fundo:
+
+`div {`
+
+  `background:  url("foreground.png") 0 0 no-repeat, url("middle-ground.png") 0 0 no-repeat, url("background.png") 0 0 no-repeat;`
+
+`}`
+
+O código anterior usa um valor abreviado para a propriedade de fundo, encadeando vários valores de imagem de fundo juntos. Estes valores abreviados também podem ser divididos em valores separados por vírgulas nas propriedades **background-image**, **background-position** e **background-repeat**.
+
+## Exemplo de múltiplas imagens de fundo 
+
+Voltemos à mensagem de alerta de sucesso mais uma vez para combinar a imagem de fundo do tic e a imagem de fundo de gradiente linear.
+
+Para isso, vamos incluir dois valores na segunda propriedade de fundo. O primeiro valor, a imagem principal, será a imagem do tiquetaque. O segundo valor, a imagem mais recuada, será o gradiente linear. Os dois valores serão separados por vírgulas.
+
+### HTML
+
+`<div class="notice-success">`
+
+  `Woo hoo! Congratulations, you did it!`
+
+`</div>`
+
+### CSS
+
+`.notice-success {`
+
+  `background: #67b11c;`
+
+  `background: url("tick.png") 20px 50% no-repeat, linear-gradient(#72c41f, #5c9e19);`
+
+  `border: 2px solid #467813;`
+
+  `border-radius: 5px;`
+
+  `color: #fff;`
+
+  `font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;`
+
+  `padding: 15px 20px 15px 50px;`
+
+`}`
+
+# Explorando novas propriedades de fundo
+
+Junto com fundos gradientes e várias imagens em segundo plano, o CSS3 também introduziu três novas propriedades CSS: tamanho do fundo, clipe de fundo e origem em segundo plano.
+
+A propriedade **background-size** permite-nos alterar o tamanho de uma imagem de fundo, enquanto as propriedades de fundo-clipe e origem de fundo nos permitem controlar onde uma imagem de fundo é cortada e onde uma imagem de fundo está contida dentro do elemento (dentro da borda ou dentro do preenchimento, por exemplo).
+
+## Tamanho do fundo CSS3
+
+A propriedade **background-size** permite-nos especificar um tamanho para uma imagem de fundo. A propriedade aceita alguns valores diferentes, incluindo valores de comprimento e palavra-chave.
+
+Ao usar valores de comprimento, podemos especificar uma largura e um valor de altura usando dois valores separados por espaço. O primeiro valor definirá a largura da imagem de fundo, enquanto o segundo valor ajustará a altura da imagem de fundo. É importante notar se os valores de percentagem estão em relação ao tamanho do elemento, e não ao tamanho original da imagem de fundo.
+
+Consequentemente, definir uma propriedade de tamanho de fundo com uma largura de 100% fará com que a imagem de fundo ocupe toda a largura do elemento. Se um segundo valor não for identificado após a largura, o valor de altura será configurado automaticamente para preservar a relação de aspecto da imagem de fundo.
+
+O valor da palavra-chave auto pode ser usado como o valor de largura ou altura para preservar a relação de aspecto da imagem de fundo. Por exemplo, se quisermos definir a altura da imagem de fundo para ser 75% da altura do elemento enquanto mantém a relação de aspecto da imagem, podemos usar um valor de propriedade tamanho real de auto 75%.
+
+`div {`
+
+  `background: url("shay.jpg") 0 0 no-repeat;`
+
+  `background-size: auto 75%;`
+
+  `border: 2px dashed #9799a7;`
+
+  `height: 240px;`
+
+  `width: 200px;`
+
+`}`
+
+## Cobrir & conter valores de palavras-chave
+
+Além dos valores de propriedade de tamanho de comprimento, também há cobertura e contém valores de palavras-chave disponíveis para a propriedade de tamanho de fundo.
+
+O valor da palavra-chave da capa especifica que a imagem de fundo será redimensionada para cobrir completamente a largura e a altura de um elemento. A relação de aspecto original da imagem de fundo será preservada, mas a imagem irá esticar ou encolher, conforme necessário, para cobrir todo o elemento. Muitas vezes, ao usar o valor da palavra-chave da capa, parte da imagem de fundo é cortada para que a imagem ocupe o espaço disponível completo do elemento.
+
+O valor da palavra-chave contida, por outro lado, especifica que a imagem de fundo será redimensionada para residir inteiramente contida na largura e altura de um elemento. Ao fazê-lo, a relação de aspecto original da imagem de fundo será preservada, mas a imagem irá esticar ou encolher, conforme necessário, para permanecer dentro da largura e altura do elemento. Em contraste com o valor da palavra-chave da capa, o valor da palavra-chave contida mostrará sempre a imagem de fundo completa; no entanto, muitas vezes não ocupará o espaço disponível completo do elemento.
+
+Tanto a capa como os valores de palavra-chave contidos podem resultar em imagens de fundo ligeiramente distorcidas, especialmente quando as imagens estão esticadas para além das suas dimensões originais. Queremos manter um olho para isso ao usar esses valores, para garantir que os estilos resultantes sejam satisfatórios.
+
+## Clip de fundo e Origem do fundo CSS3
+
+A propriedade background-clip especifica a área de superfície que uma imagem de fundo irá cobrir e a propriedade de origem de fundo especifica onde a posição de fundo deve ser originada. A introdução destas duas novas propriedades corresponde à introdução de três novos valores de palavras-chave: _caixa de borda_, _caixa de preenchimento_ e _caixa de conteúdo_. Cada um desses três valores pode ser usado para as propriedades de background-clip e origem de fundo.
+
+`div {`
+
+  `background: url("shay.jpg") 0 0 no-repeat;`
+
+  `background-clip: padding-box;`
+
+  `background-origin: border-box;`
+
+`}`
+
+O valor da propriedade do background-clip é definido como caixa de borda por padrão, permitindo que uma imagem de fundo se estenda para a mesma área que qualquer borda. Enquanto isso, o valor da propriedade de origem de fundo é definido como caixa de preenchimento por padrão, permitindo que o início de uma imagem de fundo se prolongue no preenchimento de um elemento.
+
+XXXIMAGEM
+
+XXXIMAGEM
+
+XXXIMAGEM
+
+# Resumo
+
+A adição de origens e gradientes para sas páginas permite-nos trazer a cor à frente dos nossos projetos. Esses recursos também ajudam a definir como o conteúdo é agrupado e a melhorar o layout das nossas páginas como um todo.
+
+Para rever, esta lição abrangeu o seguinte:
+
+* Como adicionar cores de fundo e imagens a elementos
+
+* Gradientes CSS, tanto lineares como radiais, e como personalizá-los
+
+* Como aplicar várias imagens em segundo plano para um único elemento
+
+* Novas propriedades CSS3 que nos permitem alterar o tamanho, área de superfície e origem das imagens de fundo
+
+Adicionar cores de fundo, gradientes e imagens traz poucas possibilidades para aprimorar o design geral dos nossos sites. Em breve, vamos discutir como adicionar semanticamente imagens (além das imagens de fundo) e outras mídias para as páginas. Mas antes disso, vamos dar uma olhada em como criar semanticamente listas.
 
 
 

@@ -1,4 +1,4 @@
-# Adicionando mídia
+# Adicionar mídia
 
 Navegamos na Internet em busca de conteúdo interessante e informativo, que geralmente encontramos na forma de texto simples. Para acompanhar este texto simples, o HTML fornece formas de incorporar rich media na forma de imagens, faixas de áudio e vídeos, bem como para incorporar conteúdo de outra página da web sob a forma de um quadro em linha.
 
@@ -198,43 +198,149 @@ Além do elemento `<audio>`, o HTML5 também introduziu o elemento `<video>`, qu
 
 ## Adicionar Vídeo
 
+Adicionar vídeo em HTML5 é muito parecido com a adição de áudio. Usamos o elemento `<video>` no lugar do elemento `<audio>`. Todos os mesmos atributos (src, reprodução automática, controles, loop e pré-carga) e os backups também se aplicam.
 
+Com o elemento `<audio>`, se o atributo booleano dos controles não for especificado, o clip de áudio não será exibido. Com vídeos, se o atributo booleano dos controles não for especificado, o vídeo será exibido. No entanto, é bastante difícil de visualizar, a menos que o atributo booleano de reprodução automática também seja aplicado. Em geral, a melhor prática aqui é incluir o atributo booleano dos controles, a menos que haja uma boa razão para não permitir que os utilizadores comecem, parem ou reproduzam o vídeo.
 
+Como os vídeos ocupam espaço na página, não faz mal especificar as suas dimensões, o que é mais comum é feito com propriedades de largura e altura em CSS. Isso ajuda a garantir que o vídeo não seja muito grande e permaneça dentro do layout implícito de uma página. Além disso, especificar um tamanho, como as imagens, ajuda o browser a renderizar vídeos mais rapidamente e permite colocar o espaço apropriado para que o vídeo seja exibido.
 
+XXXIMAGEM
 
+### Adicionar Vídeo Demo
 
+Por razões de desempenho, esta demonstração de vídeo é hospedada localmente, no entanto, você ainda pode revisar e editar este código no CodePen.
 
+XXXVIDEO
 
+### Personalização de controlos de áudio e vídeo
 
+Por padrão, os controlos do elemento `<audio>` e `<video>` são determinados por cada browser de forma independente. Dependendo da concepção de um site, pode ser necessária mais autoridade sobre a aparência do media player. Se for esse o caso, um jogador personalizado pode ser construído, mas exigirá um pouco de JavaScript para funcionar.
 
+Além disso, se um jogador personalizado usa o elemento `<img>` como controlo, o valor do atributo alt deve indicar de forma explícita que a imagem é um controle e exige que a interação apropriada funcione.
 
+### Atributo de cartaz
 
+Um atributo adicional disponível para o elemento `<video>` é o atributo do poster. O atributo poster permite-nos especificar uma imagem, sob a forma de uma URL, para ser exibida antes de um vídeo ser reproduzido. O exemplo abaixo usa uma captura de tela do vídeo como o poster para o vídeo da Terra.
 
+XXXIMAGEM
 
+### Atributo de cartaz Demo
 
+Por razões de desempenho, esta demonstração de vídeo é hospedada localmente, no entanto, você ainda pode revisar e editar este código no CodePen.
 
+XXXVIDEO
 
+### Fallbacks de vídeo
 
+Tal como acontece com o elemento `<audio>`, os recuos de vídeo também são necessários. O mesmo formato de marcação, com vários elementos `<fonte>` para cada tipo de arquivo e um recuo de texto simples, também se aplica no elemento `<video>`.
 
+XXXIMAGEM
 
+Uma opção de retorno adicional que poderia ser usada no lugar de um recuo de texto simples é usar um vídeo embutido do YouTube ou Vimeo. Esses sites de hospedagem de vídeo permitem-nos fazer o upload dos nossos vídeos, fornecendo um player de vídeo padrão e permite-nos inserir os vídeos numa página usando um quadro em linha.
 
+### Formatos de arquivo de áudio e vídeo HTML5
 
+O suporte do browser para os elementos `<audio>` e `<video>` varia, assim como os formatos de arquivo necessários com esses elementos. Cada browser possui os seus próprios formatos de arquivos de áudio e vídeo preferidos.
 
+Existem algumas ferramentas que ajudam a converter um arquivo de áudio ou vídeo em diferentes formatos, e uma busca rápida proporcionará uma abundância de opções.
 
+## Adicionar quadros em linha
 
+Outra maneira de adicionar conteúdo a uma página é incorporar outra página HTML na página atual. Isso é feito usando um quadro inline ou elemento `<iframe>`. O elemento `<iframe>` aceita o URL de outra página HTML dentro do valor do atributo src. Isso faz com que o conteúdo da página HTML incorporada seja exibido na página atual. O valor do atributo src pode ser um URL relativo à página em que o elemento `<iframe>` aparece ou um URL absoluto para uma página inteiramente externa.
 
+Muitas páginas usam o elemento `<iframe>` para incorporar mídia numa página de um site externo, como Google Maps, YouTube e outros.
 
+XXXIMAGEM
 
+### Adicionar demonstração de quadros em linha
 
+Por razões de segurança, o CodePen não permite iframes dentro de amostras de código incorporado, no entanto, você pode revisar e editar este código no seu site.
 
+XXXIMAGEM
 
+O elemento `<iframe>` tem alguns estilos padrão, incluindo uma borda inserida e uma largura e altura. Esses estilos podem ser ajustados usando os atributos HTML frameborder, width e height ou usando as propriedades CSS de limite, largura e altura.
 
+As páginas referenciadas dentro do atributo src de um elemento `<iframe>` são reproduzidas pelas suas próprias regras, pois não herdam nenhum estilo ou comportamento da página em que são referenciados. Qualquer estilo aplicado a uma página que inclua um elemento `<iframe>` não será herdado pela página referenciada no elemento `<iframe>`. Além disso, os links dentro da página referenciada no elemento `<iframe>`serão abertos dentro desse quadro, deixando a página que contém o elemento `<iframe>` inalterado.
 
+## Na prática
 
+Os quadros em linha fornecem uma ótima maneira de adicionar conteúdo dinâmico a uma página. Vamos dar uma chance ao atualizar a página do nosso local com alguns mapas.
 
+1. Antes de adicionar mapas ou frames inline, primeiro vamos preparar a nossa página Venue para uma grade de duas colunas. Abaixo da secção principal da página, adicionaremos um elemento `<section>` com o valor de atributo de classe da linha para identificar uma nova secção da página e incluiremos alguns estilos gerais, como um fundo branco e algum preenchimento vertical .
 
+Diretamente dentro deste elemento `<section>` vamos adicionar um elemento `<div>` com o valor de atributo de classe da grade. A classe de grade centra o nosso conteúdo na página e prepara-se para as colunas de um terço e dois terços a seguir.
 
+Até agora, a seção principal do nosso arquivo venue.html parece-se com isto:
 
+XXXIMAGEM
 
+2. Dentro do elemento `<div>` com o valor do atributo de classe da grade, teremos duas novas secções, uma para o local da conferência e outra para o hotel da conferência. Vamos adicionar dois novos elementos `<section>` e dar a cada um desses elementos `<section>` uma classe única que corresponde ao seu conteúdo. Usaremos essas classes para adicionar margens na parte inferior de cada seção.
 
+Nosso HTML agora deveria ficar assim:
+
+XXXIMAGEM
+
+3. Agora que temos algumas classes para trabalhar, vamos criar uma nova secção dentro do nosso arquivo main.css para os estilos de página do local. Vamos adicionar uma margem de 66 pixels à parte inferior do elemento `<section>` com o valor do atributo da classe do local-teatro para inserir algum espaço entre ele e o elemento `<section>` abaixo dele.
+
+Então, adicionaremos uma margem de 22 pixels na parte inferior do elemento `<section>` com o valor de atributo da classe do venue-hotel para fornecer algum espaço entre ele e o elemento `<footer>` abaixo dele.
+
+A nova secção do local no arquivo main.css parece-se com o seguinte:
+
+XXXIMAGEM
+
+O elemento `<section>` com o valor de atributo de classe do hotel-venue tem uma margem inferior menor do que o elemento `<section>` com o valor de atributo de classe do local-teatro porque fica ao lado do preenchimento a partir do fundo do elemento `<section>` com o atributo de classe da linha. Adicionar essa margem e preenchimento juntos dá nos o mesmo valor que a margem inferior no elemento `<section>` com o valor do atributo de classe do local-teatro.
+
+4. Agora é hora de criar as duas colunas dentro de cada um dos novos elementos `<section>`. Vamos começar por adicionar um elemento `<div>` com um valor de atributo de classe de col-1-3 para estabelecer uma coluna de um terço. Depois disso, adicionaremos um elemento `<iframe>` com um valor de atributo de classe de col-2-3 para estabelecer uma coluna de dois terços.
+
+Tendo em mente que as classes de coluna criam os elementos `<div>` e `<iframe>` em elementos de bloco em linha, precisamos de remover o espaço vazio que irá aparecer entre eles. Para isso, abriremos um comentário HTML diretamente após a tag `<div>` de fecho, e fecharemos o comentário HTML imediatamente antes da tag `<iframe>` de abertura.
+
+No total, nosso HTML para as colunas parece assim:
+
+XXXIMAGEM
+
+5. Dentro de cada um dos elementos `<div>` com um valor de atributo de classe de col-1-3, vamos adicionar o nome do local dentro de um elemento `<h2>`, seguido de dois elementos `<p>`. No primeiro elemento `<p>` vamos incluir o endereço do local, e no segundo elemento `<p>` vamos incluir o site do local (dentro de um link de âncora) e o número de telefone.
+
+Dentro de cada um dos parágrafos, vamos usar o elemento de quebra de linha, `<br>`, para colocar pausas dentro do endereço e entre o site e o número de telefone.
+
+Para o elemento `<section>` com o valor do atributo de classe do local-teatro, o HTML parece assim:
+
+XXXIMAGEM
+
+O mesmo padrão mostrado aqui para o teatro também deve ser aplicado ao hotel (usando, é claro, o endereço adequado, o site e o número de telefone).
+
+6. Podemos pesquisar esses endereços no Google Maps. Uma vez que localizamos um endereço e criamos um mapa personalizado, temos a capacidade de incorporar esse mapa na nossa página. Seguir as instruções no Google Maps sobre como compartilhar e incorporar um mapa nos fornecerá o HTML para um elemento `<iframe>`.
+
+Vamos copiar o elemento HTML- `<iframe>`, o atributo src e tudo na nossa página onde reside o nosso elemento `<iframe>` existente. Faremos isso para cada local, usando dois elementos `<iframe>` diferentes.
+
+Ao copiar o elemento `<iframe>` do Google Maps, precisamos garantir que preservemos o atributo e o valor da classe, col-2-3, do nosso elemento `<iframe>` existente. Também precisamos ter cuidado para não prejudicar o comentário HTML que fecha diretamente antes da nossa tag `<iframe>` de abertura.
+
+Olhando diretamente para o elemento `<section>` com o valor do atributo de classe do local-teatro novamente, o HTML parece assim:
+
+XXXIMAGEM
+
+7. Por fim, queremos garantir que ambos os elementos `<iframe>` que fazem referência ao Google Maps compartilhem a mesma altura. Para fazer isso, criaremos uma nova classe, local-mapa, e aplicamos a cada um dos elementos `<iframe>` ao lado do valor de atributo de classe col-2-3 existente.
+
+O HTML para o elemento` <section>` com o valor do atributo de classe do local-teatro agora se parece com isto:
+
+XXXIMAGEM
+
+Uma vez que a classe do mapa do local é aplicada a cada elemento `<iframe>`, vamos criar a regra da classe de mapa do local dentro do nosso arquivo main.css. Inclui a propriedade altura com um valor de 264 pixels.
+
+O conjunto de regras da classe de mapa do local parece assim:
+
+XXXIMAGEM
+
+Agora temos uma página do local, completa com mapas para os diferentes locais da nossa conferência.
+
+XXXIMAGEM
+
+### Demo & Source Code
+
+Abaixo, você pode visualizar o site da Conferência Styles no seu estado atual, bem como baixar o código-fonte do site no seu estado atual.
+
+XXXDOWNLOAD
+
+## Identificação semanticamente de figuras e legendas
+
+Com HTML5 também veio a introdução dos elementos `<figure>` e `<figcaption>`. Esses elementos foram criados para marcar semanticamente conteúdo autônomo ou mídia, comum com uma legenda. Antes do HTML5, isso era frequentemente feito usando uma lista ordenada. Enquanto uma lista ordenada funcionava, a marcação não era semanticamente correta.
 

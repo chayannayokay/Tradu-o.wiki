@@ -344,3 +344,42 @@ XXXDOWNLOAD
 
 Com HTML5 também veio a introdução dos elementos `<figure>` e `<figcaption>`. Esses elementos foram criados para marcar semanticamente conteúdo autônomo ou mídia, comum com uma legenda. Antes do HTML5, isso era frequentemente feito usando uma lista ordenada. Enquanto uma lista ordenada funcionava, a marcação não era semanticamente correta.
 
+### Figura
+
+O elemento de nível do bloco `<figura>` é usado para identificar e enrolar conteúdo autónomo, muitas vezes na forma de mídia. Pode envolver imagens, clipes de áudio, vídeos, blocos de código, diagramas, ilustrações ou outros mídias autónomas. Mais de um item de conteúdo autónomo, como imagens múltiplas ou vídeos, pode estar contido no elemento `<figura>` de cada vez. Se o elemento `<figura>` for movido da parte principal de uma página para outra localização (por exemplo, na parte inferior da página), não deve interromper o conteúdo ou a legibilidade da página.
+
+XXXIMAGEM
+
+### Figura Demo
+
+XXXIMAGEM
+
+### Legenda da figura
+
+Para adicionar uma legenda ao elemento `<figura>`, o elemento `<figcaption>` é usado. O `<figcaption>` pode aparecer na parte superior, inferior ou em qualquer lugar dentro do elemento `<figura>`, no entanto, só pode aparecer uma vez. Quando é usado, o elemento `<figcaption>` servirá como legenda para todo o conteúdo no elemento `<figura>`.
+
+Além disso, o elemento `<figcaption>` pode substituir o atributo alt do <img> se o conteúdo do elemento `<figcaption>` fornecer uma descrição útil do conteúdo visual da imagem.
+
+XXXIMAGEM
+
+### Legenda da figura Demo
+
+XXXIMAGEM
+
+Nem todas as formas de mídia precisam de ser incluídas num elemento `<figura>` ou incluir um elemento `<figcaption>`, apenas aqueles que são autónomos e pertencem juntos como um grupo.
+
+## Sumário
+
+Ao lado do texto, a mídia é uma das maiores partes da web. O uso de imagens, áudio e vídeo só cresceu nos últimos anos, e não é provável que diminua a velocidade. Agora, sabemos como incorporar essas formas de mídia nos nossos projetos e como podemos usá-los para enriquecer o conteúdo em nossos sites.
+
+Dentro desta lição, cobrimos o seguinte:
+
+* As melhores maneiras de adicionar imagens, clipes de áudio, vídeos e frames inline a uma página;
+* Diferentes maneiras de posicionar imagens em diferentes situações;
+* Como fornecer recursos alternativos de áudio e vídeo para browsers mais antigos;
+* Atributos comuns disponíveis para clips de áudio e vídeos;
+* A maneira semântica de marcar conteúdo autónomo, incluindo mídia.
+
+Nós estamos a chegar ao homestretch de aprender HTML e CSS, com apenas alguns outros componentes a serem apresentados. 
+
+

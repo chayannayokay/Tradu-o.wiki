@@ -152,3 +152,89 @@ XXXIMAGEM
 
 ## Adicionar áudio
 
+O HTML5 fornece uma maneira rápida e fácil de adicionar arquivos de áudio a um site por meio do elemento `<audio>`. Tal como acontece com o elemento `<img>`, o elemento `<audio>` aceita um URL de origem especificado pelo atributo src. Ao contrário do elemento `<img>`, porém, o elemento `<audio>` requer tags de abertura e de fechO, que discutiremos em breve.
+
+XXXIMAGEM
+
+### Atributos de áudio
+
+Vários outros atributos podem acompanhar o atributo src no elemento `<audio>`, os mais populares incluem reprodução automática, controles, loop e pré-carregamento.
+
+Os atributos de reprodução automática, controles e loop são atributos booleanos. Como atributos booleanos, eles não exigem um valor declarado. Em vez disso, quando cada um está presente no elemento `<audio>`, o seu valor será definido como verdadeiro e o elemento `<audio>` se comportará de acordo.
+
+Por padrão, o elemento `<audio>` não é exibido numa página. Se o atributo booleano de reprodução automática estiver presente no elemento `<audio>`, nada aparecerá na página, mas o arquivo de áudio será executado automaticamente após o carregamento.
+
+XXXIMAGEM
+
+Para exibir o elemento `<audio>` numa página, o atributo booleano dos controles é necessário. Quando é aplicado ao elemento `<audio>`, o atributo booleano dos controles exibirá os controles de áudio padrão de um browser, incluindo controles de reprodução e pausa, busca e volume.
+
+XXXIMAGEM
+
+### Atributos de áudio Demo
+
+XXXSOM
+
+Quando presente no elemento `<audio>`, o atributo booleano do loop fará com que um arquivo de áudio seja repetido continuamente, do início ao fim.
+
+Por fim, o atributo de pré-carga para o elemento `<audio>` ajuda a identificar quais, se houver, informações sobre o arquivo de áudio que devem ser carregadas antes do clipe ser reproduzido. Ele aceita três valores: nenhum, automático e metadados. O valor none não irá pré-carregar qualquer informação sobre um arquivo de áudio, enquanto o valor automático irá pré-carregar todas as informações sobre um arquivo de áudio. O valor dos metadados fica entre valores independentes e auto, já que irá pré-carregar qualquer informação de metadados disponível sobre um arquivo de áudio, como o comprimento do clipe, mas não todas as informações.
+
+Quando o atributo de pré-carga não está presente no elemento `<audio>`, todas as informações sobre um arquivo de áudio são carregadas, como se o valor fosse definido como automático. Por esse motivo, usar o atributo de pré-carga com um valor de metadados ou nenhum é uma boa ideia quando um arquivo de áudio não é essencial para uma página. Isso ajudará a economizar largura de banda e permitir que as páginas sejam carregadas mais rapidamente.
+
+### Fallbacks de Áudio e Fontes Múltiplas
+
+No momento, diferentes browsers suportam diferentes formatos de arquivos de áudio, sendo os três mais populares ogg, mp3 e wav. Para obter o melhor suporte para o browser, precisamos de usar um punhado de recursos de áudio, que serão incluídos nas tags de abertura e fecho de um elemento `<audio>`.
+
+Para começar, removeremos o atributo src do elemento `<audio>`. Em vez disso, usaremos o elemento `<source>`, com um atributo src, junto dentro do elemento `<audio>` para definir uma nova fonte.
+
+Usando um elemento `<source>` e um atributo src para cada formato de arquivo, podemos listar um formato de arquivo de áudio após o outro. Usaremos o atributo de tipo para ajudar rapidamente o browser a identificar quais tipos de áudio estão disponíveis. Quando um browser reconhece um formato de arquivo de áudio, ele irá carregar esse arquivo e ignorar todos os outros.
+
+Como foi introduzido no HTML5, alguns browsers podem não suportar o elemento `<audio>`. Nesse caso, podemos fornecer um link para baixar o arquivo de áudio após qualquer elemento `<fonte>` no elemento `<audio>`.
+
+XXXIMAGEM
+
+Para rever o código anterior, o elemento `<audio>` inclui o atributo booleano dos controles para garantir que o player de áudio seja exibido nos browsers que suportam o elemento. O elemento `<audio>` não inclui um atributo src e, em vez disso, envolve três elementos diferentes `<fonte>`. Cada elemento `<source>` inclui um atributo src que faz referência a um formato de arquivo de áudio diferente e um atributo de tipo para identificar o formato do arquivo de áudio. Como último recurso, se um browser não reconhecer nenhum dos formatos de arquivos de áudio, será exibido o link de âncora para fazer download do elemento.
+
+Além do elemento `<audio>`, o HTML5 também introduziu o elemento `<video>`, que partilha algumas semelhanças com o elemento `<audio>`.
+
+## Adicionar Vídeo
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

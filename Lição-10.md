@@ -32,10 +32,10 @@ Originalmente, os dois únicos valores de atributo do tipo de texto eram texto e
 
 Esses valores foram adicionados para fornecer um significado semântico mais claro para os insumos, além de proporcionar melhores controles aos utilizadores. Se um browser não entender um desses valores de atributo de tipo HTML5, ele retornará automaticamente ao valor do atributo de texto. Abaixo está uma lista dos novos tipos de entrada de HTML5.
 
-- color          - date          - datetime
-- email          - month         - number
-- range          - search        - tel
-- time           - url           - week
+*  color          *  date           *  datetime
+*  email          *  month          *  number
+*  range          *  search         *  tel
+*  time           *  url            *  week
 
 
 

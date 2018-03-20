@@ -197,6 +197,99 @@ Os rótulos fornecem legendas ou títulos para controlos de formulário, vincula
 
 As etiquetas podem incluir um atributo for. O valor do atributo for deve ser o mesmo que o valor do atributo id no controle de formulário ao qual o rótulo corresponde. A correspondência dos valores de atributo for e id atribui os dois elementos, permitindo aos utilizadores clicar no elemento `<label>` para trazer foco para o controlo de formulário apropriado.
 
+XXXIMAGEM
+
+### Rótulo Demo
+
+XXXIMAGEM
+
+O elemento `<label>` pode conter os controlos de formulário, como botões de opção ou caixas de seleção. Isso permite a omissão dos atributos for e id.
+
+XXXIMAGEM
+
+### Etiquetas com demonstração de entradas juntas
+
+XXXIMAGEM
+
+### Fieldset
+
+Fieldsets agrupam os controlos de formulário e os rótulos em seções organizadas. Muito parecido com uma `<seção>` ou outro elemento estrutural, o `<fieldset>` é um elemento de nível do bloco que envolve elementos relacionados, especificamente dentro de um elemento `<form>`, para uma melhor organização. Fieldsets, por padrão, também incluem um contorno de borda, que pode ser modificado usando CSS.
+
+XXXIMAGEM
+
+### Fieldset Demo
+
+XXXIMAGEM
+
+### Legenda
+
+Uma legenda fornece uma legenda ou título para o elemento `<fieldset>`. O elemento `<legend>` envolve texto descrevendo os controlos de formulário que se enquadram no fieldset. A marcação deve incluir o elemento `<legend>` diretamente após a marcação `<fieldset>` de abertura. Na página, a legenda aparecerá na parte superior esquerda da borda do conjunto de campos.
+
+XXXIMAGEM
+
+### Legenda Demo
+
+XXXIMAGEM
+
+## Atributos de formulário e entrada
+
+Para acomodar todos os diferentes elementos de formulário, entrada e controlo, há uma série de atributos e valores correspondentes. Esses atributos e valores servem um grupo de funções diferentes, como desabilitar controlos e adicionar a validação de formulário. Descrito em seguida são alguns dos atributos mais utilizados e úteis.
+
+### Desativado
+
+O atributo booleano desativado desliga um elemento ou controlo para que ele não esteja disponível para interação ou entrada. Os elementos que estão desativados não enviarão nenhum valor ao servidor para o processamento do formulário.
+
+￼A aplicação do atributo booleano desativado a um elemento `<fieldset>` desativará todos os controlos de formulário dentro do fieldset. Se o atributo type tiver um valor oculto, o atributo booleano oculto será ignorado.
+
+XXXIMAGEM
+
+### Desativado Demo
+
+XXXIMAGEM
+
+### Marcador de posição
+
+O atributo HTML5 do marcador de posição fornece uma dica dentro do controlo de formulário de um elemento `<input>` ou `<textarea>` que desaparece quando o controlo é clicado ou ganho de foco. Isso é usado para fornecer aos utilizadores informações adicionais sobre como a entrada do formulário deve ser preenchida, por exemplo, o formato do endereço de e-mail para usar.
+
+XXXIMAGEM
+
+### Marcador de posição Demo
+
+XXXIMAGEM
+
+A principal diferença entre os atributos do marcador de posição e do valor é que o texto do valor do atributo do valor permanece em vigor quando um controlo tem foco, a menos que um utilizador o exclua manualmente. Isso é ótimo para pré-preencher dados, como informações pessoais, para um utilizador, mas não para fornecer sugestões.
+
+### Requeridos
+
+O atributo booleano HTML5 requerido impõe que um elemento ou controlo de formulário deve conter um valor ao ser enviado ao servidor. Se um elemento ou controlo de formulário não tiver um valor, uma mensagem de erro será exibida solicitando que o utilizador complete o campo requerido. Atualmente, os estilos de mensagem de erro são controlados pelo browser e não podem ser denominados com CSS. Elementos inválidos e controlos de formulário, por outro lado, podem ser denominados usando as pseudo-classes CSS do tipo opcional e opcional.
+
+A validação também ocorre especificamente para o tipo de controle. Por exemplo, um elemento `<input>` com um valor de atributo de tipo de email exigirá não só que exista um valor dentro do controlo, mas também que seja um endereço de e-mail válido.
+
+XXXIMAGEM
+
+### Requeridos Demo
+
+XXXIMAGEM
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

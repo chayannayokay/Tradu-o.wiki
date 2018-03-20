@@ -259,3 +259,36 @@ O valor da propriedade externa coloca o marcador do item da lista à esquerda do
 ## Propriedade em Estilo da Lista Estadiónica
 
 As propriedades de estilo de lista discutidas até agora, _list-style-position_ e _position-style-list_, podem ser combinadas num valor de propriedade de estilo de lista abreviada. Ao usar a propriedade de estilo de lista, podemos usar um ou todos os valores da propriedade do estilo da lista ao mesmo tempo. A ordem desses valores abreviados deve ser tipo de _list-style_ seguido de _list-style-position_.
+
+## Propriedade em Estilo da Lista Estadiónica
+
+As propriedades de estilo de lista discutidas até agora, _list-style-position_ e _position-style-list_, podem ser combinadas num valor de propriedade de estilo de lista abreviada. Ao usar a propriedade de estilo de lista, podemos usar um ou todos os valores da propriedade do estilo da lista ao mesmo tempo. A ordem desses valores abreviados deve ser tipo de _list-style_ seguido de _list-style-position_.
+
+`ul {`
+
+  `list-style: circle inside;`
+
+`}`
+
+`ol {`
+
+  `list-style: lower-roman;`
+
+`}`
+
+# Mostrar a lista horizontalmente 
+
+Ocasionalmente, podemos querer exibir listas horizontalmente em vez de verticalmente. Talvez queiramos dividir uma lista em várias colunas, criar uma lista de navegação ou colocar alguns itens de lista numa única linha. Dependendo do conteúdo e da aparência desejada, existem algumas maneiras diferentes de exibir listas como uma única linha, como por exemplo, fazendo com que o valor da propriedade de exibição dos elementos `<li>` seja **inline** ou **inline-block** ou **floating**.
+
+## Exibindo lista
+
+A maneira mais rápida de exibir uma lista numa única linha é dar aos elementos `<li>` um valor de propriedade de exibição de **inline** ou **inline-block**. Assim, colocamos todos os elementos `<li>` dentro de uma única linha, com um único espaço entre cada item da lista.
+
+Se os espaços entre cada um dos elementos `<li>` forem problemáticos, eles podem ser removidos usando as mesmas técnicas que discutimos na Lição 5, "Posicionando o conteúdo".
+
+Na maioria das vezes, usaremos o valor da propriedade **inline-block** em vez do valor da propriedade **inline**. O valor da propriedade do bloco em linha permite-nos adicionar facilmente margens verticais e outros espaçamentos aos elementos `<li>`, enquanto que o valor da propriedade em linha não.
+
+Ao alterar o valor da propriedade de exibição para **inline** ou **inline-block**, o marcador do item da lista, seja uma bala, número ou outro estilo, é removido.
+
+
+

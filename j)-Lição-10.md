@@ -363,21 +363,64 @@ O controlo de formulário Número de Passes usa os elementos `<select>` e os ele
 
 O controle de formulário Comentários usa o elemento `<textarea>` sem modificações especiais. E, finalmente, fora do elemento `<fieldset>` é o controlo do formulário de envio, que é formado por um elemento `<input>` com um valor de atributo de tipo de submit.
 
+7. Com o formulário no lugar, é hora de adicionar estilos a ele. Começaremos com alguns estilos padrão no elemento `<form>` e nos elementos `<input>`, `<select>` e `<textarea>`.
 
+Dentro da seção de registo do nosso arquivo main.css, queremos adicionar os seguintes estilos:
 
+XXXIMAGEM
 
+Começaremos por colocar uma margem de 22 pixels na parte inferior do nosso formulário para ajudar a espaçá-lo verticalmente além de outros elementos. Em seguida, adicionaremos alguns estilos baseados em fontes padrão - incluindo peso, tamanho, altura da linha e família - para todos os elementos `<input>`, `<select>` e `<textarea>`.
 
+Por padrão, todo o browser possui a sua própria interpretação de como os estilos para controlos de formulário devem aparecer. Com isso em mente, repetimos os estilos baseados em fontes do nosso elemento `<body>` para garantir que nossos estilos permaneçam consistentes.
 
+8. Vamos adicionar alguns estilos aos elementos dentro do elemento `<fieldset>`. Uma vez que podemos adicionar elementos adicionais `<fieldset>` mais tarde, vamos adicionar um valor de atributo de classe do grupo de registo ao nosso elemento `<fieldset>` existente e, a partir daí, podemos aplicar estilos exclusivos aos elementos aninhados dentro dele.
 
+XXXIMAGEM
 
+Uma vez que o valor do atributo da classe do grupo de registo esteja no lugar, adicionaremos alguns estilos aos elementos juntos no elemento `<fieldset>`. Esses estilos apareceram no nosso arquivo main.css, abaixo dos estilos de formulário existentes.
 
+XXXIMAGEM
 
+Você perceberá que a maioria dessas propriedades e valores giram em torno do modelo de caixa, que cobrimos na Lição 4. Primeiro, estamos configurando o tamanho de diferentes controlos de formulário, garantindo que eles são definidos adequadamente. Além de adicionar alguns estilos de modelos de caixa, estamos a ajustar a cor e o tamanho da fonte de alguns elementos.
 
+9. Até agora está tudo bem, a nossa forma está se a juntar muito bem. O único elemento restante ainda a ser denominado é o botão enviar. Como é um botão, nós realmente temos alguns estilos existentes que podemos aplicar aqui. Se pensarmos na nossa página inicial, a nossa seção de heróis continha um botão que recebeu alguns estilos por meio do valor do atributo da classe btn.
 
+Vamos adicionar esse valor de atributo de classe, btn, juntamente com um novo valor de atributo de classe de btn-default para o nosso botão de envio. Especificamente, usaremos o nome da classe btn-default, pois este botão está a aparecer num fundo branco e será o estilo padrão para botões avançando.
 
+XXXIMAGEM
 
+Agora, o nosso botão enviar tem alguns estilos compartilhados com o botão na página inicial. Usaremos o valor do atributo de classe padrão btn para então aplicar alguns estilos novos ao nosso botão de envio especificamente.
 
+Voltando à seção de botões do nosso arquivo main.css, vamos adicionar o seguinte:
 
+XXXIMAGEM
+
+Estes novos estilos, que definem o tamanho e o fundo do nosso botão de envio, são combinados com os estilos de classe btn existentes para criar a apresentação final do nosso botão enviar.
+
+A nossa página de registo está concluída e os participantes agora podem começar a reservar os seus ingressos.
+
+XXXIMAGEM
+
+### Demo & Source Code
+
+Abaixo, você pode visualizar o site da Conferência Styles no seu estado atual, bem como fazer download do código-fonte do site no seu estado atual.
+
+XXXDOWNLOAD
+
+## Sumário
+
+Os formulários desempenham um papel importante na forma como os utilizadores interagem, fornecem informações e agem nos sites. Tomamos todos os passos certos para aprender não apenas como marcar formas, mas também como modelá-las.
+
+Para recapitular rapidamente, nesta lição discutimos o seguinte:
+
+* Como iniciar um formulário;
+* Formas de obter informações baseadas em texto dos utilizadores;
+* Diferentes elementos e métodos para criar opções e menus de múltipla escolha;
+* Quais elementos e atributos são utilizados melhor para enviar os dados de um formulário para processamento;
+* Como organizar os formulários e dar forma à estrutura de controlos e significado;
+* Um grupo de atributos que ajudam a coletar dados mais qualificados.
+
+A nossa compreensão de HTML e CSS está progredindo muito bem, e nós só temos mais um componente para aprender: tabelas. No próximo capítulo, veremos como organizar e apresentar dados com tabelas.
 
 
 

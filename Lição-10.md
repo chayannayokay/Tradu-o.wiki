@@ -271,11 +271,97 @@ XXXIMAGEM
 
 XXXIMAGEM
 
+### Atributos adicionais
 
+Outros atributos de controlo de forma incluem, mas não estão limitados ao seguinte. Sinta-se à vontade para pesquisar esses atributos, conforme necessário.
 
+* accept
+* formaction
+* formnovalidate
+* maxlength
+* readonly
+* autocomplete
+* formenctype
+* formtarget
+* min
+* selectionDirection
+* autofocus
+* formmethod
+* max
+* pattern
+* step
 
+## Exemplo de formulário de login
 
+O seguinte é um exemplo de um formulário de login completo que inclui vários elementos e atributos diferentes para ilustrar o que cobrimos até agora. Esses elementos são então denominados usando CSS.
 
+XXXIMAGEM
+
+XXXIMAGEM
+
+### Demonstração necessária Demo
+
+XXXIMAGEM
+
+## Na prática
+
+Com uma compreensão de como criar formas no lugar, vamos criar uma página de registo para o nosso site da Conferência Estilos para que possamos começar a reunir interesse e vender ingressos para o evento.
+
+1. Saltando no nosso arquivo register.html, começaremos por seguir o mesmo padrão de layout que usamos nas nossas páginas de alto-falantes e locais. Isso inclui adicionar um elemento `<section>` com um valor de atributo de classe da linha logo abaixo da seção de lead-in de registo e junto a um elemento `<div>` com um valor de atributo de classe da grade diretamente dentro do elemento `<section>`.
+
+Nosso código logo abaixo da seção de entrada para a página Registo deve ser assim:
+
+XXXIMAGEM
+
+Como uma atualização, o valor do atributo de classe da linha adiciona um fundo branco e fornece algum preenchimento vertical, enquanto o valor do atributo de classe da grade concentra o nosso conteúdo no meio da página e fornece algum preenchimento horizontal. 
+
+2. Dentro do elemento `<div>` com um valor de atributo de classe da grade, vamos criar duas colunas, uma que cobre dois terços da largura da página e uma que cobre um terço da largura da página. A coluna de dois terços será um elemento `<seção>` no lado esquerdo que informa aos utilizadores que eles devem se inscrever para a nossa conferência. A coluna de um terço, então, será um elemento `<form>` no lado direito, fornecendo uma maneira para os utilizadores se registarem para a nossa conferência.
+
+Vamos adicionar estes dois elementos, e as suas correspondentes col-2-3 e col-1-3 classes, diretamente dentro do elemento `<div>` com um valor de atributo de classe da grade. Uma vez que ambos os elementos serão elementos de bloqueio em linha, precisamos de abrir um comentário diretamente após a etiqueta de fecho da coluna de dois terços e, em seguida, feche esse comentário diretamente antes da tag de abertura de uma terceira coluna.
+
+No total, o código deve ser assim:
+
+XXXIMAGEM
+
+3. Agora, dentro da nossa coluna de dois terços, vamos adicionar alguns detalhes sobre o nosso evento e por que é uma boa ideia para aspirantes a designers e desenvolvedores de front-end participarem. Faremos isso usando um grupo de diferentes níveis de cabeçalho (juntamente com seus estilos pré-estabelecidos), um parágrafo e uma lista desordenada.
+
+No nosso elemento `<section>` com um valor de atributo de classe de col-2-3, o código deve ser assim:
+
+XXXIMAGEM
+
+4. Atualmente, a nossa lista não ordenada não possui marcadores de item de lista. Todos os estilos padrão do browser foram desligados pela restauração do CSS, nós adicionamos todo o caminho de volta na Lição 1. Vamos criar alguns estilos personalizados especificamente para esta lista desordenada.
+
+Para fazer isso, vamos adicionar um valor de atributo de classe de porquê - atendemos à lista desordenada.
+
+XXXIMAGEM
+
+Com uma classe disponível para adicionar estilos, vamos criar uma nova seção para Registar estilos de página na parte inferior do nosso arquivo main.css. Dentro desta seção, vamos usar a classe para selecionar a lista não ordenada e adicionar uma lista de estilo de quadrado e algumas margens inferior e esquerda.
+
+A nova seção na parte inferior do nosso arquivo main.css deve ser assim:
+
+XXXIMAGEM
+
+5. A seção de detalhes da nossa página de registo está completa, então agora é hora de abordar o nosso formulário de registo. Vamos começar por adicionar os atributos de ação e método ao elemento `<form>`. Uma vez que não configuramos o nosso processamento de formulário, esses atributos simplesmente serviram como espaços reservados e precisaram de ser revisados.
+
+O código para o nosso elemento `<form>` deve ser assim:
+
+XXXIMAGEM
+
+6. Em seguida, dentro do elemento `<form>`, adicionaremos um elemento `<fieldset>`. Dentro do elemento `<fieldset>`, adicionaremos uma série de elementos `<label>` que envolvem um determinado controlo de formulário.
+
+Queremos coletar o nome de um utilizador, endereço de e-mail, número de passagens de conferência desejadas e quaisquer comentários potenciais. O nome, o endereço de e-mail e o número de passes de conferência são campos obrigatórios, e queremos garantir que usemos os elementos e atributos apropriados para cada controlo de formulário.
+
+Com uma mistura de diferentes tipos de entrada, selecione menus, áreas de texto e atributos, o código para o nosso formulário deve ser o seguinte:
+
+XXXIMAGEM
+
+Aqui podemos ver cada controlO de formulário junto dentro de um elemento `<label>`. O controlo de formulário de nome usa um elemento `<input>` com um valor de atributo de tipo de texto, enquanto que o controlo de formulário de e-mail usa um elemento `<input>` com um valor de atributo de tipo de email.
+
+Tanto os controlos de nome e Email incluem o atributo booleano exigido e um atributo de espaço reservado.
+
+O controlo de formulário Número de Passes usa os elementos `<select>` e os elementos `<option>` juntos. O elemento `<select>` em si inclui o atributo booleano requerido e o primeiro elemento `<option>` inclui o atributo booleano selecionado.
+
+O controle de formulário Comentários usa o elemento `<textarea>` sem modificações especiais. E, finalmente, fora do elemento `<fieldset>` é o controlo do formulário de envio, que é formado por um elemento `<input>` com um valor de atributo de tipo de submit.
 
 
 

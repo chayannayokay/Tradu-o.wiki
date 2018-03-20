@@ -290,5 +290,433 @@ Na maioria das vezes, usaremos o valor da propriedade **inline-block** em vez do
 
 Ao alterar o valor da propriedade de exibição para **inline** ou **inline-block**, o marcador do item da lista, seja uma bala, número ou outro estilo, é removido.
 
+### HTML
 
+`<ul>`
+
+  `<li>Orange</li>`
+
+  `<li>Green</li>`
+
+  `<li>Blue</li>`
+
+`</ul>`
+
+### CSS
+
+`li {`
+
+  `display: inline-block;`
+
+  `margin: 0 10px;`
+
+`}`
+
+## Lista flutuante
+
+Alterar o valor da propriedade de exibição para **inline** ou **inline-block** é rápido, no entanto, ele remove o marcador do item da lista. Se o marcador do item de lista for necessário, flutuar cada elemento `<li>` é uma opção melhor do que alterar a propriedade de exibição.
+
+Definir toda a propriedade flutuante de elementos `<li>` para a esquerda alinhará horizontalmente todos os elementos `<li>` diretamente ao lado uns dos outros sem nenhum espaço entre eles. Quando flutuamos cada elemento `<li>`, o marcador do item da lista é exibido por padrão e, na verdade, ficará no topo do elemento `<li>` ao lado dele. Para evitar que o marcador do item da lista seja exibido em cima de outros elementos `<li>`, uma margem ou preenchimento horizontal deve ser adicionado.
+
+### HTML
+
+`<ul>`
+
+  `<li>Orange</li>`
+
+  `<li>Green</li>`
+
+  `<li>Blue</li>`
+
+`</ul>`
+
+### CSS
+
+`li {`
+
+  `float: left;`
+
+  `margin: 0 20px;`
+
+`}`
+
+## Demonstração da lista flutuante
+
+Como quando flutuamos qualquer elemento, isso quebra o fluxo da página. Devemos lembrar-nos de limpar os nossos carros - mais comumente com a técnica clearfix - e devolver a página ao seu fluxo normal.
+
+## Exemplo da lista de navegação
+
+Muitas vezes, desenvolveremos e encontraremos menus de navegação usando listas não ordenadas. Essas listas são comumente estabelecidas como listas horizontais, usando qualquer uma das duas técnicas anteriormente mencionadas. Aqui está um exemplo de um menu de navegação horizontal marcado usando uma lista não ordenada com elementos `<li>` exibidos como elementos de bloco em linha.
+
+### HTML
+
+`<nav class="navigation">`
+
+  `<ul>`
+
+    `<li><a href="#">Profile</a></li><!--`
+
+    `--><li><a href="#">Settings</a></li><!--`
+
+    `--><li><a href="#">Notifications</a></li><!--`
+
+    `--><li><a href="#">Logout</a></li>`
+
+  `</ul>`
+
+`</nav>`
+
+### CSS
+
+`.navigation ul {`
+
+  `font: bold 11px "Helvetica Neue", Helvetica, Arial, sans-serif;`
+
+  `margin: 0;`
+
+  `padding: 0;`
+
+  `text-transform: uppercase;`
+
+`}`
+
+`.navigation li {`
+
+  `display: inline-block;`
+
+`}`
+
+`.navigation a {`
+
+  `background: #395870;`
+
+  `background: linear-gradient(#49708f, #293f50);`
+
+  `border-right: 1px solid rgba(0, 0, 0, .3);`
+
+  `color: #fff;`
+
+  `padding: 12px 20px;`
+
+  `text-decoration: none;`
+
+`}`
+
+`.navigation a:hover {`
+
+  `background: #314b60;`
+
+  `box-shadow: inset 0 0 10px 1px rgba(0, 0, 0, .3);`
+
+`}`
+
+`.navigation li:first-child a {`
+
+  `border-radius: 4px 0 0 4px;`
+
+`}`
+
+`.navigation li:last-child a {`
+
+  `border-right: 0;`
+
+  `border-radius: 0 4px 4px 0;`
+
+`}`
+
+# Na prática
+
+Agora que sabemos como criar listas dentro de **HTML** e **CSS**, vamos voltar ao nosso site da Conferência Styles e ver onde poderemos usar listas.
+
+1. Atualmente, os menus de navegação dentro dos elementos `<header>` e `<footer>` nas páginas consistem num punhado de elementos de âncora. Esses elementos âncora podem ser melhor organizados numa lista desordenada.
+
+Usar uma lista não ordenada (através do elemento `<ul>`) e itens de lista (através do elemento `<li>`) dará estrutura aos nossos menus de navegação. Esses novos elementos, no entanto, exibirão os nossos menus de navegação verticalmente.
+
+Vamos querer mudar o valor de exibição dos nossos elementos `<li>` para o bloco **in-line** para obtê-los todos para alinhar numa linha horizontal. No entanto, quando fizermos isso, também precisamos de ter em conta o espaço em branco deixado entre cada elemento `<li>`. Pensando na Lição 5, "Posicionando Conteúdo", sabemos que abrir um comentário HTML no final de um elemento `<li>` e fechar um comentário HTML no início de um elemento `<li>` irá remover esse espaço.
+
+Tendo isso em mente, a marcação para o menu de navegação dentro do nosso elemento `<header>` agora será assim:
+
+`<nav class="nav primary-nav">`
+
+  `<ul>`
+
+    `<li><a href="index.html">Home</a></li><!--`
+
+    `--><li><a href="speakers.html">Speakers</a></li><!--`
+
+    `--><li><a href="schedule.html">Schedule</a></li><!--`
+
+    `--><li><a href="venue.html">Venue</a></li><!--`
+
+    `--><li><a href="register.html">Register</a></li>`
+
+  `</ul>`
+
+`</nav>`
+
+Nessa mesma linha, a marcação para o menu de navegação dentro do nosso elemento `<footer>` agora será assim:
+
+`<nav class="nav">`
+
+  `<ul>`
+
+    `<li><a href="index.html">Home</a></li><!--`
+
+    `--><li><a href="speakers.html">Speakers</a></li><!--`
+
+    `--><li><a href="schedule.html">Schedule</a></li><!--`
+
+    `--><li><a href="venue.html">Venue</a></li><!--`
+
+    `--><li><a href="register.html">Register</a></li>`
+
+  `</ul>`
+
+`</nav>`
+
+Não nos podemos esquecer de fazer essas mudanças em todos os nossos arquivos HTML.
+
+2. Com a lista desordenada no lugar, vamos certificar-nos de que os itens da lista se alinham horizontalmente e vamos limpar os seus estilos um pouco. Vamos usar a classe nav existente para ajudar a atingir os novos estilos.
+
+Começaremos por definir todos os elementos `<li>` dentro de qualquer elemento com o valor de atributo de classe do nav para ser exibido no bloco em linha, para incluir algumas margens horizontais e para ser alinhado verticalmente ao topo do elemento.
+
+Além disso, usaremos o seletor de pseudo-classe de último filho para identificar o último elemento `<li>` e redefinir a margem direita para 0. Isso garante que qualquer espaço horizontal entre o elemento `<li>` e a borda do seu pai O elemento é removido.
+
+Dentro do nosso arquivo main.css, abaixo de nossos estilos de navegação existentes, vamos adicionar o seguinte CSS: 
+
+`.nav li {`
+
+  `display: inline-block;`
+
+  `margin: 0 10px;`
+
+  `vertical-align: top;`
+
+`}`
+
+`.nav li:last-child {`
+
+  `margin-right: 0;`
+
+`}`
+
+Pode estar a perguntar-se por que a nossa lista desordenada não incluiu nenhum marcadore de itens da lista ou estilos padrão. Esses estilos foram removidos pela reinicialização na parte superior da nossa folha de estilos. Se olharmos para o reset, veremos os nossos elementos `<ol>`, `<ul>` e `<li>` todos incluem uma margem e preenchimento de 0, e os nossos elementos `<ol>` e `<ul>` têm um valor de estilo de lista de nenhum.
+
+3. Os nossos menus de navegação não são os únicos lugares em que usaremos as listas. Nós também os usaremos em algumas das nossas páginas internas, incluindo a página Speakers. Vamos adicionar alguns oradores à nossa conferência.
+
+Dentro do nosso arquivo speakers.html logo abaixo da nossa secção principal, vamos criar uma nova secção onde apresentaremos todos os nossos alto-falantes. Reutilizando alguns estilos existentes, usamos um elemento `<section>` com um valor de atributo de classe de linha para embrulhar todos os nossos alto-falantes e aplicar um fundo branco e preencher atrás deles. Dentro do elemento `<section>`, adicionaremos um elemento `<div>` com um valor de atributo de classe da grade para centrar nossos alto-falantes na página e nos permitirmos usar várias colunas ao fazê-lo.
+
+Até agora o nosso HTML abaixo da seção principal parece assim: 
+
+`<section class="row">`
+
+  `<div class="grid">`
+
+  `</div>`
+
+`</section>`
+
+4. Dentro da grade, cada alto-falante será marcado com o seu próprio elemento `<section>`, que incluirá duas colunas. A primeira coluna abrangerá dois terços do elemento `<section>` e será marcada usando um elemento `<div>`. A segunda coluna abrangerá o terço restante do elemento `<section>` e será marcada usando um elemento `<aside>`, pois o seu conteúdo é secundário para o falante e a sua conversa específica.
+
+Usando as nossas classes col-2-3 e col-1-3 existentes, o contorno para uma seção de alto-falante será assim:
+
+`<section id="shay-howe">`
+
+  `<div class="col-2-3">`
+
+    `...`
+
+  `</div><!--`
+
+  `--><aside class="col-1-3">`
+
+    `...`
+
+  `</aside>`
+
+`</section> `
+
+Existem alguns itens a serem observados aqui. Primeiro, cada elemento `<section>` para cada orador inclui um atributo ID com o nome do orador como o valor do atributo. Mais tarde, quando criamos o cronograma para a nossa conferência, esses atributos de identificação servirão como âncoras, permitindo-nos vincular a partir do cronograma ao perfil de um falante.
+
+Além disso, a tag de fecho do elemento `<div>` é seguida pela abertura de um comentário HTML, e a tag de abertura do elemento `<aside>` é precedida do fecho de um comentário HTML. Como as classes baseadas em coluna exibirão esses elementos como elementos do bloco em linha, estamos a remover o espaço em branco que aparecerá entre eles.
+
+5. Dentro da coluna de dois terços, marcada com o elemento `<div>`, usaremos alguns títulos e parágrafos para mostrar o nome do falante, o título e o resumo da palestra e uma breve biografia.
+
+Incluindo este conteúdo, uma seção de alto-falante será assim: 
+
+`section id="shay-howe">`
+
+  `<div class="col-2-3">`
+
+    `<h2>Shay Howe</h2>`
+
+    `<h5>Less Is More: How Constraints Cultivate Growth</h5>`
+    
+    `<p>By setting constraints, we force ourselves...</p>`
+    
+    `<h5>About Shay</h5>`
+
+    `<p>As a designer and front-end developer, Shay...</p>`
+  
+  `</div><!--`
+
+  `--><aside class="col-1-3">`
+
+    `...`
+
+  `</aside>`
+
+`</section>`
+
+6. Dentro da coluna de um terço, marcada com um elemento `<aside>`, vamos adicionar um elemento `<div>` com um valor de atributo de classe de informações de alto-falante. Usaremos um elemento `<div>` porque iremos adicionar estilos a este elemento em breve.
+
+Antes de entrar em qualquer estilo, vamos adicionar uma lista desordenada no elemento `<div>` que inclui como itens de lista alguns links relevantes para o falante.
+
+Agora, o nosso HTML para um orador será assim: 
+
+`<section id="shay-howe">`
+
+  `<div class="col-2-3">`
+
+    `<h2>Shay Howe</h2>`
+
+    `<h5>Less Is More: How Constraints Cultivate Growth</h5>`
+
+    `<p>By setting constraints, we force ourselves...</p>`
+
+    `<h5>About Shay</h5>`
+
+    `<p>As a designer and front-end developer, Shay...</p>`
+
+  `</div><!--`
+
+  `--><aside class="col-1-3">`
+
+    `<div class="speaker-info">`
+
+      `<ul>`
+
+        `<li><a href="https://twitter.com/shayhowe">@shayhowe</a></li>`
+
+        `<li><a href="http://learn.shayhowe.com/">learn.shayhowe.com</a></li>`
+
+      `</ul>`
+
+    `</div>`
+
+  `</aside>`
+
+`</section>`
+
+7. Com o elemento `<div>` com um valor de atributo de classe de informações de altifalante pronto, podemos adicionar-lhe alguns estilos.
+
+Começamos por adicionar uma nova secção dentro do nosso arquivo main.css para os estilos de página do altifalante. A partir daí, vamos adicionar uma borda cinza sólido de 1 pixel com um raio de 5 píxeis em torno de qualquer elemento que inclua o valor do atributo da classe da informação do alto-falante.
+
+Em seguida, vamos adicionar uma margem superior de 88 píxeis para posicionar o elemento na mesma linha vertical do primeiro parágrafo da descrição da conversa e também adicionar 22 píxeis de preenchimento vertical dentro do elemento para fornecer espaço para a lista não ordenada aninhada.
+
+Por fim, vamos centrar todo o texto dentro do elemento.
+
+No total, o nosso CSS para o conjunto de regras de classe de falante-info parece: 
+
+`/*`
+
+  `========================================`
+
+  `Speakers`
+
+  `========================================`
+
+`*/`
+  
+`.speaker-info {`
+
+  `border: 1px solid #dfe2e5;`
+
+  `border-radius: 5px;`
+
+  `margin-top: 88px;`
+
+  `padding: 22px 0;`
+
+  `text-align: center;`
+
+`}`
+
+Vamos dar um minuto para avaliar por que estamos usando um elemento `<div>` aqui e os estilos correspondentes.
+
+Estamos colocando um elemento `<div>` dentro do elemento `<aside>` com o valor de atributo de classe de col-1-3 porque queremos que o preenchimento herdado da classe col-1-3 esteja fora da borda no elemento `<div>`. Em pouco tempo, iremos incluir uma imagem dentro do elemento `<div>`, ao lado da lista desordenada; portanto, criamos um elemento `<div>` ao invés de aplicar esses estilos diretamente ao elemento `<ul>`.
+
+8. À medida que adicionamos mais e mais altifalantes à página, queremos garantir que eles permaneçam separados na vertical. Para fazer isso, criaremos um conjunto de regras de classe de falante que inclua uma margem inferior de 44 píxeis, como este: 
+
+`.speaker {`
+
+  `margin-bottom: 44px;`
+
+`}`
+
+Podemos então aplicar esta classe ao elemento `<section>` para cada falante, desde que não seja o último orador. Nós omitiremos esta classe no último orador, pois não queremos criar margens desnecessárias antes do nosso elemento `<footer>`. Com mais de um falante, o nosso layout ficará assim:
+
+`<section class="row">`
+
+  `<div class="grid">`
+
+    `<section class="speaker" id="chris-mills">`
+
+      `<div class="col-2-3">`
+
+        `...`
+
+      `</div><!--`
+
+      `--><aside class="col-1-3">`
+
+        `...`
+
+      `</aside>`
+
+    `</section>`
+    
+    `<section id="shay-howe">`
+    
+      `<div class="col-2-3">`
+
+        `...`
+
+      `</div><!--`
+    
+      `--><aside class="col-1-3">`
+
+        `...`
+
+      `</aside>`
+    
+    `</section>`
+    
+  `</div>`
+
+`</section>`
+
+Observe como o elemento do primeiro altifalante `<section`>, para Chris Mills, inclui o valor do atributo da classe do altifalante, que o separa verticalmente do elemento `<section>` do alto-falante para mim, Shay Howe. O último elemento do falante `<section>`, novamente para mim, não inclui um valor de atributo de classe do alto-falante para mantê-lo a uma distância adequada do elemento `<footer>`.
+
+Os nossos menus de navegação estão agora completos e a página de altifalantes está tomando forma.
+
+XXXIMAGEM
+
+# Resumo
+
+As listas são bastante utilizadas em HTML, muitas vezes em locais que podem não ser óbvios ou aparentes. A chave é usá-los de forma semanticamente possível e alavancá-los onde eles se encaixam melhor.
+
+Vamos recapitular. Dentro desta lição, cobrimos o seguinte:
+
+* Como criar listas não ordenadas, encomendadas e de descrição
+
+* Como aninhar corretamente listas dentro de outras listas
+
+* Como alterar o estilo e a posição do marcador da lista
+
+* Como usar uma imagem de fundo em vez de um marcador de item de lista
+
+* Como exibir ou flutuar horizontalmente listas
+
+Agora que sabemos como adicionar listas às nossas páginas, adicione mídia também às nossas páginas. No próximo capítulo, mergulharemos em mídias embutidas, como imagens, áudio e vídeo.
 

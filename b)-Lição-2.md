@@ -36,7 +36,20 @@ Por exemplo, se tivermos um `<div>` com um fundo laranja que contenha links de s
 
 
 
-XXXIMAGEM
+`<!-- Division -->`
+
+`<div class="social">`
+
+  `<p>I may be found on...</p>`
+
+  `<p>Additionally, I have a profile on...</p>`
+
+`</div>`
+
+`<!-- Span -->`
+
+`<p>Soon we'll be <span class="tooltip">writing HTML</span> with the best of them.</p>`
+
 
 
 ### Comentários em HTML & CSS
@@ -64,7 +77,12 @@ Cada nível de título deve ser usado onde é semanticamente avaliado, e não de
 Aqui está um exemplo de HTML para todos os diferentes níveis de cabeçalho e a exibição resultante em uma página Web.
 
 
-XXXIMAGEM
+`<h1>Heading Level 1</h1>`
+`<h2>Heading Level 2</h2>`
+`<h3>Heading Level 3</h3>`
+`<h4>Heading Level 4</h4>`
+`<h5>Heading Level 5</h5>`
+`<h6>Heading Level 6</h6>`
 
 ### Título Demo
 
@@ -76,7 +94,9 @@ XXXIMAGEM
 Os títulos são frequentemente seguidos de parágrafos de suporte. Os parágrafos são definidos usando o elemento de nível do bloco `<p>`. Os parágrafos podem aparecer um após o outro, adicionando informações a uma página conforme desejado. Aqui está um exemplo de como configurar parágrafos.
 
 
-XXXIMAGEM
+`<p>Steve Jobs was a co-founder and longtime chief executive officer at Apple. On June 12, 2005, Steve gave the commencement address at Stanford University.</p>`
+
+`<p>In his address Steve urged graduates to follow their dreams and, despite any setbacks, to never give up&ndash;advice which he sincerely took to heart.</p>`
 
 ### Paragrafo Demo
 
@@ -90,8 +110,11 @@ O elemento `<strong>` é utilizado semanticamente para dar uma grande importânc
 
 Aqui estão as duas opções de HTML para criar texto em negrito em ação:
 
+`<!-- Strong importance -->`
+`<p><strong>Caution:</strong> Falling rocks.</p>`
 
-XXXIMAGEM
+`<!-- Stylistically offset -->`
+`<p>This recipe calls for <b>bacon</b> and <b>baconnaise</b>.</p>`
 
 ### Texto em negrito com forte demonstração
 

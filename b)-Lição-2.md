@@ -25,7 +25,6 @@ Os elementos de nível do bloco começam numa nova linha, empilhando um em cima 
 Os elementos de nível interno não começam numa nova linha. Eles caem no fluxo normal de um documento, alinhando-se um após o outro e apenas mantêm a largura do seu conteúdo. Os elementos de nível interno podem ser juntos um ao outro, no entanto, eles não podem conter elementos de nível do bloco. Nós geralmente vemos elementos de nível interno com partes menores de conteúdo, como algumas palavras.
 
 
-
 Ambos `<div>`s e `<span>`s, são extremamente valiosos ao construir um site na medida em que eles nos dão a capacidade de aplicar estilos direcionados a um conjunto de conteúdo contido.
 
 Um `<div>` é um elemento de nível de bloco que é comumente usado para identificar grandes agrupamentos de conteúdo e que ajuda a criar o layout e o design de uma página web. A `<span>`, por outro lado, é um elemento de nível interno comumente usado para identificar agrupamentos menores de texto dentro de um elemento de nível de bloco.
@@ -33,8 +32,6 @@ Um `<div>` é um elemento de nível de bloco que é comumente usado para identif
 Normalmente, vemos `<div>`s e `<span>`s com atributos de classe ou id para fins de estilo. Escolher um valor de atributo de classe ou id, ou nome, requer um pouco de cuidado. Queremos escolher um valor que se refira ao conteúdo de um elemento, não necessariamente a aparência de um elemento.
 
 Por exemplo, se tivermos um `<div>` com um fundo laranja que contenha links de social media, o nosso primeiro pensamento pode ser dar ao `<div>` um valor de classe laranja. O que acontece se esse fundo laranja for mais tarde mudado para azul? Ter um valor de classe laranja já não faz sentido. Uma escolha mais sensata para um valor de classe seria social, pois pertence ao conteúdo do `<div>`, e não ao estilo.
-
-
 
 `<!-- Division -->`
 
@@ -78,10 +75,15 @@ Aqui está um exemplo de HTML para todos os diferentes níveis de cabeçalho e a
 
 
 `<h1>Heading Level 1</h1>`
+
 `<h2>Heading Level 2</h2>`
+
 `<h3>Heading Level 3</h3>`
+
 `<h4>Heading Level 4</h4>`
+
 `<h5>Heading Level 5</h5>`
+
 `<h6>Heading Level 6</h6>`
 
 ### Título Demo
@@ -111,9 +113,11 @@ O elemento `<strong>` é utilizado semanticamente para dar uma grande importânc
 Aqui estão as duas opções de HTML para criar texto em negrito em ação:
 
 `<!-- Strong importance -->`
+
 `<p><strong>Caution:</strong> Falling rocks.</p>`
 
 `<!-- Stylistically offset -->`
+
 `<p>This recipe calls for <b>bacon</b> and <b>baconnaise</b>.</p>`
 
 ### Texto em negrito com forte demonstração
@@ -129,9 +133,11 @@ O elemento `<em>` é usado semanticamente para colocar uma ênfase stressada no 
 Aqui está o código HTML para itálico:
 
 `<!-- Stressed emphasis -->`
+
 `<p>I <em>love</em> Chicago!</p>`
 
 `<!-- Alternative voice or tone -->`
+
 `<p>The name <i>Shay</i> means a gift.</p>`
 
 ### Texto Itálico com Emphasis Demo
@@ -217,7 +223,6 @@ O elemento `<footer>` identifica o fecho ou o fim de uma página, artigo, secç�
 
 Com elementos estruturais e elementos baseados em texto sob nossos cintos, o nosso conhecimento em HTML está realmente a começar a crescer. Agora é um bom momento para rever o nosso site da Conferência Styles e ver se podemos fornecer uma estrutura um pouco melhor.
 
-
 ## Na prática
 
 Atualmente, o nosso site da Conferência Styles não possui estrutura real e conteúdo para esse assunto. Vamos demorar algum tempo a expandir nossa página inicial um pouco.
@@ -225,15 +230,21 @@ Atualmente, o nosso site da Conferência Styles não possui estrutura real e con
 1. Usando nosso arquivo index.html existente, vamos adicionar um elemento `<header>`. Nosso elemento `<header>` deve incluir o elemento `<h1>` existente; Vamos também adicionar um elemento `<h3>` como um slogan para suportar o elemento <h1>.
 
 `<header>`
+
   `<h1>Styles Conference</h1>`
+
   `<h3>August 24&ndash;26th &mdash; Chicago, IL</h3>`
+
 `</header>`
 
 2. Após o nosso elemento `<header>`, vamos adicionar um novo grupo de conteúdo, usando o elemento `<section>`, que apresenta a conferência. Vamos começar esta secção com um novo elemento `<h2>` e terminá-lo com o parágrafo existente.
 
 `<section>`
+
   `<h2>Dedicated to the Craft of Building Websites</h2>`
+
   `<p>Every year the brightest web designers and front-end developers descend on Chicago to discuss the latest technologies. Join us this August!</p>`
+
 
 3. Após a introdução à conferência, vamos adicionar outro grupo de conteúdo que usaremos nalgumas das páginas que iremos adicionar, especificamente as páginas de speakers, agendamento e local. Cada uma das páginas que estamos a usar também deve residir dentro da sua própria secção e incluir texto de suporte.
 
@@ -242,9 +253,13 @@ Vamos agrupar todos os teasers dentro de um elemento `<section>`, e cada provoca
 `<section>`
 
   `<section>`
+
     `<h5>Speakers</h5>`
+
     `<h3>World-Class Speakers</h3>`
+
     `<p>Joining us from all around the world are over twenty fantastic speakers, here to share their stories.</p>`
+
   `</section>`
 
   `...`
@@ -256,7 +271,9 @@ Vamos agrupar todos os teasers dentro de um elemento `<section>`, e cada provoca
 Geralmente, o conteúdo dentro do elemento `<small>` será renderizado como, bem, pequeno, mas o reset CSS impedirá que isso aconteça.
 
 `<footer>`
+
   `<small>&copy; Styles Conference</small>`
+
 `</footer>`
 
 Agora, podemos ver a página inicial a começar a ganhar vida.
@@ -306,9 +323,11 @@ Vincular a outros sites fora do atual exige um caminho absoluto, onde o valor do
 Aqui, clicar no texto "Sobre" abrirá a página about.html dentro do navegador. Ao clicar no texto "Google", por outro lado, abrirá http://google.com/ no navegador.
 
 `<!-- Relative Path -->`
+
 `<a href="about.html">About</a>`
 
 `<!-- Absolute Path -->`
+
 `<a href="http://www.google.com/">Google</a>`
 
 ### Ligação a um endereço de e-mail
@@ -348,9 +367,13 @@ Usando o link "Voltar ao topo" como um exemplo, podemos colocar um valor de atri
 O código para este link da mesma página seria o seguinte:
 
 `<body id="top">`
+
   `...`
+
   `<a href="#top">Back to top</a>`
+
   `...`
+
 `</body>`
 
 Os hiperlinks são incrivelmente úteis e revolucionaram a forma como usamos a Internet. Até agora, cobrimos como vincular a outras páginas ou sites, bem como criar links de e-mail e links para partes da mesma página. Antes de avançarmos, vamos criar alguns links.
@@ -364,7 +387,9 @@ Os hiperlinks são incrivelmente úteis e revolucionaram a forma como usamos a I
 Porque já estamos na página index.html, isso pode parecer um pouco estranho e, com razão, mas como o cabeçalho é replicado noutras páginas, o link para a página inicial fará sentido.
 
 <h1>
+
   <a href="index.html">Styles Conference</a>
+
 </h1>
 
 2. Para navegar em todas as diferentes páginas, vamos adicionar um menu de navegação, usando o elemento `<nav>`, no nosso elemento `<header>`. Estaremos a criar páginas de speakers, agendamento, local e registro para entrar com nossa página inicial, então devemos criar links para todos.
@@ -374,11 +399,17 @@ Porque já estamos na página index.html, isso pode parecer um pouco estranho e,
   `...`
 
   `<nav>`
+
     `<a href="index.html">Home</a>`
+
     `<a href="speakers.html">Speakers</a>`
+
     `<a href="schedule.html">Schedule</a>`
+
     `<a href="venue.html">Venue</a>`
+
     `<a href="register.html">Register</a>`
+
   `</nav>`
 
 `</header>`
@@ -390,11 +421,17 @@ Porque já estamos na página index.html, isso pode parecer um pouco estranho e,
   `...`
 
   `<nav>`
+
     `<a href="index.html">Home</a>`
+
     `<a href="speakers.html">Speakers</a>`
+
     `<a href="schedule.html">Schedule</a>`
+
     `<a href="venue.html">Venue</a>`
+
     `<a href="register.html">Register</a>`
+
   `</nav>`
 
 `</footer>`
@@ -417,11 +454,17 @@ Queremos garantir que façamos isso para cada secção conforme.
 `<section>`
 
   `<section>`
+
     `<a href="speakers.html">`
+
       `<h5>Speakers</h5>`
+
       `<h3>World-Class Speakers</h3>`
+
     `</a>`
+
     `<p>Joining us from all around the world are over twenty fantastic speakers, here to share their stories.</p>`
+
   `</section>`
 
   `...`

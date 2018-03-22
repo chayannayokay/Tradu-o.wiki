@@ -25,7 +25,9 @@ A única propriedade que precisamos para definir a cor do texto é a propriedade
 
 Vamos dar uma olhada no CSS necessário para alterar a cor de todo o texto dentro do elemento `<html>` numa página:
 
-XXXIMAGEM
+`html {`
+  `color: #555;`
+`}`
 
 ## Alterar as propriedades da fonte
 

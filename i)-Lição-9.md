@@ -12,7 +12,8 @@ Para adicionar imagens a uma página, usamos o elemento `<img>` inline. O elemen
 
 Em conjunto com o atributo src, o atributo alt (texto alternativo), que descreve o conteúdo de uma imagem, deve ser aplicado. O valor do atributo alt é apanhado pelos motores de busca e tecnologias assistivas para ajudar a transmitir a finalidade de uma imagem. O texto alt será exibido no lugar da imagem se, por algum motivo, a imagem não estiver disponível.
 
-XXXIMAGEM
+`<img src="dog.jpg" alt="A black, brown, and white dog wearing a kerchief">`
+
 
 ### Adicionar imagem Demo
 
@@ -30,7 +31,13 @@ Além disso, as imagens podem ser dimensionadas usando as propriedades de largur
 
 Especificar uma largura ou altura fará com que a outra dimensão se ajuste automaticamente para manter a relação de aspecto da imagem. Como um exemplo, se queremos que uma imagem seja de 200 pixels de altura, mas é menos especificamente preocupada com a amplitude, podemos ajustar a altura para 200 pixels e a largura da imagem será ajustada de acordo. Definir uma largura e altura também funcionará, no entanto, fazê-lo pode quebrar a relação de aspecto de uma imagem, fazendo com que ela pareça distorcida.
 
-XXXIMAGEM
+`img {`
+
+  `height: 200px;`
+
+  `width: 200px;`
+
+`}`
 
 ### Dimensão das imagens Demo
 
@@ -46,7 +53,8 @@ Podemos usar várias abordagens diferentes para posicionar imagens numa página 
 
 O elemento `<img>` é, por padrão, um elemento de nível in-line. Adicionar uma imagem sem estilos a uma página colocará essa imagem na mesma linha que o conteúdo que a rodeia. Além disso, a altura da linha em que uma imagem aparece será alterada para coincidir com a altura da imagem, o que pode criar grandes lacunas verticais dentro dessa linha.
 
-XXXIMAGEM
+`<p>Gatsby is a black, brown, and white hound mix puppy who loves howling at fire trucks and collecting belly rubs. <img src="dog.jpg" alt="A black, brown, and white dog wearing a kerchief"> Although he spends most of his time sleeping he is also quick to chase any birds who enter his vision.</p>`
+
 
 ### Imagens de Posicionamento Inline Demo
 
@@ -58,7 +66,12 @@ Deixar imagens intactas no seu posicionamento padrão não é muito comum. Na ma
 
 Adicionar a propriedade de exibição a uma imagem e definir o seu valor para bloquear força a imagem a ser um elemento de nível do bloco. Isso faz com que a imagem apareça na sua própria linha, permitindo que o conteúdo circundante seja posicionado acima e abaixo da imagem.
 
-XXXIMAGEM
+`img {`
+
+  `display: block;`
+
+`}`
+
 
 ### Bloquear posicionamento de imagens Demo
 
@@ -72,7 +85,20 @@ Lembrando de volta à Lição 5, "Posicionando Conteúdo", lembramos que a propr
 
 Flutuar uma imagem é um começo, no entanto, todos os outros conteúdos serão alinhados diretamente contra ele. Para fornecer espaço em torno de uma imagem, usaremos a propriedade de margem. Além disso, podemos usar as propriedades de preenchimento, borda e fundo para criar um quadro para a imagem, se desejar.
 
-XXXIMAGEM
+`img {`
+
+  `background: #eaeaed;`
+
+  `border: 1px solid #9799a7;`
+
+  `float: right;`
+
+  `margin: 8px 0 0 20px;`
+
+  `padding: 4px;`
+
+`}`
+
 
 ### Demonstração de imagens flutuantes
 
@@ -100,7 +126,22 @@ Então, dentro do nosso arquivo index.html, cada secção de teaser tem um eleme
 
 O HTML para o nosso primeiro provocador, para a página Speakers, ficará assim:
 
-XXXIMAGEM
+`<section class="teaser col-1-3">`
+
+  `<h5>Speakers</h5>`
+
+  `<a href="speakers.html">`
+
+    `<img src="assets/images/home/speakers.jpg" alt="Professional Speaker">`
+
+    `<h3>World-Class Speakers</h3>`
+
+  `</a>`
+
+  `<p>Joining us from all around the world are over twenty fantastic speakers, here to share their stories.</p>`
+
+`</section>`
+
 
 Continuemos com este padrão para ambos os teasers da página Schedule e Venue.
 
@@ -112,7 +153,18 @@ Por fim, rodemos os cantos das imagens levemente e apliquemos 22 pixels de marge
 
 Uma vez que adicionamos estes novos estilos aos nossos estilos de página inicial existentes (usando a classe teaser como seletor qualificado para os elementos `<img>`), nosso CSS será assim:
 
-XXXIMAGEM
+`.teaser img {`
+
+  `border-radius: 5px;`
+
+  `display: block;`
+
+  `margin-bottom: 22px;`
+
+  `max-width: 100%`
+
+`}`
+
 
 3. Em seguida, vamos adicionar imagens de todos os alto-falantes na página Alto-falantes. Começaremos por criar uma pasta "alto-falantes" dentro da nossa pasta "imagens" e colocando imagens de todos os alto-falantes lá.
 
@@ -122,7 +174,24 @@ O valor de atributo src de cada imagem corresponderá à pasta "alto-falantes" q
 
 O elemento `<de lado>`, como palestrante, ficará assim:
 
-XXXIMAGEM
+`<aside class="col-1-3">`
+
+  `<div class="speaker-info">`
+
+    `<img src="assets/images/speakers/shay-howe.jpg" alt="Shay Howe">`
+    
+    `<ul>`
+
+      `<li><a href="https://twitter.com/shayhowe">@shayhowe</a></li>`
+
+      `<li><a href="http://learn.shayhowe.com/">learn.shayhowe.com</a></li>`
+
+    `</ul>`
+
+  `</div>`
+
+`</aside>`
+
 
 Este mesmo padrão para adicionar uma imagem deve ser aplicado a todos os outros alto-falantes.
 
@@ -134,7 +203,18 @@ Com a altura e o alinhamento vertical no lugar, apliquemos margens verticais às
 
 Quando adicionamos esses novos estilos aos nossos estilos de página de alto-falantes existentes (usando a classe de informações de alto-falante como seletor qualificado para os elementos `<img>`), nosso CSS será assim:
 
-XXXIMAGEM
+`.speaker-info img {`
+
+  `border-radius: 50%;`
+
+  `height: 130px;`
+
+  `margin: -66px 0 22px 0;`
+
+  `vertical-align: top;`
+
+`}`
+
 
 5. Uma vez que estamos usando uma margem negativa agressiva no elemento `<img>` dentro do elemento `<div>` com um valor de atributo de classe da informação do alto-falante, precisamos remover o preenchimento na parte superior desse elemento `<div>`.
 
@@ -142,9 +222,22 @@ Anteriormente, estávamos a usar a propriedade padding com um valor de 22px, col
 
 O novo conjunto de regras de classe de alto-falante parece:
 
-XXXIMAGEM
+`.speaker-info {`
 
-Agora, nossas páginas de casa e orador estão muito bem afiadas.
+  `border: 1px solid #dfe2e5;`
+
+  `border-radius: 5px;`
+
+  `margin-top: 88px;`
+
+  `padding-bottom: 22px;`
+
+  `text-align: center;`
+
+`}`
+
+
+Agora, as nossas páginas de casa e orador estão muito bem afiadas.
 
 XXXIMAGEM
 
@@ -154,7 +247,7 @@ XXXIMAGEM
 
 O HTML5 fornece uma maneira rápida e fácil de adicionar arquivos de áudio a um site por meio do elemento `<audio>`. Tal como acontece com o elemento `<img>`, o elemento `<audio>` aceita um URL de origem especificado pelo atributo src. Ao contrário do elemento `<img>`, porém, o elemento `<audio>` requer tags de abertura e de fechO, que discutiremos em breve.
 
-XXXIMAGEM
+`<audio src="jazz.ogg"></audio>`
 
 ### Atributos de áudio
 
@@ -164,15 +257,17 @@ Os atributos de reprodução automática, controles e loop são atributos boolea
 
 Por padrão, o elemento `<audio>` não é exibido numa página. Se o atributo booleano de reprodução automática estiver presente no elemento `<audio>`, nada aparecerá na página, mas o arquivo de áudio será executado automaticamente após o carregamento.
 
-XXXIMAGEM
+`<audio src="jazz.ogg" autoplay></audio>`
+
 
 Para exibir o elemento `<audio>` numa página, o atributo booleano dos controles é necessário. Quando é aplicado ao elemento `<audio>`, o atributo booleano dos controles exibirá os controles de áudio padrão de um browser, incluindo controles de reprodução e pausa, busca e volume.
 
-XXXIMAGEM
+`<audio src="jazz.ogg" controls></audio>`
+
 
 ### Atributos de áudio Demo
 
-XXXIMAGEM
+XXXVIDEO
 
 Quando presente no elemento `<audio>`, o atributo booleano do loop fará com que um arquivo de áudio seja repetido continuamente, do início ao fim.
 
@@ -190,7 +285,18 @@ Usando um elemento `<source>` e um atributo src para cada formato de arquivo, po
 
 Como foi introduzido no HTML5, alguns browsers podem não suportar o elemento `<audio>`. Nesse caso, podemos fornecer um link para baixar o arquivo de áudio após qualquer elemento `<fonte>` no elemento `<audio>`.
 
-XXXIMAGEM
+`<audio controls>`
+
+  `<source src="jazz.ogg" type="audio/ogg">`
+
+  `<source src="jazz.mp3" type="audio/mpeg">`
+
+  `<source src="jazz.wav" type="audio/wav">`
+
+  `Please <a href="jazz.mp3" download>download</a> the audio file.`
+
+`</audio>`
+
 
 Para rever o código anterior, o elemento `<audio>` inclui o atributo booleano dos controles para garantir que o player de áudio seja exibido nos browsers que suportam o elemento. O elemento `<audio>` não inclui um atributo src e, em vez disso, envolve três elementos diferentes `<fonte>`. Cada elemento `<source>` inclui um atributo src que faz referência a um formato de arquivo de áudio diferente e um atributo de tipo para identificar o formato do arquivo de áudio. Como último recurso, se um browser não reconhecer nenhum dos formatos de arquivos de áudio, será exibido o link de âncora para fazer download do elemento.
 
@@ -204,7 +310,8 @@ Com o elemento `<audio>`, se o atributo booleano dos controles não for especifi
 
 Como os vídeos ocupam espaço na página, não faz mal especificar as suas dimensões, o que é mais comum é feito com propriedades de largura e altura em CSS. Isso ajuda a garantir que o vídeo não seja muito grande e permaneça dentro do layout implícito de uma página. Além disso, especificar um tamanho, como as imagens, ajuda o browser a renderizar vídeos mais rapidamente e permite colocar o espaço apropriado para que o vídeo seja exibido.
 
-XXXIMAGEM
+`<video src="earth.ogv" controls></video>`
+
 
 ### Adicionar Vídeo Demo
 
@@ -222,7 +329,8 @@ Além disso, se um jogador personalizado usa o elemento `<img>` como controlo, o
 
 Um atributo adicional disponível para o elemento `<video>` é o atributo do poster. O atributo poster permite-nos especificar uma imagem, sob a forma de uma URL, para ser exibida antes de um vídeo ser reproduzido. O exemplo abaixo usa uma captura de tela do vídeo como o poster para o vídeo da Terra.
 
-XXXIMAGEM
+`<video src="earth.ogv" controls poster="earth-video-screenshot.jpg"></video>`
+
 
 ### Atributo de cartaz Demo
 
@@ -234,7 +342,16 @@ XXXVIDEO
 
 Tal como acontece com o elemento `<audio>`, os recuos de vídeo também são necessários. O mesmo formato de marcação, com vários elementos `<fonte>` para cada tipo de arquivo e um recuo de texto simples, também se aplica no elemento `<video>`.
 
-XXXIMAGEM
+`<video controls>`
+
+  `<source src="earth.ogv" type="video/ogg">`
+
+  `<source src="earth.mp4" type="video/mp4">`
+
+  `Please <a href="earth.mp4" download>download</a> the video.`
+
+`</video>`
+
 
 Uma opção de retorno adicional que poderia ser usada no lugar de um recuo de texto simples é usar um vídeo embutido do YouTube ou Vimeo. Esses sites de hospedagem de vídeo permitem-nos fazer o upload dos nossos vídeos, fornecendo um player de vídeo padrão e permite-nos inserir os vídeos numa página usando um quadro em linha.
 
@@ -250,7 +367,8 @@ Outra maneira de adicionar conteúdo a uma página é incorporar outra página H
 
 Muitas páginas usam o elemento `<iframe>` para incorporar mídia numa página de um site externo, como Google Maps, YouTube e outros.
 
-XXXIMAGEM
+`<iframe src="https://www.google.com/maps/embed?..."></iframe>`
+
 
 ### Adicionar demonstração de quadros em linha
 
@@ -272,13 +390,41 @@ Diretamente dentro deste elemento `<section>` vamos adicionar um elemento `<div>
 
 Até agora, a seção principal do nosso arquivo venue.html parece-se com isto:
 
-XXXIMAGEM
+`<section class="row">`
+
+  `<div class="grid">`
+
+    `...`
+
+  `</div>`
+
+`</section>`
+
 
 2. Dentro do elemento `<div>` com o valor do atributo de classe da grade, teremos duas novas secções, uma para o local da conferência e outra para o hotel da conferência. Vamos adicionar dois novos elementos `<section>` e dar a cada um desses elementos `<section>` uma classe única que corresponde ao seu conteúdo. Usaremos essas classes para adicionar margens na parte inferior de cada seção.
 
 Nosso HTML agora deveria ficar assim:
 
-XXXIMAGEM
+`<section class="row">`
+
+  `<div class="grid">`
+
+    `<section class="venue-theatre">`
+
+      `...`
+
+    `</section>`
+
+    `<section class="venue-hotel">`
+
+      `...`
+
+    `</section>`
+
+  `</div>`
+
+`</section>`
+
 
 3. Agora que temos algumas classes para trabalhar, vamos criar uma nova secção dentro do nosso arquivo main.css para os estilos de página do local. Vamos adicionar uma margem de 66 pixels à parte inferior do elemento `<section>` com o valor do atributo da classe do local-teatro para inserir algum espaço entre ele e o elemento `<section>` abaixo dele.
 
@@ -286,7 +432,28 @@ Então, adicionaremos uma margem de 22 pixels na parte inferior do elemento `<se
 
 A nova secção do local no arquivo main.css parece-se com o seguinte:
 
-XXXIMAGEM
+`/*`
+
+  `========================================`
+
+  `Venue`
+
+  `========================================`
+
+`*/`
+
+`.venue-theatre {`
+
+  `margin-bottom: 66px;`
+
+`}`
+
+`.venue-hotel {`
+
+  `margin-bottom: 22px;`
+
+`}`
+
 
 O elemento `<section>` com o valor de atributo de classe do hotel-venue tem uma margem inferior menor do que o elemento `<section>` com o valor de atributo de classe do local-teatro porque fica ao lado do preenchimento a partir do fundo do elemento `<section>` com o atributo de classe da linha. Adicionar essa margem e preenchimento juntos dá nos o mesmo valor que a margem inferior no elemento `<section>` com o valor do atributo de classe do local-teatro.
 
@@ -296,7 +463,30 @@ Tendo em mente que as classes de coluna criam os elementos `<div>` e `<iframe>` 
 
 No total, nosso HTML para as colunas parece assim:
 
-XXXIMAGEM
+`<section class="row">`
+
+  `<div class="grid">`
+
+    `<section class="venue-theatre">`
+    
+      `<div class="col-1-3"></div><!--`
+
+      `--><iframe class="col-2-3"></iframe>`
+    
+    `</section>`
+    
+    `<section class="venue-hotel">`
+
+      `<div class="col-1-3"></div><!--`
+
+      `--><iframe class="col-2-3"></iframe>`
+    
+    `</section>`
+
+  `</div>`
+
+`</section>`
+
 
 5. Dentro de cada um dos elementos `<div>` com um valor de atributo de classe de col-1-3, vamos adicionar o nome do local dentro de um elemento `<h2>`, seguido de dois elementos `<p>`. No primeiro elemento `<p>` vamos incluir o endereço do local, e no segundo elemento `<p>` vamos incluir o site do local (dentro de um link de âncora) e o número de telefone.
 
@@ -304,7 +494,22 @@ Dentro de cada um dos parágrafos, vamos usar o elemento de quebra de linha, `<b
 
 Para o elemento `<section>` com o valor do atributo de classe do local-teatro, o HTML parece assim:
 
-XXXIMAGEM
+`<section class="venue-theatre">`
+
+  `<div class="col-1-3">`
+
+    `<h2>Chicago Theatre</h2>`
+
+    `<p>175 N State St <br> Chicago, IL 60601</p>`
+
+    `<p><a href="http://www.thechicagotheatre.com/">thechicagotheatre.com</a> <br> (312) 462-6300</p>`
+
+  `</div><!--`
+
+  `--><iframe class="col-2-3"></iframe>`
+
+`</section>`
+
 
 O mesmo padrão mostrado aqui para o teatro também deve ser aplicado ao hotel (usando, é claro, o endereço adequado, o site e o número de telefone).
 
@@ -316,19 +521,52 @@ Ao copiar o elemento `<iframe>` do Google Maps, precisamos garantir que preserve
 
 Olhando diretamente para o elemento `<section>` com o valor do atributo de classe do local-teatro novamente, o HTML parece assim:
 
-XXXIMAGEM
+`<section class="venue-theatre">`
+
+  `<div class="col-1-3">`
+
+    `<h2>Chicago Theatre</h2>`
+
+    `<p>175 N State St <br> Chicago, IL 60601</p>`
+
+    `<p><a href="http://www.thechicagotheatre.com/">thechicagotheatre.com</a> <br> (312) 462-6300</p>`
+
+  `</div><!--`
+
+  `--><iframe class="col-2-3" src="https://www.google.com/maps/embed?pb=!1m5!3m3!1m2!1s0x880e2ca55810a493%3A0x4700ddf60fcbfad6!2schicago+theatre!5e0!3m2!1sen!2sus!4v1388701393606"></iframe>`
+
+`</section>`
 
 7. Por fim, queremos garantir que ambos os elementos `<iframe>` que fazem referência ao Google Maps compartilhem a mesma altura. Para fazer isso, criaremos uma nova classe, local-mapa, e aplicamos a cada um dos elementos `<iframe>` ao lado do valor de atributo de classe col-2-3 existente.
 
 O HTML para o elemento` <section>` com o valor do atributo de classe do local-teatro agora se parece com isto:
 
-XXXIMAGEM
+`<section class="venue-theatre">`
+
+  `<div class="col-1-3">`
+
+    `<h2>Chicago Theatre</h2>`
+
+    `<p>175 N State St <br> Chicago, IL 60601</p>`
+
+    `<p><a href="http://www.thechicagotheatre.com/">thechicagotheatre.com</a> <br> (312) 462-6300</p>`
+
+  `</div><!--`
+
+  `--><iframe class="venue-map col-2-3" src="https://www.google.com/maps/embed?pb=!1m5!3m3!1m2!1s0x880e2ca55810a493%3A0x4700ddf60fcbfad6!2schicago+theatre!5e0!3m2!1sen!2sus!4v1388701393606"></iframe>`
+
+`</section>`
 
 Uma vez que a classe do mapa do local é aplicada a cada elemento `<iframe>`, vamos criar a regra da classe de mapa do local dentro do nosso arquivo main.css. Inclui a propriedade altura com um valor de 264 pixels.
 
 O conjunto de regras da classe de mapa do local parece assim:
 
-XXXIMAGEM
+`.venue-map {`
+
+  `height: 264px;`
+
+`}`
+
 
 Agora temos uma página do local, completa com mapas para os diferentes locais da nossa conferência.
 
@@ -348,7 +586,12 @@ Com HTML5 também veio a introdução dos elementos `<figure>` e `<figcaption>`.
 
 O elemento de nível do bloco `<figura>` é usado para identificar e enrolar conteúdo autónomo, muitas vezes na forma de mídia. Pode envolver imagens, clipes de áudio, vídeos, blocos de código, diagramas, ilustrações ou outros mídias autónomas. Mais de um item de conteúdo autónomo, como imagens múltiplas ou vídeos, pode estar contido no elemento `<figura>` de cada vez. Se o elemento `<figura>` for movido da parte principal de uma página para outra localização (por exemplo, na parte inferior da página), não deve interromper o conteúdo ou a legibilidade da página.
 
-XXXIMAGEM
+`<figure>`
+
+  `<img src="dog.jpg" alt="A black, brown, and white dog wearing a kerchief">`
+
+`</figure>`
+
 
 ### Figura Demo
 
@@ -360,7 +603,14 @@ Para adicionar uma legenda ao elemento `<figura>`, o elemento `<figcaption>` é 
 
 Além disso, o elemento `<figcaption>` pode substituir o atributo alt do <img> se o conteúdo do elemento `<figcaption>` fornecer uma descrição útil do conteúdo visual da imagem.
 
-XXXIMAGEM
+`<figure>`
+
+  `<img src="dog.jpg">`
+
+  `<figcaption>A beautiful black, brown, and white hound dog wearing kerchief.</figcaption>`
+
+`</figure>`
+
 
 ### Legenda da figura Demo
 

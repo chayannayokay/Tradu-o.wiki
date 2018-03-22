@@ -172,7 +172,7 @@ XXXIMAGEM
 
 ### Atributos de áudio Demo
 
-XXXSOM
+XXXIMAGEM
 
 Quando presente no elemento `<audio>`, o atributo booleano do loop fará com que um arquivo de áudio seja repetido continuamente, do início ao fim.
 

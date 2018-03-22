@@ -16,9 +16,17 @@ O HTML, por natureza, é um linguagem indulgente que permite que o código defic
 
 O código a seguir tem vários erros, incluindo o uso do valor do ID da introdução de ID várias vezes quando deve ser um valor exclusivo, fechando os elementos `<p>` e `<strong>` na ordem errada no primeiro parágrafo e não fechando o `<p>` elemento no segundo parágrafo.
 
-XXXIMAGEM
+Código Errado
 
-XXXIMAGEM
+`<p id="intro">New items on the menu today include <strong>caramel apple cider and breakfast crepes</p>.</strong>`
+
+`<p id="intro">The caramel apple cider is delicious.`
+
+Código Certo
+
+`<p class="intro">New items on the menu today include <strong>caramel apple cider and breakfast crepes</strong>.</p>`
+
+`<p class="intro">The caramel apple cider is delicious.</p>`
 
 ### Faça uso de elementos semânticos
 
@@ -26,9 +34,23 @@ A biblioteca de elementos em HTML é bastante grande, com mais de 100 elementos 
 
 Aqui o HTML não usa os elementos apropriados do título e do parágrafo, em vez disso ele usa elementos sem sentido para modelar e agrupar conteúdo.
 
-XXXIMAGEM
+Código Errado
 
-XXXIMAGEM
+`<span class="heading"><strong>Welcome Back</span></strong>`
+
+`<br><br>`
+
+`It has been a while. What have you been up to lately?`
+
+`<br><br>`
+
+
+Código Certo
+
+`<h1>Welcome Back</h1>`
+
+`<p>It has been a while. What have you been up to lately?</p>`
+
 
 ### Use a estrutura de documento apropriada
 
@@ -36,9 +58,39 @@ Como mencionado anteriormente, o HTML é um idioma tolerante, portanto, as pági
 
 Devemos sempre ter a certeza que usamos a estrutura adequada do documento, incluindo os elementos `<! DOCTYPE html> doctype `e `<html>`, `<head>` e `<body>`. Fazendo isso, as normas das nossas páginas são compatíveis e totalmente semânticas, e ajuda a garantir que elas serão renderizadas conforme desejamos.
 
-XXXIMAGEM
+Código Errado
 
-XXXIMAGEM
+`<html>`
+
+  `<h1>Hello World</h1>`
+
+  `<p>This is a web page.</p>`
+
+`</html>`
+
+
+Código Certo
+
+`<!DOCTYPE html>`
+
+`<html>`
+
+  `<head>`
+
+    `<title>Hello World</title>`
+
+  `</head>`
+
+  `<body>`
+
+    `<h1>Hello World</h1>`
+
+    `<p>This is a web page.</p>`
+
+  `</body>`
+
+`</html>`
+
 
 ### Mantenha a sintaxe organizada
 
@@ -52,9 +104,47 @@ XXXIMAGEM
 
 Observar estas regras ajudará a manter o nosso código limpo e legível. Olhando para os dois conjuntos de HTML aqui, o código bom é mais fácil de digerir e entender.
 
-XXXIMAGEM
+Código Errado
 
-XXXIMAGEM
+`<Aside>`
+
+`<h3>Chicago</h3>`
+
+`<H5 HIDDEN='HIDDEN'>City in Illinois</H5>`
+
+`<img src=chicago.jpg alt="Chicago, the third most populous city in the United States" />`
+
+`<ul>`
+
+`<li>234 square miles</li>`
+
+`<li>2.715 million residents</li>`
+
+`</ul>`
+
+`</ASIDE>`
+
+
+Código Certo
+
+`<aside>`
+
+  `<h3>Chicago</h3>`
+
+  `<h5 hidden>City in Illinois</h5>`
+
+  `<img src="chicago.jpg" alt="Chicago, the third most populous city in the United States">`
+
+  `<ul>`
+
+    `<li>234 square miles</li>`
+
+    `<li>2.715 million residents</li>`
+
+  `</ul>`
+
+`</aside>`
+
 
 ### Use ID prática e valores de classe
 
@@ -63,9 +153,15 @@ Criar ID e valores de classe podem ser uma das partes mais difíceis de escrever
 O HTML aqui pressupõe que a mensagem de alerta será vermelha. No entanto, se o estilo do alerta mudar para laranja, o nome da classe de vermelho deixará de ter sentido e provavelmente causará confusão.
 
 
-XXXIMAGEM
+Código Errado
 
-XXXIMAGEM
+`<p class="red">Error! Please try again.</p>`
+
+
+Código Certo
+
+`<p class="alert">Error! Please try again.</p>`
+
 
 ### Use o atributo de texto alternativo em imagens
 
@@ -75,9 +171,14 @@ O valor do atributo alt deve ser muito descritivo do que a imagem contém. Se a 
 
 Além disso, se uma imagem não tem um valor significativo, talvez seja parte da interface do utilizador, por exemplo deve ser incluída como uma imagem de fundo CSS, se possível, não como um elemento `<img>`.
 
-XXXIMAGEM
+Código Errado
 
-XXXIMAGEM
+`<img src="puppy.jpg">`
+
+
+Código Certo
+
+`<img src="puppy.jpg" alt="A beautiful, two-year-old hound mix puppy">`
 
 ### Conteúdo separado do estilo
 
@@ -85,9 +186,15 @@ Nunca use estilos inline dentro do HTML. Isso cria páginas que levam mais tempo
 
 Aqui, as alterações desejadas aos estilos dentro do código incorreto devem ser feitas no HTML. Consequentemente, esses estilos não podem ser reutilizados, e a consistência dos estilos provavelmente sofrerá.
 
-XXXIMAGEM
+Código Errado
 
-XXXIMAGEM
+`<p style="color: #393; font-size: 24px;">Thank you!</p>`
+
+
+Código Certo
+
+`<p class="alert-success">Thank you!</p>`
+
 
 ### Evite um Caso de "Divíssima"
 
@@ -95,9 +202,31 @@ Ao escrever HTML, é fácil deixar se levar e adicionar um elemento `<div>` aqui
 
 Precisamos de fazer o nosso melhor para manter o nosso código e reduzir a marcação, amarrando vários estilos para um único elemento sempre que possível. Além disso, devemos usar os elementos estruturais HTML5 quando adequados.
 
-XXXIMAGEM
+Código Errado
 
-XXXIMAGEM
+`<div class="container">`
+
+  `<div class="article">`
+
+    `<div class="headline">Headlines Across the World</div>`
+
+  `</div>`
+
+`</div>`
+
+
+Código Certo
+
+`<div class="container">`
+
+  `<article>`
+
+    `<h1>Headlines Across the World</h1>`
+
+  `</article>`
+
+`</div>`
+
 
 ### Continuamente Código de Refator
 
@@ -113,9 +242,28 @@ Os arquivos CSS podem tornar-se bastante extensos, abrangendo centenas de linhas
 
 Se desejarmos, também podemos usar comentários para criar uma tabela de conteúdo no topo do nosso arquivo. Ao fazer isso vai nos lembrar exatamente o que está contido no arquivo e onde os estilos estão localizados.
 
-XXXIMAGEM
+Código Errado
 
-XXXIMAGEM
+`header { ... }`
+
+`article { ... }`
+
+`.btn { ... }`
+
+
+Código Certo
+
+`/* Primary header */`
+
+`header { ... }`
+
+`/* Featured article */`
+
+`article { ... }`
+
+`/* Buttons */`
+
+`.btn { ... }`
 
 ### Escreva CSS usando várias linhas e espaços
 
@@ -125,9 +273,27 @@ Após um seletor e antes da primeira declaração, o suporte de curvatura de abe
 
 Ao fazê-lo, o código é fácil de ler, bem como editar. Quando todo o código é empilhado numa única linha sem espaços, é difícil encontrar e fazer alterações.
 
-XXXIMAGEM
+Código Errado
 
-XXXIMAGEM
+`a,.btn{background:#aaa;color:#f60;font-size:18px;padding:6px;}`
+          
+
+Código Certo
+
+`a,`
+
+`.btn {`
+
+  `background: #aaa;`
+
+  `color: #f60;`
+
+  `font-size: 18px;`
+
+  `padding: 6px;`
+
+`}`
+
 
 ### Comentários e espaços
 
@@ -137,9 +303,14 @@ Essas duas recomendações, organizando o código com comentários e usando múl
 
 Os nomes de classe (ou valores) devem ser modulares e devem pertencer ao conteúdo de um elemento, não a aparência, tanto quanto possível. Esses valores devem ser escritos de forma a assemelhar-se à sintaxe da linguagem CSS. Consequentemente, os nomes de classe devem ser todos em minúsculas e devem usar delimitadores de hífen.
 
-XXXIMAGEM
+Código Errado
 
-XXXIMAGEM
+`.Red_Box { ... }`
+
+Código Certo
+
+`.alert-message { ... }`
+
 
 ### Desenvolver Seletores Proficientes
 
@@ -151,9 +322,19 @@ Também em consonância com a minimização da especificidade dos nossos seletor
 
 Vamos usar seletores mais curtos e principalmente diretos. Anote-os apenas de dois a três níveis de profundidade e remova o máximo possível de seletores qualificados.
 
-XXXIMAGEM
+Código Errado
 
-XXXIMAGEM
+`#aside #featured ul.news li a { ... }`
+
+`#aside #featured ul.news li a em.special { ... }`
+
+
+Código Certo
+
+`.news a { ... }`
+
+`.news .special { ... }`
+
 
 ### Use Classes específicas quando necessário
 
@@ -161,9 +342,14 @@ Há momentos em que um seletor CSS é tão longo e específico que não faz mais
 
 Por exemplo, se um elemento `<em>` estiver junto dentro de um elemento `<h1>` dentro de um elemento `<aside>`, e tudo isso estiver junto dentro de um elemento `<section>`, o seletor pode parecer algo parecido com h1. Caso o elemento `<em>` seja removido do elemento `<h1>`, os estilos não serão mais aplicados. Um seletor melhor e mais flexível usaria uma classe, como o deslocamento de texto, para direcionar o elemento `<em>`.
 
-XXXIMAGEM
+Código Errado
 
-XXXIMAGEM
+`section aside h1 em { ... }`
+
+Código Certo
+
+`.text-offset { ... }`
+
 
 ### Use Propriedades e Valores da Estanquia
 
@@ -171,23 +357,96 @@ Uma característica do CSS é a capacidade de usar propriedades e valores abrevi
 
 Quando estamos a estabelecer somente um valor, as alternativas abreviadas não devem ser usadas. Se uma caixa só precisa de uma margem inferior, use a propriedade de margem inferior apenas. Isso garante que outros valores de margem não sejam substituídos, e podemos identificar facilmente de qual lado a margem está a ser aplicada sem muito esforço cognitivo.
 
-XXXIMAGEM
+Código Errado
+
+`img {`
+
+  `margin-top: 5px;`
+
+  `margin-right: 10px;`
+
+  `margin-bottom: 5px;`
+
+  `margin-left: 10px;`
+
+`}`
+
+`button {`
+
+  `padding: 0 0 0 20px;`
+
+`}`
+
+Código Certo
+
+`img {`
+
+  `margin: 5px 10px;`
+
+`}`
+
+`button {`
+
+  `padding-left: 20px;`
+
+`}`
+
 
 ### Usar valores de cor hexagonal da taquixaxia
 
 Quando disponível, use o tamanho de cor hexadecimal de taquigrafia de três caracteres e use sempre caracteres em minúsculas dentro de qualquer valor de cor hexadecimal. A ideia é permanecer consistente, evitar confusão e abraçar a sintaxe do idioma em que o código está sendo escrito.
 
-XXXIMAGEM
+Código Errado
 
-XXXIMAGEM
+`.module {`
+
+  `background: #DDDDDD;`
+
+  `color: #FF6600;`
+
+`}`
+
+
+Código Certo
+
+`.module {`
+
+  `background: #ddd;`
+
+  `color: #f60;`
+
+`}`
+
 
 ### Solte as unidades de valores zero
 
 Uma maneira de reduzir facilmente a quantidade de CSS que escrevemos é remover a unidade de qualquer valor zero. Não importa qual unidade de comprimento que esteja a ser usada - pixels, percentagens e por ai a diant, zero é sempre zero. Adicionar a unidade é desnecessário e não fornece nenhum valor adicional.
 
-XXXIMAGEM
+Código Errado
 
-XXXIMAGEM
+`div {`
+
+  `margin: 20px 0px;`
+
+  `letter-spacing: 0%;`
+
+  `padding: 0px 5px;`
+
+`}`
+
+
+Código Certo
+
+`div {`
+
+  `margin: 20px 0;`
+
+  `letter-spacing: 0;`
+
+  `padding: 0 5px;`
+
+`}`
+
 
 ### Agrupar e Alinhar Prefixos de Fornecedores
 
@@ -197,9 +456,43 @@ Dependendo de onde o prefixo do fornecedor é colocado, na propriedade ou no val
 
 Como sempre, o objetivo é tornar os estilos mais fáceis de ler e editar.
 
-XXXIMAGEM
+Código Errado
 
-XXXIMAGEM
+`div {`
+
+  `background: -webkit-linear-gradient(#a1d3b0, #f6f1d3);`
+
+  `background: -moz-linear-gradient(#a1d3b0, #f6f1d3);`
+
+  `background: linear-gradient(#a1d3b0, #f6f1d3);`
+
+  `-webkit-box-sizing: border-box;`
+
+  `-moz-box-sizing: border-box;`
+
+  `box-sizing: border-box;`
+
+`}`
+
+
+Código Certo
+
+`div {`
+
+`background: -webkit-linear-gradient(#a1d3b0, #f6f1d3);`
+
+`background:    -moz-linear-gradient(#a1d3b0, #f6f1d3);`
+
+`background:         linear-gradient(#a1d3b0, #f6f1d3);`
+
+`-webkit-box-sizing: border-box;`
+
+   `-moz-box-sizing: border-box;`
+
+        `box-sizing: border-box;`
+
+`}`
+
 
 ### Prefixos do fornecedor
 
@@ -213,9 +506,41 @@ O CSS é construído para permitir que os estilos sejam reutilizados, especifica
 
 Se uma seção de notícias for apresentada dentro de uma caixa que inclua uma borda, cor de fundo e outros estilos, a classe de notícias pode parecer uma boa opção. No entanto, esses mesmos estilos também podem ser aplicados a uma seção de eventos futuros. A classe de notícias não cabe neste caso. Uma classe de feat-box faria mais sentido e pode ser amplamente utilizada em todo o site.
 
-XXXIMAGEM
+Código Errado
 
-XXXIMAGEM
+`.news {`
+
+  `background: #eee;`
+
+  `border: 1px solid #ccc;`
+
+  `border-radius: 6px;`
+
+`}`
+
+`.events {`
+
+  `background: #eee;`
+
+  `border: 1px solid #ccc;`
+
+  `border-radius: 6px;`
+
+`}`
+
+
+Código Certo
+
+`.feat-box {`
+
+  `background: #eee;`
+
+  `border: 1px solid #ccc;`
+
+  `border-radius: 6px;`
+
+`}`
+
 
 ## Sumário
 

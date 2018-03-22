@@ -128,7 +128,11 @@ O elemento `<em>` é usado semanticamente para colocar uma ênfase stressada no 
 
 Aqui está o código HTML para itálico:
 
-XXXIMAGEM
+`<!-- Stressed emphasis -->`
+`<p>I <em>love</em> Chicago!</p>`
+
+`<!-- Alternative voice or tone -->`
+`<p>The name <i>Shay</i> means a gift.</p>`
 
 ### Texto Itálico com Emphasis Demo
 
@@ -151,7 +155,7 @@ XXXIMAGEM
 
 O elemento `<header>`, é usado para identificar o topo de uma página, artigo, secção ou outro segmento de uma página. Em geral, o elemento `<cabeçalho>` pode incluir cabeçalho, texto introdutório e até navegação.
 
-XXXIMAGEM
+`<header>...</header>`
 
 ### `<header>` vs. `<head>` vs. `<h1>` através `<h6>` elementos
 
@@ -167,9 +171,7 @@ O elemento `<nav>` identifica uma secção de principais links de navegação nu
 
 Mais comum, os links incluídos no elemento `<nav>` serão vinculados a outras páginas dentro do mesmo site ou a partes da mesma página da Web. Diversos links únicos não devem ser envolvidos dentro do elemento `<nav>`; eles devem usar o elemento âncora, `<a>`, e o elemento âncora sozinho.
 
-
-XXXIMAGEM
-
+`<nav>...</nav>`
 
 ### Artigo
 
@@ -177,8 +179,7 @@ O elemento `<artigo>` é usado para identificar uma secção de conteúdo indepe
 
 Ao decidir se deseja usar o elemento `<artigo>`, devemos determinar se o conteúdo dentro do elemento pode ser replicado noutro lugar sem confusão. Se o conteúdo do elemento `<artigo>` fosse removido do contexto da página e colocado, por exemplo, dentro de um email ou trabalho impresso, esse conteúdo ainda deveria ter sentido.
 
-
-XXXIMAGEM
+`<article>...</article>`
 
 ### Secção
 
@@ -186,8 +187,7 @@ O elemento `<section>` é usado para identificar um grupo temático de conteúdo
 
 O elemento `<section>` é comum usa-lo para dividir e fornecer hierarquia para uma página.
 
-
-XXXIMAGEM
+`<section>...</section>`
 
 ### Decidir entre `<artigo>`, `<secção>` ou `<div>` Elementos
 
@@ -205,7 +205,7 @@ O elemento `<de lado>` contém conteúdo, como barras laterais, inserções ou e
 
 Podemos instintivamente pensar no elemento `<lado>` como um elemento que aparece no lado esquerdo ou direito de uma página. No entanto, devemos lembrar que todos os elementos estruturais, incluindo o elemento `<de lado>`, são elementos de nível do bloco e, como tal, aparecerão numa nova linha, ocupando a largura total disponível da página ou do elemento que eles são juntos dentro, também conhecido como o elemento pai.
 
-XXXIMAGEM
+`<aside>...</aside>`
 
 Vamos discutir como mudar a posição de um elemento, talvez colocá-lo à direita ou a esquerda de um grupo de conteúdo, na Lição 5, "Posicionando Conteúdo".
 
@@ -213,8 +213,7 @@ Vamos discutir como mudar a posição de um elemento, talvez colocá-lo à direi
 
 O elemento `<footer>` identifica o fecho ou o fim de uma página, artigo, secção ou outro segmento de uma página. Geralmente o elemento `<footer>` é encontrado na parte inferior do seu elemento pai. O conteúdo dentro do elemento `<footer>` deve ser uma informação relativa e não deve divergir do documento ou secção em que está incluído.
 
-
-XXXIMAGEM
+`<footer>...</footer>`
 
 Com elementos estruturais e elementos baseados em texto sob nossos cintos, o nosso conhecimento em HTML está realmente a começar a crescer. Agora é um bom momento para rever o nosso site da Conferência Styles e ver se podemos fornecer uma estrutura um pouco melhor.
 
@@ -225,23 +224,40 @@ Atualmente, o nosso site da Conferência Styles não possui estrutura real e con
 
 1. Usando nosso arquivo index.html existente, vamos adicionar um elemento `<header>`. Nosso elemento `<header>` deve incluir o elemento `<h1>` existente; Vamos também adicionar um elemento `<h3>` como um slogan para suportar o elemento <h1>.
 
-XXX IMAGEM
+`<header>`
+  `<h1>Styles Conference</h1>`
+  `<h3>August 24&ndash;26th &mdash; Chicago, IL</h3>`
+`</header>`
 
 2. Após o nosso elemento `<header>`, vamos adicionar um novo grupo de conteúdo, usando o elemento `<section>`, que apresenta a conferência. Vamos começar esta secção com um novo elemento `<h2>` e terminá-lo com o parágrafo existente.
 
-XXXIMAGEM
+`<section>`
+  `<h2>Dedicated to the Craft of Building Websites</h2>`
+  `<p>Every year the brightest web designers and front-end developers descend on Chicago to discuss the latest technologies. Join us this August!</p>`
 
 3. Após a introdução à conferência, vamos adicionar outro grupo de conteúdo que usaremos nalgumas das páginas que iremos adicionar, especificamente as páginas de speakers, agendamento e local. Cada uma das páginas que estamos a usar também deve residir dentro da sua própria secção e incluir texto de suporte.
 
 Vamos agrupar todos os teasers dentro de um elemento `<section>`, e cada provocador individual também será envolvido dentro de um elemento `<section>`. Ao todo, teremos três elementos `<secção>` dentro de outro elemento `<secção>`.
 
-XXXIMAGEM
+`<section>`
+
+  `<section>`
+    `<h5>Speakers</h5>`
+    `<h3>World-Class Speakers</h3>`
+    `<p>Joining us from all around the world are over twenty fantastic speakers, here to share their stories.</p>`
+  `</section>`
+
+  `...`
+
+`</section>`
 
 4 .Por fim, vamos adicionar os direitos de autor dentro do elemento `<footer>` no final da nossa página. Para isso, vamos usar o elemento `<small>`, que semanticamente representa comentários laterais e impressões pequenas, perfeitas para os direitos de autor.
 
 Geralmente, o conteúdo dentro do elemento `<small>` será renderizado como, bem, pequeno, mas o reset CSS impedirá que isso aconteça.
 
-XXXIMAGEM
+`<footer>`
+  `<small>&copy; Styles Conference</small>`
+`</footer>`
 
 Agora, podemos ver a página inicial a começar a ganhar vida.
 
@@ -267,8 +283,7 @@ Junto com o texto, um dos principais componentes da Internet é o hiperlink, que
 
 Por exemplo, clicar no texto "Shay", que está envolvido dentro do elemento âncora com o valor do atributo href de http://shayhowe.com, levará os utilizadores ao site.
 
-XXXIMAGEM
-
+`<a href="http://shayhowe.com">Shay</a>`
 
 ### Criar Hyperlinks Demo
 
@@ -290,8 +305,11 @@ Vincular a outros sites fora do atual exige um caminho absoluto, onde o valor do
 
 Aqui, clicar no texto "Sobre" abrirá a página about.html dentro do navegador. Ao clicar no texto "Google", por outro lado, abrirá http://google.com/ no navegador.
 
+`<!-- Relative Path -->`
+`<a href="about.html">About</a>`
 
-XXXIMAGEM
+`<!-- Absolute Path -->`
+`<a href="http://www.google.com/">Google</a>`
 
 ### Ligação a um endereço de e-mail
 
@@ -307,7 +325,7 @@ No total, um link para shay@awesome.com com o assunto "Reaching Out" e o texto d
 
 Aqui está a queda total:
 
-XXXIMAGEM
+`<a href="mailto:shay@awesome.com?subject=Reaching%20Out&body=How%20are%20you">Email Me</a>`
 
 ### Abrir links numa nova janela
 
@@ -315,9 +333,9 @@ Um recurso disponível com hiperlinks é a capacidade de determinar onde um link
 
 Para desencadear a ação de abrir um link numa nova janela, use o atributo de destino com um valor de _blank. O atributo de destino determina exatamente onde o link será exibido e o valor _blank especifica uma nova janela.
 
-Para abrir http://shayhowe.com/ numa nova janela, o código ficaria assim:
+Para abrir `http://shayhowe.com/` numa nova janela, o código ficaria assim:
 
-XXXIMAGEM
+`<a href="http://shayhowe.com/" target="_blank">Shay Howe</a>`
 
 ### Ligação para partes da mesma página
 
@@ -329,7 +347,11 @@ Usando o link "Voltar ao topo" como um exemplo, podemos colocar um valor de atri
 
 O código para este link da mesma página seria o seguinte:
 
-XXXIMAGEM
+`<body id="top">`
+  `...`
+  `<a href="#top">Back to top</a>`
+  `...`
+`</body>`
 
 Os hiperlinks são incrivelmente úteis e revolucionaram a forma como usamos a Internet. Até agora, cobrimos como vincular a outras páginas ou sites, bem como criar links de e-mail e links para partes da mesma página. Antes de avançarmos, vamos criar alguns links.
 
@@ -341,26 +363,70 @@ Os hiperlinks são incrivelmente úteis e revolucionaram a forma como usamos a I
 
 Porque já estamos na página index.html, isso pode parecer um pouco estranho e, com razão, mas como o cabeçalho é replicado noutras páginas, o link para a página inicial fará sentido.
 
-XXXIMAGEM
+<h1>
+  <a href="index.html">Styles Conference</a>
+</h1>
 
 2. Para navegar em todas as diferentes páginas, vamos adicionar um menu de navegação, usando o elemento `<nav>`, no nosso elemento `<header>`. Estaremos a criar páginas de speakers, agendamento, local e registro para entrar com nossa página inicial, então devemos criar links para todos.
 
-XXXIMAGEM
+`<header>`
+
+  `...`
+
+  `<nav>`
+    `<a href="index.html">Home</a>`
+    `<a href="speakers.html">Speakers</a>`
+    `<a href="schedule.html">Schedule</a>`
+    `<a href="venue.html">Venue</a>`
+    `<a href="register.html">Register</a>`
+  `</nav>`
+
+`</header>`
 
 3. Vamos também adicionar o mesmo menu de navegação do nosso elemento `<header>` para nosso elemento `<footer>` por conveniência.
 
-XXXIMAGEM
+`<footer>`
+
+  `...`
+
+  `<nav>`
+    `<a href="index.html">Home</a>`
+    `<a href="speakers.html">Speakers</a>`
+    `<a href="schedule.html">Schedule</a>`
+    `<a href="venue.html">Venue</a>`
+    `<a href="register.html">Register</a>`
+  `</nav>`
+
+`</footer>`
 
 
 4. Dentro do elemento `<section>` que apresenta a nossa conferência, logo abaixo do nosso cabeçalho, também devemos incluir um link para registar a conferência. Colocar um link abaixo do parágrafo funcionará perfeitamente.
 
-XXXIMAGEM
+`<section>`
+
+  `...`
+
+  `<a href="register.html">Register Now</a>`
+
+`</section>`
 
 5. Não podemos esquecer de adicionar links para todas as secções que provocam as outras páginas. Dentro de cada secção, vamos embrulhar ambos os elementos `<h3>` e `<h5>` dentro de um elemento âncora vinculando-se à página apropriada.
 
 Queremos garantir que façamos isso para cada secção conforme.
 
-XXXIMAGEM
+`<section>`
+
+  `<section>`
+    `<a href="speakers.html">`
+      `<h5>Speakers</h5>`
+      `<h3>World-Class Speakers</h3>`
+    `</a>`
+    `<p>Joining us from all around the world are over twenty fantastic speakers, here to share their stories.</p>`
+  `</section>`
+
+  `...`
+
+`</section>`
 
 6. Agora precisamos de criar algumas páginas novas. Vamos criar os arquivos speakers.html, schedule.html, venue.html e register.html. Esses arquivos devem estar dentro da mesma pasta que o arquivo index.html, porque os estamos a manter dentro da mesma pasta, todos os links devem funcionar como esperado.
 
@@ -389,15 +455,3 @@ Mais uma vez, nesta lição cobrimos o seguinte:
 * Como usar hiperlinks para navegar entre páginas da web ou sites
 
 Espero que esteja a começar a sentir se muito bem em HTML. Ainda há um pouco para aprender, mas a base está no lugar. De seguida, vamos dar uma olhada mais profunda no CSS.
-
-## Recursos e Links
-
-XXXIMAGEM
-
-## Saiba mais HTML e CSS ou estude outros tópicos
-
-Aprender a codificar HTML e CSS e criar sites bem-sucedidos pode ser um desafio e, às vezes, ajuda e explicação adicionais podem percorrer um longo caminho. Felizmente, há muitas escolas on-line, campos de treinamento, oficinas e similares, que podem ajudar.
-
-Seleccione o tópico de interesse abaixo e será recomendado um curso que proporcionará a melhor oportunidade de aprendizagem para você.
-
-XXXIMAGEM

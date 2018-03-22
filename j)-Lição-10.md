@@ -8,7 +8,12 @@ Precisamos de saber como criar formulários para adquirir a entrada do utilizado
 
 Para adicionar um formulário a uma página, usaremos o elemento `<form>`. O elemento `<form>` identifica onde os elementos de controlo da página apareceram. Além disso, o elemento `<form>` envolverá todos os elementos incluídos no formulário, bem como um elemento `<div>`.
 
-XXXIMAGEM
+`<form action="/login" method="post">`
+
+  `...`
+
+`</form>`
+
 
 Um grupo de atributos diferentes podem ser aplicados ao elemento `<form>`, sendo o mais comum ação e método. O atributo de ação contém o URL para o qual as informações incluídas no formulário serão enviadas para processamento pelo servidor. O atributo do método é o método HTTP que os browsers devem usar para enviar os dados do formulário. Ambos os atributos `<form>` pertencem ao envio e ao processamento de dados.
 
@@ -22,7 +27,8 @@ Um dos elementos principais usados para obter texto de utilizadores é o element
 
 Junto com a configuração de um atributo de tipo, é a melhor prática dar um elemento de `<input>` também um atributo de nome. O valor do atributo de nome é usado como o nome do controlo e é enviado juntamente com os dados de entrada para o servidor.
 
-XXXIMAGEM
+`<input type="text" name="username">`
+
 
 ### Campos de texto Demo
 
@@ -47,7 +53,18 @@ Esses valores foram adicionados para fornecer um significado semântico mais cla
 
 Os seguintes elementos `<input>` mostram alguns desses valores de atributo de tipo HTML5 em uso, as figuras a seguir mostram como é que esses valores únicos podem aparecer dentro do iOS. Observe como os diferentes valores fornecem controlos diferentes, o que facilita a coleta de informações dos utilizadores.
 
-XXXIMAGEM
+`<input type="date" name="birthday">`
+
+`<input type="time" name="game-time">`
+
+`<input type="email" name="email-address">`
+
+`<input type="url" name="website">`
+
+`<input type="number" name="cost">`
+
+`<input type="tel" name="phone-number">`
+
 
 XXXIMAGEM
 
@@ -65,7 +82,8 @@ XXXIMAGEM
 
 Outro elemento que é usado para capturar dados baseados em texto é o elemento `<textarea>`. O elemento `<textarea>` difere do elemento `<input>` em que ele pode aceitar passagens maiores de texto que abrangem várias linhas. O elemento `<textarea>` também possui tags de início e fim que podem envolver texto sem formatação. Como o elemento `<textarea>` aceita apenas um tipo de valor, o atributo de tipo não se aplica aqui, mas o atributo name ainda é usado.
 
-XXXIMAGEM
+`<textarea name="comment">Add your comment here</textarea>`
+
 
 ### Textarea Demo
 
@@ -87,7 +105,12 @@ Com entradas baseadas em texto, o valor de uma entrada é determinado pelo que u
 
 Além disso, para pré-selecionar um botão de opção para utilizadores, podemos usar o atributo booleano verificado.
 
-XXXIMAGEM
+`<input type="radio" name="day" value="Friday" checked> Friday`
+
+`<input type="radio" name="day" value="Saturday"> Saturday`
+
+`<input type="radio" name="day" value="Sunday"> Sunday`
+
 
 ### Botões do rádio Demo
 
@@ -97,7 +120,12 @@ XXXIMAGEM
 
 As caixas de verificação são muito semelhantes aos botões de rádio. Eles usam os mesmos atributos e padrões, com exceção da caixa de seleção como o seu valor de atributo de tipo. A diferença entre as duas é que as caixas de verificação permitem aos utilizadores selecionar vários valores e amarrá-los todos para um nome de controle, enquanto os botões de rádio limitam os usuários a um valor.
 
-XXXIMAGEM
+`<input type="checkbox" name="day" value="Friday" checked> Friday`
+
+`<input type="checkbox" name="day" value="Saturday"> Saturday`
+
+`<input type="checkbox" name="day" value="Sunday"> Sunday`
+
 
 ### Caixas de verificação Demo
 
@@ -115,7 +143,16 @@ Cada elemento `<option>` envolve o texto (que é visível para os utilizadores) 
 
 Tal como o atributo booleano verificado para botões de opção e caixas de verificação, os menus suspensos podem usar o atributo booleano selecionado para pré-selecionar uma opção para utilizadores.
 
-XXXIMAGEM
+`<select name="day">`
+
+  `<option value="Friday" selected>Friday</option>`
+
+  `<option value="Saturday">Saturday</option>`
+
+  `<option value="Sunday">Sunday</option>`
+
+`</select>`
+
 
 ### Listas suspensas Demo
 
@@ -127,7 +164,16 @@ O múltiplo de atributos booleanos, quando adicionado ao elemento `<select>` par
 
 O tamanho do elemento `<select>` pode ser controlado usando CSS e deve ser ajustado adequadamente para permitir múltiplas seleções. Pode valer a pena informar aos utilizadores que para escolher várias opções, eles precisaram de manter pressionada a tecla Shift enquanto fazem o clique para fazer suas seleções.
 
-XXXIMAGEM
+`<select name="day" multiple>`
+
+  `<option value="Friday" selected>Friday</option>`
+
+  `<option value="Saturday">Saturday</option>`
+
+  `<option value="Sunday">Sunday</option>`
+
+`</select>`
+
 
 ### Seleções múltiplas Demo
 
@@ -141,7 +187,8 @@ Depois de um utilziador inserir as informações solicitadas, os botões permite
 
 Os utilizadores clicam no botão enviar para processar dados depois de preencher um formulário. O botão enviar é criado usando o elemento `<input>` com um valor de atributo de tipo de envio. O atributo de valor é usado para especificar o texto que aparece no botão.
 
-XXXIMAGEM
+`<input type="submit" name="submit" value="Send">`
+
 
 ### Enviar entrada Demo
 
@@ -155,7 +202,12 @@ O elemento `<button>` executa da mesma maneira que o elemento `<input>` com o va
 
 Em vez de usar o atributo value para controlar o texto dentro do botão submit, o texto que aparece entre as tags de abertura e de fecho do elemento `<button>` aparecerá.
 
-XXXIMAGEM
+`<button name="submit">`
+
+  `<strong>Send Us</strong> a Message`
+
+`</button>`
+
 
 ### Botão de submeter Demo
 
@@ -171,13 +223,15 @@ As entradas ocultas fornecem uma maneira de passar dados para o servidor sem exi
 
 Para criar uma entrada oculta, você usa o valor oculto para o atributo de tipo. Além disso, inclua os valores de atributo de nome e valor apropriados.
 
-XXXIMAGEM
+`<input type="hidden" name="tracking-code" value="abc-123">`
+
 
 ### Entrada de arquivos
 
 Para permitir que os utilizadores adicionem um arquivo a um formulário, como anexar um arquivo a um e-mail, use o valor do arquivo para o atributo de tipo.
 
-XXXIMAGEM
+`<input type="file" name="file">`
+
 
 ### Entrada de arquivos Demo
 
@@ -197,7 +251,9 @@ Os rótulos fornecem legendas ou títulos para controlos de formulário, vincula
 
 As etiquetas podem incluir um atributo for. O valor do atributo for deve ser o mesmo que o valor do atributo id no controle de formulário ao qual o rótulo corresponde. A correspondência dos valores de atributo for e id atribui os dois elementos, permitindo aos utilizadores clicar no elemento `<label>` para trazer foco para o controlo de formulário apropriado.
 
-XXXIMAGEM
+`<label for="username">Username</label>`
+
+`<input type="text" name="username" id="username">`
 
 ### Rótulo Demo
 
@@ -205,7 +261,24 @@ XXXIMAGEM
 
 O elemento `<label>` pode conter os controlos de formulário, como botões de opção ou caixas de seleção. Isso permite a omissão dos atributos for e id.
 
-XXXIMAGEM
+`<label>`
+
+  `<input type="radio" name="day" value="Friday" checked> Friday`
+
+`</label>`
+
+`<label>`
+
+  `<input type="radio" name="day" value="Saturday"> Saturday`
+
+`</label>`
+
+`<label>`
+
+  `<input type="radio" name="day" value="Sunday"> Sunday`
+
+`</label>`
+
 
 ### Etiquetas com demonstração de entradas juntas
 
@@ -215,7 +288,26 @@ XXXIMAGEM
 
 Fieldsets agrupam os controlos de formulário e os rótulos em seções organizadas. Muito parecido com uma `<seção>` ou outro elemento estrutural, o `<fieldset>` é um elemento de nível do bloco que envolve elementos relacionados, especificamente dentro de um elemento `<form>`, para uma melhor organização. Fieldsets, por padrão, também incluem um contorno de borda, que pode ser modificado usando CSS.
 
-XXXIMAGEM
+`<fieldset>`
+
+  `<label>`
+
+    `Username`
+
+    `<input type="text" name="username">`
+
+  `</label>`
+
+  `<label>`
+
+    `Password`
+
+    `<input type="text" name="password">`
+
+  `</label>`
+
+`</fieldset>`
+
 
 ### Fieldset Demo
 
@@ -225,7 +317,28 @@ XXXIMAGEM
 
 Uma legenda fornece uma legenda ou título para o elemento `<fieldset>`. O elemento `<legend>` envolve texto descrevendo os controlos de formulário que se enquadram no fieldset. A marcação deve incluir o elemento `<legend>` diretamente após a marcação `<fieldset>` de abertura. Na página, a legenda aparecerá na parte superior esquerda da borda do conjunto de campos.
 
-XXXIMAGEM
+`<fieldset>`
+
+  `<legend>Login</legend>`
+
+  `<label>`
+
+    `Username`
+
+    `<input type="text" name="username">`
+
+  `</label>`
+
+  `<label>`
+
+    `Password`
+
+    `<input type="text" name="password">`
+
+  `</label>`
+
+`</fieldset>`
+
 
 ### Legenda Demo
 
@@ -241,7 +354,14 @@ O atributo booleano desativado desliga um elemento ou controlo para que ele não
 
 ￼A aplicação do atributo booleano desativado a um elemento `<fieldset>` desativará todos os controlos de formulário dentro do fieldset. Se o atributo type tiver um valor oculto, o atributo booleano oculto será ignorado.
 
-XXXIMAGEM
+`<label>`
+
+  `Username`
+
+  `<input type="text" name="username" disabled>`
+
+`</label>`
+
 
 ### Desativado Demo
 
@@ -251,7 +371,14 @@ XXXIMAGEM
 
 O atributo HTML5 do marcador de posição fornece uma dica dentro do controlo de formulário de um elemento `<input>` ou `<textarea>` que desaparece quando o controlo é clicado ou ganho de foco. Isso é usado para fornecer aos utilizadores informações adicionais sobre como a entrada do formulário deve ser preenchida, por exemplo, o formato do endereço de e-mail para usar.
 
-XXXIMAGEM
+`<label>`
+
+  `Email Address`
+
+  `<input type="email" name="email-address" placeholder="name@domain.com">`
+
+`</label>`
+
 
 ### Marcador de posição Demo
 
@@ -265,7 +392,14 @@ O atributo booleano HTML5 requerido impõe que um elemento ou controlo de formul
 
 A validação também ocorre especificamente para o tipo de controle. Por exemplo, um elemento `<input>` com um valor de atributo de tipo de email exigirá não só que exista um valor dentro do controlo, mas também que seja um endereço de e-mail válido.
 
-XXXIMAGEM
+`<label>`
+
+  `Email Address`
+
+  `<input type="email" name="email-address" required>`
+
+`</label>`
+
 
 ### Requeridos Demo
 
@@ -295,9 +429,166 @@ Outros atributos de controlo de forma incluem, mas não estão limitados ao segu
 
 O seguinte é um exemplo de um formulário de login completo que inclui vários elementos e atributos diferentes para ilustrar o que cobrimos até agora. Esses elementos são então denominados usando CSS.
 
-XXXIMAGEM
+HTML
 
-XXXIMAGEM
+`<form>`
+
+  `<fieldset class="account-info">`
+
+    `<label>`
+
+      `Username`
+
+      `<input type="text" name="username">`
+
+    `</label>`
+
+    `<label>`
+
+      `Password`
+
+      `<input type="password" name="password">`
+
+    `</label>`
+
+  `</fieldset>`
+
+  `<fieldset class="account-action">`
+
+    `<input class="btn" type="submit" name="submit" value="Login">`
+
+    `<label>`
+
+      `<input type="checkbox" name="remember"> Stay signed in`
+
+    `</label>`
+
+  `</fieldset>`
+
+`</form>`
+
+CSS
+
+`*,`
+
+`*:before,`
+
+`*:after {`
+
+   `box-sizing: border-box;`
+
+`}`
+
+`form {`
+
+  `border: 1px solid #c6c7cc;`
+
+  `border-radius: 5px;`
+
+  `font: 14px/1.4 "Helvetica Neue", Helvetica, Arial, sans-serif;`
+
+  `overflow: hidden;`
+
+  `width: 240px;`
+
+`}`
+
+`fieldset {`
+
+  `border: 0;`
+
+  `margin: 0;`
+
+  `padding: 0;`
+
+`}`
+
+`input {`
+
+  `border-radius: 5px;`
+
+  `font: 14px/1.4 "Helvetica Neue", Helvetica, Arial, sans-serif;`
+
+  `margin: 0;`
+
+`}`
+
+`.account-info {`
+
+  `padding: 20px 20px 0 20px;`
+
+`}`
+
+`.account-info label {`
+
+  `color: #395870;`
+
+  `display: block;`
+
+  `font-weight: bold;`
+
+  `margin-bottom: 20px;`
+
+`}`
+
+`.account-info input {`
+
+  `background: #fff;`
+
+  `border: 1px solid #c6c7cc;`
+
+   `box-shadow: inset 0 1px 1px rgba(0, 0, 0, .1);`
+
+  `color: #636466;`
+
+  `padding: 6px;`
+
+  `margin-top: 6px;`
+
+  `width: 100%;`
+
+`}`
+
+`.account-action {`
+
+  `background: #f0f0f2;`
+
+  `border-top: 1px solid #c6c7cc;`
+
+  `padding: 20px;`
+
+`}`
+
+`.account-action .btn {`
+
+  `background: linear-gradient(#49708f, #293f50);`
+
+  `border: 0;`
+
+  `color: #fff;`
+
+  `cursor: pointer;`
+
+  `font-weight: bold;`
+
+  `float: left;`
+
+  `padding: 8px 16px;`
+
+`}`
+
+`.account-action label {`
+
+  `color: #7c7c80;`
+
+  `font-size: 12px;`
+
+  `float: left;`
+
+  `margin: 10px 0 0 20px;`
+
+`}`
+
 
 ### Demonstração necessária Demo
 
@@ -311,7 +602,16 @@ Com uma compreensão de como criar formas no lugar, vamos criar uma página de r
 
 Nosso código logo abaixo da seção de entrada para a página Registo deve ser assim:
 
-XXXIMAGEM
+`<section class="row">`
+
+  `<div class="grid">`
+
+    `...`
+
+  `</div>`
+
+`</section>`
+
 
 Como uma atualização, o valor do atributo de classe da linha adiciona um fundo branco e fornece algum preenchimento vertical, enquanto o valor do atributo de classe da grade concentra o nosso conteúdo no meio da página e fornece algum preenchimento horizontal. 
 
@@ -321,31 +621,100 @@ Vamos adicionar estes dois elementos, e as suas correspondentes col-2-3 e col-1-
 
 No total, o código deve ser assim:
 
-XXXIMAGEM
+`<section class="row">`
+
+  `<div class="grid">`
+
+    `<section class="col-2-3">`
+
+      `...`
+
+    `</section><!--`
+
+    `--><form class="col-1-3">`
+
+      `...`
+
+    `</form>`
+
+
+  `</div>`
+
+`</section>`
+
 
 3. Agora, dentro da nossa coluna de dois terços, vamos adicionar alguns detalhes sobre o nosso evento e por que é uma boa ideia para aspirantes a designers e desenvolvedores de front-end participarem. Faremos isso usando um grupo de diferentes níveis de cabeçalho (juntamente com seus estilos pré-estabelecidos), um parágrafo e uma lista desordenada.
 
 No nosso elemento `<section>` com um valor de atributo de classe de col-2-3, o código deve ser assim:
 
-XXXIMAGEM
+`<section class="col-2-3">`
+
+  `<h2>Purchase a Conference Pass</h2>`
+
+  `<h5>9 per Pass</h5>`
+
+  `<p>Purchase your Styles Conference pass using the form to the right. Multiple passes may be purchased within the same order, so feel free to bring a friend or two along. Once your order is finished we&#8217;ll follow up and provide a receipt for your purchase. See you soon!</p>`
+
+  `<h4>Why Attend?</h4>`
+
+  `<ul>`
+
+  `<li>Over twenty world-class speakers</li>`
+
+    `<li>One full day of workshops and two full days of presentations</li>`
+
+    `<li>Hosted at The Chicago Theatre, a historical landmark</li>`
+
+    `<li>August in Chicago is simply amazing</li>`
+
+  `</ul>`
+
+`</section>`
 
 4. Atualmente, a nossa lista não ordenada não possui marcadores de item de lista. Todos os estilos padrão do browser foram desligados pela restauração do CSS, nós adicionamos todo o caminho de volta na Lição 1. Vamos criar alguns estilos personalizados especificamente para esta lista desordenada.
 
 Para fazer isso, vamos adicionar um valor de atributo de classe de porquê - atendemos à lista desordenada.
 
-XXXIMAGEM
+`<ul class="why-attend">`
+
+    `...`
+
+`</ul>`
+
 
 Com uma classe disponível para adicionar estilos, vamos criar uma nova seção para Registar estilos de página na parte inferior do nosso arquivo main.css. Dentro desta seção, vamos usar a classe para selecionar a lista não ordenada e adicionar uma lista de estilo de quadrado e algumas margens inferior e esquerda.
 
 A nova seção na parte inferior do nosso arquivo main.css deve ser assim:
 
-XXXIMAGEM
+`/*`
+
+  `========================================`
+
+  `Register`
+
+  `========================================`
+
+`*/`
+
+`.why-attend {`
+
+  `list-style: square;`
+
+  `margin: 0 0 22px 30px;`
+
+`}`
+
 
 5. A seção de detalhes da nossa página de registo está completa, então agora é hora de abordar o nosso formulário de registo. Vamos começar por adicionar os atributos de ação e método ao elemento `<form>`. Uma vez que não configuramos o nosso processamento de formulário, esses atributos simplesmente serviram como espaços reservados e precisaram de ser revisados.
 
 O código para o nosso elemento `<form>` deve ser assim:
 
-XXXIMAGEM
+`<form class="col-1-3" action="#" method="post">`
+
+  `...`
+
+`</form>`
+
 
 6. Em seguida, dentro do elemento `<form>`, adicionaremos um elemento `<fieldset>`. Dentro do elemento `<fieldset>`, adicionaremos uma série de elementos `<label>` que envolvem um determinado controlo de formulário.
 
@@ -353,7 +722,60 @@ Queremos coletar o nome de um utilizador, endereço de e-mail, número de passag
 
 Com uma mistura de diferentes tipos de entrada, selecione menus, áreas de texto e atributos, o código para o nosso formulário deve ser o seguinte:
 
-XXXIMAGEM
+`<form class="col-1-3" action="#" method="post">`
+
+  `<fieldset>`
+
+    `<label>`
+
+      `Name`
+
+      `<input type="text" name="name" placeholder="Full name" required>`
+
+    `</label>`
+
+    `<label>`
+
+      `Email`
+
+      `<input type="email" name="email" placeholder="Email address" required>`
+
+    `</label>`
+
+    `<label>`
+
+      `Number of Passes`
+
+      `<select name="quantity" required>`
+
+        `<option value="1" selected>1</option>`
+
+        `<option value="2">2</option>`
+
+        `<option value="3">3</option>`
+
+        `<option value="4">4</option>`
+
+        `<option value="5">5</option>`
+
+      `</select>`
+
+    `</label>`
+
+    `<label>`
+
+      `Comments`
+
+      `<textarea name="comments"></textarea>`
+
+    `</label>`
+
+  `</fieldset>`
+
+  `<input type="submit" name="submit" value="Purchase">`
+
+`</form>`
+
 
 Aqui podemos ver cada controlO de formulário junto dentro de um elemento `<label>`. O controlo de formulário de nome usa um elemento `<input>` com um valor de atributo de tipo de texto, enquanto que o controlo de formulário de e-mail usa um elemento `<input>` com um valor de atributo de tipo de email.
 
@@ -367,7 +789,22 @@ O controle de formulário Comentários usa o elemento `<textarea>` sem modifica�
 
 Dentro da seção de registo do nosso arquivo main.css, queremos adicionar os seguintes estilos:
 
-XXXIMAGEM
+`form {`
+
+  `margin-bottom: 22px;`
+
+`}`
+
+`input,`
+
+`select,`
+
+`textarea {`
+
+  `font: 300 16px/22px "Lato", "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;`
+
+`}`
+
 
 Começaremos por colocar uma margem de 22 pixels na parte inferior do nosso formulário para ajudar a espaçá-lo verticalmente além de outros elementos. Em seguida, adicionaremos alguns estilos baseados em fontes padrão - incluindo peso, tamanho, altura da linha e família - para todos os elementos `<input>`, `<select>` e `<textarea>`.
 
@@ -375,11 +812,67 @@ Por padrão, todo o browser possui a sua própria interpretação de como os est
 
 8. Vamos adicionar alguns estilos aos elementos dentro do elemento `<fieldset>`. Uma vez que podemos adicionar elementos adicionais `<fieldset>` mais tarde, vamos adicionar um valor de atributo de classe do grupo de registo ao nosso elemento `<fieldset>` existente e, a partir daí, podemos aplicar estilos exclusivos aos elementos aninhados dentro dele.
 
-XXXIMAGEM
+`<fieldset class="register-group">`
+
+  `...`
+
+`</fieldset>`
+
 
 Uma vez que o valor do atributo da classe do grupo de registo esteja no lugar, adicionaremos alguns estilos aos elementos juntos no elemento `<fieldset>`. Esses estilos apareceram no nosso arquivo main.css, abaixo dos estilos de formulário existentes.
 
-XXXIMAGEM
+`.register-group label {`
+
+  `color: #648880;`
+
+  `cursor: pointer;`
+
+  `font-weight: 400;`
+
+`}`
+
+`.register-group input,`
+
+`.register-group select,`
+
+`.register-group textarea {`
+
+  `border: 1px solid #c6c9cc;`
+
+  `border-radius: 5px;`
+
+  `color: #888;`
+
+  `display: block;`
+
+  `margin: 5px 0 27px 0;`
+
+  `padding: 5px 8px;`
+
+`}`
+
+`.register-group input,`
+
+`.register-group textarea {`
+
+  `width: 100%;`
+
+`}`
+
+`.register-group select {`
+
+  `height: 34px;`
+
+  `width: 60px;`
+
+`}`
+
+`.register-group textarea {`
+
+  `height: 78px;`
+
+`}`
+
 
 Você perceberá que a maioria dessas propriedades e valores giram em torno do modelo de caixa, que cobrimos na Lição 4. Primeiro, estamos configurando o tamanho de diferentes controlos de formulário, garantindo que eles são definidos adequadamente. Além de adicionar alguns estilos de modelos de caixa, estamos a ajustar a cor e o tamanho da fonte de alguns elementos.
 
@@ -387,13 +880,30 @@ Você perceberá que a maioria dessas propriedades e valores giram em torno do m
 
 Vamos adicionar esse valor de atributo de classe, btn, juntamente com um novo valor de atributo de classe de btn-default para o nosso botão de envio. Especificamente, usaremos o nome da classe btn-default, pois este botão está a aparecer num fundo branco e será o estilo padrão para botões avançando.
 
-XXXIMAGEM
+`<input class="btn btn-default" type="submit" name="submit" value="Purchase">`
 
 Agora, o nosso botão enviar tem alguns estilos compartilhados com o botão na página inicial. Usaremos o valor do atributo de classe padrão btn para então aplicar alguns estilos novos ao nosso botão de envio especificamente.
 
 Voltando à seção de botões do nosso arquivo main.css, vamos adicionar o seguinte:
 
-XXXIMAGEM
+`.btn-default {`
+
+  `border: 0;`
+
+  `background: #648880;`
+
+  `padding: 11px 30px;`
+
+  `font-size: 14px;`
+
+`}`
+
+`.btn-default:hover {`
+
+  `background: #77a198;`
+
+`}`
+
 
 Estes novos estilos, que definem o tamanho e o fundo do nosso botão de envio, são combinados com os estilos de classe btn existentes para criar a apresentação final do nosso botão enviar.
 
